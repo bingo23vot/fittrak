@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Auto-backup disabled in manifest (allowBackup=false) per NFR-3 privacy.
+  User-initiated local backup is handled via Storage Access Framework (FR-8.5).
+-->
+<full-backup-content />

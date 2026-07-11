@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+
+    <!-- Coral blob, top-right (partially off-canvas) -->
+    <path
+        android:pathData="M 290 10 m -70 0 a 70 70 0 1 0 140 0 a 70 70 0 1 0 -140 0 Z"
+        android:fillColor="#FED7AA" />
+
+    <!-- Sky blob, bottom-left -->
+    <path
+        android:pathData="M 50 210 m -55 0 a 55 55 0 1 0 110 0 a 55 55 0 1 0 -110 0 Z"
+        android:fillColor="#BAE6FD" />
+
+    <!-- Mint pill, bottom-right -->
+    <path
+        android:pathData="M 280 200 m -32 0 a 32 18 0 1 0 64 0 a 32 18 0 1 0 -64 0 Z"
+        android:fillColor="#A7F3D0" />
+
+    <!-- Main hero gradient circle (indigo -> sky) -->
+    <path
+        android:pathData="M 180 120 m -88 0 a 88 88 0 1 0 176 0 a 88 88 0 1 0 -176 0 Z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:type="linear"
+                android:startX="92"
+                android:startY="32"
+                android:endX="268"
+                android:endY="208"
+                android:startColor="#6366F1"
+                android:endColor="#0EA5E9" />
+        </aapt:attr>
+    </path>
+
+    <!-- Inner white badge -->
+    <path
+        android:pathData="M 180 120 m -48 0 a 48 48 0 1 0 96 0 a 48 48 0 1 0 -96 0 Z"
+        android:fillColor="#FFFFFF" />
+
+    <!-- Heart pulse line through the badge -->
+    <path
+        android:pathData="M 134 120 L 158 120 L 165 100 L 178 142 L 192 108 L 202 120 L 226 120"
+        android:strokeColor="#4F46E5"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+
+    <!-- Confetti dots -->
+    <path
+        android:pathData="M 40 70 m -5 0 a 5 5 0 1 0 10 0 a 5 5 0 1 0 -10 0 Z"
+        android:fillColor="#F97316" />
+    <path
+        android:pathData="M 320 130 m -5 0 a 5 5 0 1 0 10 0 a 5 5 0 1 0 -10 0 Z"
+        android:fillColor="#10B981" />
+    <path
+        android:pathData="M 30 150 m -3 0 a 3 3 0 1 0 6 0 a 3 3 0 1 0 -6 0 Z"
+        android:fillColor="#EC4899" />
+    <path
+        android:pathData="M 110 30 m -3 0 a 3 3 0 1 0 6 0 a 3 3 0 1 0 -6 0 Z"
+        android:fillColor="#FBBF24" />
+    <path
+        android:pathData="M 245 35 m -4 0 a 4 4 0 1 0 8 0 a 4 4 0 1 0 -8 0 Z"
+        android:fillColor="#8B5CF6" />
+
+    <!-- Decorative arc strokes -->
+    <path
+        android:pathData="M 70 110 q 20 -30 50 -20"
+        android:strokeColor="#A78BFA"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+    <path
+        android:pathData="M 240 200 q 20 10 40 -10"
+        android:strokeColor="#22D3EE"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:fillColor="#00000000" />
+</vector>

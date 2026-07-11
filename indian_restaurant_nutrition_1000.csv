@@ -1,0 +1,1099 @@
+﻿id,name,category,serving_qty,calories_kcal,carbs_g,protein_g,fat_g,fiber_g,vitamins,minerals,keywords
+1,Plain Dosa,South Indian Tiffin,120 g,130,26,3.5,1.5,1.2,Folate 28 Âµg; Thiamin 0.1 mg,Iron 0.8 mg; Magnesium 25 mg; Phosphorus 60 mg,dosa|dose|dosai|roast|plain dosa|sada dosa|saada dose
+2,Masala Dosa,South Indian Tiffin,250 g,290,48,6,9,4,Vit C 14 mg; Folate 35 Âµg; Vit B6 0.3 mg,Potassium 520 mg; Iron 1.6 mg; Magnesium 35 mg,masala dosa|masala dose|masala roast|potato dosa|aloo dosa
+3,Onion Masala Dosa,South Indian Tiffin,270 g,320,51,7,10,5,Vit C 9 mg; Folate 42 Âµg,Potassium 480 mg; Iron 1.8 mg,onion masala dosa|vengaya masala dosa|ulli dosa|onion roast
+4,Mysore Masala Dosa,South Indian Tiffin,270 g,360,52,7,13,4.5,Vit C 12 mg; Vit A 30 Âµg; Folate 40 Âµg,Iron 2 mg; Potassium 470 mg,mysore masala dosa|mysore dosa|red chutney dosa|mysore roast
+5,Rava Dosa,South Indian Tiffin,150 g,250,38,5,9,2,Folate 20 Âµg; Thiamin 0.1 mg,Iron 1.4 mg; Calcium 20 mg; Magnesium 18 mg,rava dosa|rave dose|semolina dosa|sooji dosa|rava roast
+6,Rava Masala Dosa,South Indian Tiffin,270 g,360,55,7,13,4,Vit C 10 mg; Folate 30 Âµg,Potassium 450 mg; Iron 2 mg,rava masala dosa|rave masala dose|sooji masala dosa
+7,Onion Rava Dosa,South Indian Tiffin,180 g,290,42,6,11,3,Vit C 8 mg; Folate 22 Âµg,Iron 1.6 mg; Potassium 300 mg,onion rava dosa|vengaya rava dosa|onion rava roast
+8,Ghee Roast Dosa,South Indian Tiffin,150 g,330,50,6,12,1.5,Vit A 60 Âµg; Folate 25 Âµg,Iron 1.2 mg; Phosphorus 70 mg,ghee roast|ghee dosa|nei roast|ghee roast dosa
+9,Paper Roast Dosa,South Indian Tiffin,100 g,180,34,4,4,1.5,Folate 22 Âµg,Iron 1 mg; Magnesium 20 mg,paper roast|paper dosa|crispy dosa|thin dosa|paper roast dosa
+10,Set Dosa (2 pcs),South Indian Tiffin,200 g,220,44,5.5,2,2,Folate 30 Âµg; Thiamin 0.1 mg,Iron 1.2 mg; Magnesium 24 mg,set dosa|set dose|sponge dosa|soft dosa
+11,Uttapam (Plain),South Indian Tiffin,150 g,180,34,5,3,2,Folate 28 Âµg,Iron 1 mg; Magnesium 26 mg,uttapam|uthappam|ooththappam|utappa|uthappa
+12,Onion Uttapam,South Indian Tiffin,170 g,200,38,5,3,2.5,Vit C 6 mg; Folate 30 Âµg,Iron 1.1 mg; Potassium 220 mg,onion uttapam|vengaya uttapam|onion uthappam
+13,Tomato Uttapam,South Indian Tiffin,170 g,190,37,5,3,2.5,Vit C 12 mg; Vit A 90 Âµg; Folate 28 Âµg,Potassium 240 mg; Iron 1.1 mg,tomato uttapam|thakkali uttapam|tomato uthappam
+14,Mixed Veg Uttapam,South Indian Tiffin,180 g,200,38,5.5,3,3,Vit A 180 Âµg; Vit C 15 mg; Folate 35 Âµg,Potassium 260 mg; Iron 1.3 mg,veg uttapam|mixed uttapam|vegetable uthappam
+15,Idli (2 pcs),South Indian Tiffin,120 g,140,29,4.5,0.5,1.7,Folate 24 Âµg; Thiamin 0.08 mg,Iron 0.8 mg; Magnesium 22 mg; Phosphorus 55 mg,idli|idly|iddli|idli|steamed cake
+16,Idli (3 pcs),South Indian Tiffin,180 g,210,43,6.5,0.8,2.5,Folate 36 Âµg,Iron 1.2 mg; Calcium 18 mg; Magnesium 33 mg,idli 3|idly plate|three idli
+17,Button Idli / Mini Idli (sambar),South Indian Tiffin,250 g,230,42,7,4,3,Folate 40 Âµg; Vit C 6 mg,Iron 1.6 mg; Potassium 280 mg,mini idli|button idli|sambar idli|ghee idli|podi idli small
+18,Rava Idli (2 pcs),South Indian Tiffin,150 g,180,30,6,4,1.5,Folate 18 Âµg,Calcium 90 mg; Iron 1 mg; Magnesium 20 mg,rava idli|rave idli|sooji idli|semolina idli
+19,Ghee Podi Idli,South Indian Tiffin,160 g,250,40,7,7,2.5,Folate 26 Âµg; Vit A 30 Âµg,Iron 1.8 mg; Calcium 40 mg,podi idli|ghee podi idli|idli podi|milagai podi idli|gunpowder idli
+20,Kanchipuram Idli,South Indian Tiffin,150 g,230,40,6.5,5,2.5,Folate 24 Âµg,Iron 1.4 mg; Magnesium 28 mg,kanchipuram idli|kovil idli|temple idli
+21,Medu Vada (2 pcs),South Indian Tiffin,120 g,280,30,9,14,4,Folate 85 Âµg; Thiamin 0.2 mg,Iron 2.2 mg; Magnesium 50 mg; Potassium 300 mg,vada|vadai|medu vada|uddina vada|garelu|ulundu vadai|urad vada
+22,Sambar Vada,South Indian Tiffin,250 g,320,38,11,14,6,Folate 105 Âµg; Vit C 8 mg,Iron 2.6 mg; Potassium 380 mg,sambar vada|sambar vadai|wada sambar|sambhar vada
+23,Dahi Vada (Thayir Vadai),South Indian Tiffin,200 g,290,32,10,13,4,Folate 70 Âµg; B12 0.3 Âµg,Calcium 150 mg; Iron 2 mg,thayir vadai|curd vada|perugu vada|mosaru vada|dahi vada
+24,Masala Vada (2 pcs),South Indian Tiffin,110 g,260,28,10,12,6,Folate 115 Âµg; Thiamin 0.2 mg,Iron 2.4 mg; Magnesium 55 mg,masala vada|paruppu vadai|chana dal vada|aamai vadai
+25,Rava Vada,South Indian Tiffin,110 g,240,32,5,10,2,Folate 16 Âµg,Iron 1.2 mg; Calcium 30 mg,rava vada|rave vade|sooji vada
+26,Idiyappam (2) with stew,South Indian Tiffin,250 g,320,47,5.5,12,4.5,Vit A 200 Âµg; Vit C 6 mg,Calcium 35 mg; Iron 1.4 mg,idiyappam|string hoppers|noolputtu|nool appam|sevai
+27,Appam (2) with stew,South Indian Tiffin,250 g,320,47,5.5,12,4.5,Vit A 60 Âµg; Folate 20 Âµg,Calcium 40 mg; Potassium 280 mg,appam|aappam|hoppers|palappam|appam stew
+28,Plain Appam (2 pcs),South Indian Tiffin,120 g,180,35,3,3,1.5,Folate 12 Âµg,Calcium 20 mg; Magnesium 14 mg,appam|aappam|plain appam|hoppers
+29,Puttu with Kadala Curry,South Indian Tiffin,300 g,350,58,11,8.5,9,Folate 120 Âµg; Vit C 4 mg,Iron 3.5 mg; Potassium 420 mg; Magnesium 60 mg,puttu|pittu|kadala curry|puttu kadala
+30,Pongal (Ven Pongal),South Indian Tiffin,200 g,280,46,9,7,3,Folate 40 Âµg; Vit A 30 Âµg,Iron 1.8 mg; Magnesium 50 mg; Phosphorus 110 mg,pongal|ven pongal|khara pongal|huggi|ghee pongal
+31,Khara Bath,South Indian Tiffin,200 g,260,43,6.5,7,3.5,Vit A 160 Âµg; Vit C 8 mg,Iron 1.6 mg; Potassium 240 mg,khara bath|kharabath|masala upma|vegetable bath
+32,Kesari Bath,South Indian Tiffin,180 g,320,52,4,11,1,Vit A 50 Âµg,Iron 1 mg; Calcium 20 mg,kesari|kesari bath|sheera|rava kesari|sajjige|sooji halwa
+33,Rava Upma,South Indian Tiffin,200 g,245,44,7,4.5,3.5,Vit A 210 Âµg; Vit C 9 mg; Folate 25 Âµg,Iron 1.4 mg; Potassium 220 mg,upma|uppma|uppittu|uppumavu|rava upma|sooji upma
+34,Vermicelli Upma,South Indian Tiffin,200 g,230,42,6,4,2.5,Vit A 190 Âµg; Folate 22 Âµg,Iron 1.2 mg; Potassium 200 mg,semiya upma|vermicelli upma|shavige uppittu|seviyan upma
+35,Poha / Aval Upma,South Indian Tiffin,200 g,270,47,5.5,7,2.5,Folate 20 Âµg; Vit C 6 mg,Iron 4 mg; Potassium 230 mg,poha|aval|avalakki|pohe|flattened rice|aval upma
+36,Pesarattu,South Indian Tiffin,150 g,170,28,9,2.5,5,Folate 140 Âµg; Vit C 5 mg,Iron 2 mg; Magnesium 60 mg; Potassium 340 mg,pesarattu|pesara dosa|green gram dosa|moong dosa|green dosa
+37,Pesarattu Upma (MLA),South Indian Tiffin,280 g,330,52,12,8,6,Folate 160 Âµg; Vit A 40 Âµg,Iron 2.8 mg; Magnesium 75 mg,mla pesarattu|pesarattu upma|upma pesarattu
+38,Adai,South Indian Tiffin,120 g,180,30,7.5,3,4,Folate 60 Âµg; Thiamin 0.2 mg,Iron 1.8 mg; Magnesium 45 mg,adai|adai dosa|mixed dal dosa|adai dosai
+39,Adai Avial (combo),South Indian Tiffin,300 g,340,46,11,12,9,Vit A 280 Âµg; Vit C 18 mg; Folate 80 Âµg,Calcium 90 mg; Iron 2.4 mg; Potassium 420 mg,adai avial|adai aviyal|adai with avial
+40,Neer Dosa (2 pcs),South Indian Tiffin,150 g,140,29,2.5,1.5,0.8,Folate 10 Âµg,Iron 0.6 mg; Magnesium 16 mg,neer dosa|neer dose|water dosa|paneer dosa thin
+41,Egg Dosa,South Indian Tiffin,180 g,220,27,10,8,1.5,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 70 Âµg; Folate 30 Âµg,Iron 1.4 mg; Phosphorus 100 mg; Selenium 12 Âµg,egg dosa|muttai dosa|anda dosa|mutta dosa
+42,Podi Dosa,South Indian Tiffin,150 g,240,40,6,7,2.5,Folate 26 Âµg,Iron 1.8 mg; Magnesium 35 mg,podi dosa|milagai podi dosa|gunpowder dosa|kara podi dosa
+43,Cheese Dosa,South Indian Tiffin,180 g,360,48,11,14,3.5,Vit A 120 Âµg; B12 0.4 Âµg,Calcium 220 mg; Iron 1.6 mg,cheese dosa|cheese roast|cheese masala dosa
+44,Spring Dosa,South Indian Tiffin,200 g,340,50,7,12,4,Vit C 18 mg; Vit A 150 Âµg; Folate 40 Âµg,Potassium 360 mg; Iron 1.8 mg,spring dosa|spring roll dosa|veg spring dosa
+45,Schezwan Dosa,South Indian Tiffin,200 g,350,51,7,13,4,Vit C 12 mg; Vit A 80 Âµg,Potassium 320 mg; Iron 1.8 mg,schezwan dosa|szechuan dosa|chinese dosa|schezwan roast
+46,Paneer Dosa,South Indian Tiffin,200 g,370,49,13,14,4,Vit A 110 Âµg; Folate 30 Âµg,Calcium 240 mg; Iron 1.7 mg,paneer dosa|cottage cheese dosa|paneer roast
+47,70 MM / Family Dosa (per quarter),South Indian Tiffin,150 g,200,36,5,5,2,Folate 24 Âµg,Iron 1 mg; Magnesium 22 mg,70mm dosa|family dosa|big dosa|jumbo dosa|giant dosa
+48,Wheat Dosa (Godhuma),South Indian Tiffin,130 g,150,28,4.5,2.5,3.5,Folate 22 Âµg; Niacin 1 mg,Iron 1.4 mg; Magnesium 40 mg,wheat dosa|godhuma dosa|atta dosa|godhumai dosai|godhuma dosai
+49,Ragi Dosa,South Indian Tiffin,120 g,120,23,3,1.8,2.5,Folate 18 Âµg,Calcium 95 mg; Iron 1.2 mg; Magnesium 50 mg,ragi dosa|finger millet dosa|nachni dosa|ragi dose
+50,Oats Dosa,South Indian Tiffin,120 g,140,22,4.5,3.5,2.5,Folate 16 Âµg; Thiamin 0.2 mg,Iron 1.3 mg; Magnesium 35 mg,oats dosa|oat dosa|oats dose
+51,Paneer Tikka (6 pcs),North Indian Veg Starter,180 g,320,12,18,22,3,Vit A 150 Âµg; Vit B2 0.3 mg,Calcium 480 mg; Phosphorus 280 mg,paneer tikka|grilled paneer|tandoori paneer|cottage cheese tikka
+52,Malai Paneer Tikka,North Indian Veg Starter,190 g,380,12,18,28,2.5,Vit A 180 Âµg; Vit B2 0.3 mg,Calcium 500 mg; Phosphorus 290 mg,malai paneer tikka|cream paneer tikka|malai tikka
+53,Achari Paneer Tikka,North Indian Veg Starter,185 g,340,13,18,23,3,Vit A 140 Âµg; Vit C 6 mg,Calcium 470 mg; Iron 1.4 mg,achari paneer tikka|pickle paneer tikka|achari tikka
+54,Hara Bhara Kebab (4 pcs),North Indian Veg Starter,160 g,240,30,8,9,6,Vit A 300 Âµg; Vit C 14 mg; Folate 80 Âµg,Iron 3 mg; Potassium 360 mg,hara bhara kebab|green kebab|spinach kebab|palak kebab
+55,Veg Seekh Kebab (4 pcs),North Indian Veg Starter,160 g,260,28,7,13,5,Vit A 200 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 320 mg,veg seekh kebab|vegetable seekh|veg kebab
+56,Tandoori Mushroom,North Indian Veg Starter,150 g,180,10,7,12,3,Vit B2 0.4 mg; Vit D 0.2 Âµg; Niacin 3 mg,Potassium 450 mg; Selenium 18 Âµg; Copper 0.3 mg,tandoori mushroom|grilled mushroom|mushroom tikka
+57,Tandoori Aloo (stuffed),North Indian Veg Starter,200 g,260,34,6,11,4,Vit C 16 mg; Vit B6 0.3 mg,Potassium 540 mg; Iron 1.4 mg,tandoori aloo|stuffed potato|tandoori potato|bharwa aloo tandoori
+58,Tandoori Gobi,North Indian Veg Starter,180 g,200,18,6,12,5,Vit C 48 mg; Folate 55 Âµg,Potassium 320 mg; Iron 1.4 mg,tandoori gobi|tandoori cauliflower|grilled gobi
+59,Tandoori Broccoli,North Indian Veg Starter,180 g,170,12,6,11,4,Vit C 70 mg; Vit K 90 Âµg; Vit A 60 Âµg,Potassium 320 mg; Iron 1 mg,tandoori broccoli|grilled broccoli|broccoli tikka
+60,Soya Chaap (Tandoori 4 pcs),North Indian Veg Starter,200 g,300,16,22,16,5,Vit B2 0.2 mg,Iron 4 mg; Calcium 120 mg; Magnesium 60 mg,soya chaap|soy chaap|tandoori chaap|veg chaap
+61,Malai Chaap,North Indian Veg Starter,210 g,360,16,21,24,4,Vit A 90 Âµg; Vit B2 0.2 mg,Iron 3.6 mg; Calcium 140 mg,malai chaap|cream chaap|malai soya chaap
+62,Crispy Corn,North Indian Veg Starter,150 g,290,38,6,13,4,Vit A 100 Âµg; Folate 40 Âµg,Magnesium 40 mg; Phosphorus 90 mg,crispy corn|fried corn|crispy fried corn|masala corn
+63,Chilli Paneer (dry),North Indian Veg Starter,200 g,340,18,16,22,3,Vit C 30 mg; Vit A 90 Âµg,Calcium 420 mg; Iron 1.6 mg,chilli paneer|chili paneer|paneer chilli dry|chilly paneer
+64,Honey Chilli Potato,North Indian Veg Starter,180 g,320,48,4,13,4,Vit C 18 mg; Vit B6 0.3 mg,Potassium 480 mg; Iron 1.2 mg,honey chilli potato|honey chilli potato|crispy potato|chilli potato
+65,Veg Spring Roll (2 pcs),North Indian Veg Starter,150 g,260,36,6,11,4,Vit A 200 Âµg; Vit C 20 mg,Potassium 280 mg; Iron 1.4 mg,spring roll|veg spring roll|vegetable roll|spring rolls
+66,Paneer Pakora (4 pcs),North Indian Veg Starter,160 g,340,22,14,22,4,Folate 70 Âµg; Vit A 90 Âµg,Calcium 380 mg; Iron 2 mg,paneer pakora|paneer pakoda|paneer bajji|paneer fritter
+67,Onion Pakora / Bhaji,North Indian Veg Starter,150 g,300,30,7,17,5,Folate 90 Âµg; Vit C 6 mg,Iron 2.2 mg; Magnesium 50 mg,onion pakora|onion bhaji|pyaz pakora|kanda bhaji|onion pakoda
+68,Mix Veg Pakora,North Indian Veg Starter,150 g,290,32,7,15,6,Vit A 250 Âµg; Vit C 16 mg; Folate 80 Âµg,Iron 2.4 mg; Potassium 320 mg,veg pakora|mixed pakora|vegetable pakoda|bhajia|bhaji
+69,Mirchi Bajji (3 pcs),North Indian Veg Starter,150 g,280,28,7,16,5,Vit C 60 mg; Vit A 80 Âµg,Iron 2 mg; Potassium 280 mg,mirchi bajji|chilli bajji|mirapakaya bajji|chilli pakora
+70,Aloo Tikki (2 pcs),North Indian Veg Starter,160 g,240,36,5,9,4,Vit C 14 mg; Vit B6 0.3 mg,Potassium 480 mg; Iron 1.4 mg,aloo tikki|potato tikki|aloo patties|tikki
+71,Dahi Ke Kebab (4 pcs),North Indian Veg Starter,160 g,320,22,10,21,2,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 220 mg; Iron 1.4 mg,dahi ke kebab|dahi kebab|hung curd kebab|yogurt kebab
+72,Stuffed Mushroom (tandoori),North Indian Veg Starter,160 g,220,12,9,15,3,Vit B2 0.4 mg; Niacin 3 mg,Potassium 420 mg; Selenium 16 Âµg,stuffed mushroom|tandoori stuffed mushroom|bharwa mushroom
+73,Paneer 65,North Indian Veg Starter,180 g,330,20,16,21,2.5,Vit A 90 Âµg; Vit C 6 mg,Calcium 400 mg; Iron 1.6 mg,paneer 65|paneer sixty five|fried paneer|paneer 65 dry
+74,Gobi 65,North Indian Veg Starter,180 g,280,30,6,15,4.5,Vit C 40 mg; Folate 50 Âµg,Iron 1.6 mg; Potassium 300 mg,gobi 65|cauliflower 65|gobi sixty five|fried gobi
+75,Veg Cutlet (2 pcs),North Indian Veg Starter,150 g,230,32,6,9,4,Vit A 220 Âµg; Vit C 14 mg,Iron 2 mg; Potassium 340 mg,veg cutlet|vegetable cutlet|veg patties|cutlet
+76,Veg Meals / South Indian Thali,South Indian Meals,650 g,650,95,18,20,12,Vit A 300 Âµg; Vit C 20 mg; Folate 120 Âµg,Iron 4 mg; Calcium 180 mg; Potassium 800 mg,veg meals|south indian thali|meals|saapadu|full meals|sappadu
+77,Special Meals (with sweet),South Indian Meals,800 g,820,120,20,28,13,Vit A 320 Âµg; Vit C 22 mg; Folate 130 Âµg,Iron 4.5 mg; Calcium 200 mg; Potassium 900 mg,special meals|special thali|full meals special
+78,Banana Leaf Meals (unlimited est.),South Indian Meals,900 g,900,130,22,32,14,Vit A 340 Âµg; Vit C 24 mg; Folate 140 Âµg,Iron 5 mg; Calcium 220 mg; Potassium 1000 mg,banana leaf meals|elai saapadu|vazhai ilai|unlimited meals|leaf meals
+79,Curd Rice (plate),South Indian Meals,300 g,250,42,7.5,6,1,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 200 mg; Potassium 180 mg,curd rice|thayir sadam|daddojanam|mosaru anna|dahi chawal
+80,Lemon Rice,South Indian Meals,250 g,300,48,6,9,2.5,Vit C 12 mg; Folate 20 Âµg,Iron 1.6 mg; Potassium 160 mg,lemon rice|chitranna|elumichai sadam|nimmakaya pulihora
+81,Tamarind Rice (Puliyodarai),South Indian Meals,250 g,320,52,6,10,3,Vit C 4 mg; Niacin 2 mg,Iron 2 mg; Magnesium 40 mg,tamarind rice|puliyodarai|puliogare|pulihora|puli sadam
+82,Tomato Rice,South Indian Meals,250 g,280,50,5.5,6.5,3,Vit C 20 mg; Vit A 90 Âµg,Potassium 240 mg; Iron 1.6 mg,tomato rice|thakkali sadam|tomato bath|tomato pulao
+83,Coconut Rice,South Indian Meals,250 g,310,48,5.5,11,3.5,Niacin 2 mg; Folate 14 Âµg,Magnesium 40 mg; Potassium 200 mg,coconut rice|thengai sadam|kobbari annam|nariyal rice
+84,Bisi Bele Bath,South Indian Meals,300 g,340,54,11,9,6.5,Vit A 60 Âµg; Vit C 8 mg; Folate 80 Âµg,Iron 2.6 mg; Potassium 360 mg,bisi bele bath|bisibelebath|bisibele|sambar rice karnataka
+85,Vangi Bath,South Indian Meals,250 g,310,51,6,9,5,Vit C 10 mg; Vit A 30 Âµg,Potassium 280 mg; Iron 1.8 mg,vangi bath|brinjal rice|eggplant rice|vangibath
+86,Sambar Rice / Sambar Sadam,South Indian Meals,300 g,300,52,11,5.5,6,Vit C 14 mg; Folate 90 Âµg; Vit A 60 Âµg,Iron 2.6 mg; Potassium 420 mg,sambar rice|sambar sadam|sambar sadham|huli anna
+87,Rasam Rice,South Indian Meals,250 g,230,44,6,3.5,2.5,Vit C 12 mg; Niacin 2 mg,Iron 1.8 mg; Potassium 220 mg,rasam rice|rasam sadam|saaru anna|chaaru annam
+88,Curd Rice with Pickle (combo),South Indian Meals,320 g,290,46,8,7.5,1.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 210 mg; Iron 1.2 mg,curd rice pickle|thayir sadam oorugai|curd rice combo
+89,Veg Biryani (Donne/Bhatkal),South Indian Meals,300 g,380,60,9,11,5,Vit A 220 Âµg; Vit C 10 mg,Iron 2.2 mg; Potassium 360 mg,veg biryani|donne biryani|bhatkal biryani|vegetable biryani south
+90,Hyderabadi Veg Biryani,South Indian Meals,320 g,420,62,10,14,5.5,Vit A 240 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 380 mg,hyderabadi veg biryani|veg dum biryani|vegetable biryani
+91,Egg Biryani (South),South Indian Meals,350 g,480,60,17,18,4,B12 0.9 Âµg; Vit D 1 Âµg; Vit A 100 Âµg,Iron 2.8 mg; Phosphorus 200 mg; Selenium 22 Âµg,egg biryani|muttai biryani|anda biryani|gudu biryani
+92,Chicken Biryani (Hyderabadi),South Indian Meals,400 g,560,62,30,20,4,B12 0.7 Âµg; Niacin 8 mg; Vit B6 0.5 mg,Iron 3 mg; Zinc 2.6 mg; Phosphorus 280 mg,chicken biryani|kodi biryani|hyderabadi biryani|chicken dum biryani
+93,Mutton Biryani (Hyderabadi),South Indian Meals,400 g,620,62,30,28,4,B12 2.2 Âµg; Niacin 6 mg; Vit B6 0.4 mg,Iron 3.6 mg; Zinc 4.5 mg; Phosphorus 260 mg,mutton biryani|gosht biryani|lamb biryani|mamsam biryani
+94,Prawn Biryani,South Indian Meals,380 g,540,60,26,20,4,B12 1.5 Âµg; Vit D 2 Âµg,Selenium 45 Âµg; Zinc 2 mg; Iron 2.6 mg,prawn biryani|eral biryani|royyala biryani|shrimp biryani
+95,Fish Biryani,South Indian Meals,380 g,540,60,27,19,4,Vit D 3 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 2.4 mg,fish biryani|meen biryani|chepala biryani
+96,Curd Rice (large),South Indian Meals,400 g,320,54,9,7.5,1.2,B12 0.4 Âµg; Vit A 50 Âµg,Calcium 250 mg; Potassium 220 mg,curd rice large|thayir sadam big|full curd rice
+97,Ghee Rice,South Indian Meals,250 g,360,56,6,13,1.5,Vit A 60 Âµg,Iron 1.4 mg; Potassium 120 mg,ghee rice|nei sadam|neyy choru|ney rice
+98,Jeera Rice,South Indian Meals,250 g,300,56,5.5,6,1.5,Niacin 1.5 mg,Iron 1.2 mg; Magnesium 30 mg,jeera rice|cumin rice|zeera rice|jilakarra annam|seeragha sadam
+99,Veg Pulao (South),South Indian Meals,250 g,330,58,7,8,4,Vit A 220 Âµg; Vit C 8 mg,Iron 1.6 mg; Potassium 260 mg,veg pulao|vegetable pulao|pulav|pulao
+100,Kuska (plain biryani rice),South Indian Meals,250 g,360,60,7,11,2.5,Vit A 40 Âµg; Niacin 2 mg,Iron 1.8 mg; Potassium 180 mg,kuska|kushka|plain biryani|biryani rice
+101,Sambar (bowl),South Indian Curry,200 ml,165,27,8.5,3,6,Vit C 18 mg; Folate 90 Âµg; Vit A 60 Âµg,Iron 2.4 mg; Potassium 420 mg; Magnesium 45 mg,sambar|sambhar|saaru|huli|pappu charu
+102,Rasam (bowl),South Indian Curry,200 ml,60,9,2.5,1.8,1,Vit C 18 mg; Niacin 1.5 mg,Iron 1.2 mg; Potassium 200 mg,rasam|saaru|chaaru|charu|pepper soup
+103,Avial,South Indian Curry,150 g,160,16,4,9,5.5,Vit A 280 Âµg; Vit C 18 mg; Folate 50 Âµg,Calcium 90 mg; Potassium 360 mg,avial|aviyal|mixed vegetable coconut
+104,Kootu (mixed veg),South Indian Curry,150 g,160,21,8,5,5.5,Vit A 200 Âµg; Folate 70 Âµg,Iron 2 mg; Potassium 320 mg,kootu|koottu|dal vegetable|lentil vegetable
+105,Poriyal (beans/cabbage/carrot),South Indian Curry,120 g,105,11,3,5.5,4.5,Vit A 400 Âµg; Vit C 28 mg; Folate 40 Âµg,Potassium 260 mg; Iron 1.2 mg,poriyal|porial|thoran|palya|stir fry vegetable|curry
+106,Thoran,South Indian Curry,120 g,110,10,3,6.5,4.5,Vit C 32 mg; Vit A 120 Âµg,Calcium 60 mg; Iron 1.4 mg,thoran|thoraan|coconut stir fry|kerala poriyal
+107,Erissery,South Indian Curry,150 g,170,20,6,8,6,Vit A 360 Âµg; Vit C 8 mg,Potassium 380 mg; Magnesium 40 mg,erissery|erisseri|pumpkin curry|kerala curry
+108,Olan,South Indian Curry,150 g,120,13,4,6,4,Vit A 40 Âµg; Folate 30 Âµg,Potassium 320 mg; Magnesium 30 mg,olan|olann|ash gourd coconut curry
+109,Mor Kuzhambu,South Indian Curry,200 ml,110,9,4,6.5,2,B12 0.2 Âµg; Vit C 4 mg,Calcium 160 mg; Potassium 180 mg,mor kuzhambu|more kuzhambu|majjiga pulusu|kadhi south
+110,Vatha Kuzhambu,South Indian Curry,150 ml,120,14,1.5,7,2,Niacin 1 mg,Iron 1.4 mg; Potassium 200 mg,vatha kuzhambu|vathal kuzhambu|kara kuzhambu|tamarind gravy
+111,Kara Kuzhambu,South Indian Curry,150 ml,130,15,2.5,7,4,Vit C 4 mg; Niacin 1 mg,Iron 1.6 mg; Potassium 240 mg,kara kuzhambu|kara kulambu|spicy tamarind curry
+112,Drumstick Sambar,South Indian Curry,200 ml,160,26,8,3,6.5,Vit C 28 mg; Folate 90 Âµg; Vit A 70 Âµg,Iron 2.2 mg; Potassium 440 mg,drumstick sambar|murungakkai sambar|munakkaya sambar
+113,Kadala Curry (Kerala),South Indian Curry,200 g,230,30,10.5,8,9.5,Folate 130 Âµg; Vit C 4 mg,Iron 3.8 mg; Potassium 440 mg; Magnesium 60 mg,kadala curry|black chana curry|kerala chana|kadala
+114,Parippu Curry,South Indian Curry,200 g,190,24,10,6,4.5,Folate 150 Âµg; Vit A 30 Âµg,Iron 2.4 mg; Potassium 320 mg,parippu curry|dal kerala|paruppu|moong dal curry
+115,Coconut Chutney (serving),South Indian Chutney,50 g,90,4,2,8,2,Niacin 0.3 mg,Magnesium 30 mg; Potassium 110 mg,coconut chutney|thengai chutney|kobbari pachadi|white chutney
+116,Tomato Chutney (serving),South Indian Chutney,50 g,60,7,1.5,3,1.5,Vit C 12 mg; Vit A 60 Âµg,Potassium 130 mg; Iron 0.6 mg,tomato chutney|thakkali chutney|tomato pachadi|red chutney
+117,Mint/Coriander Chutney,South Indian Chutney,40 g,40,5,1.5,1.5,1.5,Vit A 120 Âµg; Vit C 14 mg; Folate 20 Âµg,Iron 1.2 mg; Calcium 40 mg,mint chutney|coriander chutney|pudina chutney|green chutney|kothamalli
+118,Gun Powder / Idli Podi,South Indian Chutney,30 g,110,8,4,7,3,Niacin 1 mg,Iron 2 mg; Calcium 40 mg,idli podi|gun powder|milagai podi|gunpowder|kaaram podi
+119,Kerala Veg Stew,South Indian Curry,200 ml,230,18,4,16,4,Vit A 200 Âµg; Vit C 8 mg,Potassium 360 mg; Magnesium 30 mg,kerala stew|veg stew|ishtu|vegetable stew
+120,Pepper Rasam,South Indian Curry,200 ml,50,7,1.5,1.8,1,Vit C 10 mg; Niacin 1 mg,Iron 1 mg; Potassium 180 mg,pepper rasam|milagu rasam|miriyala charu|pepper soup
+121,Chicken Chettinad (gravy),South Indian Non-Veg,200 g,290,8,27,17,2,B12 0.5 Âµg; Niacin 7 mg; Vit B6 0.4 mg,Iron 2.2 mg; Zinc 2.4 mg; Phosphorus 220 mg,chicken chettinad|chettinad chicken|kozhi chettinad|spicy chicken
+122,Pepper Chicken (dry),South Indian Non-Veg,180 g,250,6,27,13,1.5,Niacin 8 mg; Vit B6 0.5 mg,Zinc 2.4 mg; Iron 1.8 mg; Phosphorus 220 mg,pepper chicken|milagu kozhi|miriyala kodi|chicken pepper fry
+123,Chicken 65,South Indian Non-Veg,180 g,320,16,24,18,1,B12 0.4 Âµg; Niacin 6 mg,Iron 1.8 mg; Zinc 1.8 mg,chicken 65|chicken sixty five|chicken 65 dry|fried chicken
+124,Chicken Sukka,South Indian Non-Veg,180 g,260,7,27,14,2,Niacin 7 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2.2 mg,chicken sukka|chicken sukku|kozhi varuval dry|chicken dry
+125,Kerala Chicken Roast,South Indian Non-Veg,200 g,280,9,27,15,2,B12 0.5 Âµg; Niacin 7 mg,Iron 2.2 mg; Zinc 2.2 mg,kerala chicken roast|nadan chicken roast|chicken roast
+126,Nadan Kozhi Curry,South Indian Non-Veg,200 g,270,7,27,15,1.5,B12 0.5 Âµg; Niacin 7 mg,Iron 2.4 mg; Zinc 2.2 mg,nadan kozhi curry|kerala chicken curry|naadan kozhi|country chicken curry
+127,Chicken Stew (Kerala),South Indian Non-Veg,250 ml,250,11,24,12,1.5,Vit A 60 Âµg; B12 0.4 Âµg,Potassium 320 mg; Iron 1.8 mg,chicken stew|kerala chicken stew|kozhi ishtu
+128,Mutton Chettinad,South Indian Non-Veg,200 g,320,8,28,20,2,B12 2.2 Âµg; Niacin 5 mg; Vit B6 0.3 mg,Iron 3.4 mg; Zinc 4.5 mg; Phosphorus 210 mg,mutton chettinad|chettinad mutton|aatu chettinad|lamb chettinad
+129,Mutton Pepper Fry,South Indian Non-Veg,180 g,310,6,28,19,1.5,Niacin 5 mg; B12 2.2 Âµg,Iron 3.6 mg; Zinc 4.4 mg,mutton pepper fry|milagu mutton|attu kari pepper fry
+130,Mutton Sukka,South Indian Non-Veg,180 g,300,6,28,18,1.5,B12 2.2 Âµg; Niacin 5 mg,Iron 3.4 mg; Zinc 4.3 mg,mutton sukka|mutton sukku|aatu kari varuval|mutton dry
+131,Mutton Kuzhambu,South Indian Non-Veg,200 g,290,9,27,16,2,B12 2 Âµg; Niacin 5 mg,Iron 3.2 mg; Zinc 4.2 mg,mutton kuzhambu|mutton kulambu|attu kari kuzhambu|mutton curry
+132,Fish Fry (tawa 2 pcs),South Indian Non-Veg,150 g,240,8,26,11,0.5,Vit D 4 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 45 Âµg; Iron 1.4 mg; Phosphorus 220 mg,fish fry|meen varuval|chepa vepudu|tawa fish
+133,Chettinad Fish Curry,South Indian Non-Veg,200 g,230,7,23,12,2,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,chettinad fish curry|meen kuzhambu chettinad|fish curry
+134,Meen Kuzhambu,South Indian Non-Veg,200 g,210,8,22,10,2,Vit D 2 Âµg; Omega-3 present,Selenium 38 Âµg; Iron 1.6 mg; Potassium 320 mg,meen kuzhambu|fish curry tamil|chepala pulusu|fish gravy
+135,Fish Moilee,South Indian Non-Veg,200 g,250,6,23,15,1.5,Vit D 2 Âµg; B12 1.5 Âµg; Vit A 40 Âµg,Selenium 38 Âµg; Potassium 340 mg,fish moilee|meen moly|kerala fish stew|fish molee
+136,Prawn Masala / Eral Thokku,South Indian Non-Veg,180 g,220,8,24,11,2,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 1.8 mg; Iron 2 mg,prawn masala|eral thokku|royyala iguru|shrimp masala|prawn fry
+137,Prawn Fry,South Indian Non-Veg,150 g,200,6,25,9,1,B12 1.5 Âµg; Niacin 3 mg,Selenium 48 Âµg; Zinc 1.8 mg,prawn fry|eral varuval|royyala vepudu|shrimp fry
+138,Egg Curry (South),South Indian Non-Veg,200 g,250,11,14,16,2.5,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 100 Âµg,Iron 1.8 mg; Phosphorus 160 mg; Selenium 20 Âµg,egg curry|muttai kuzhambu|gudu curry|anda curry
+139,Egg Roast (Kerala),South Indian Non-Veg,200 g,230,12,13.5,14.5,2.5,B12 1.1 Âµg; Vit A 90 Âµg,Iron 1.8 mg; Phosphorus 150 mg,egg roast|mutta roast|kerala egg roast|nadan mutta
+140,Kothu Parotta (Egg),South Indian Non-Veg,350 g,520,58,16,25,3,B12 0.7 Âµg; Vit A 70 Âµg,Iron 2.6 mg; Phosphorus 180 mg,kothu parotta|egg kothu|kotthu parotta|kothu egg
+141,Kothu Parotta (Chicken),South Indian Non-Veg,380 g,580,56,26,28,3,B12 0.6 Âµg; Niacin 6 mg,Iron 3 mg; Zinc 2.4 mg,chicken kothu parotta|chicken kothu|kotthu chicken
+142,Chicken Kothu (boneless),South Indian Non-Veg,400 g,600,56,28,30,3,B12 0.6 Âµg; Niacin 6 mg,Iron 3 mg; Zinc 2.6 mg,chicken kothu|boneless kothu|chicken kothu parotta
+143,Parotta (2) with Salna,South Indian Non-Veg,300 g,480,64,9,20,3,Niacin 3 mg; Folate 30 Âµg,Iron 2.4 mg; Calcium 60 mg,parotta salna|barotta salna|porotta salna|parotta combo
+144,Chicken Salna,South Indian Non-Veg,200 ml,180,9,16,9,2,B12 0.4 Âµg; Niacin 4 mg,Iron 1.8 mg; Zinc 1.4 mg,chicken salna|salna|chalna|kurma salna
+145,Mutton Salna,South Indian Non-Veg,200 ml,200,9,16,11,2,B12 1.5 Âµg; Niacin 3 mg,Iron 2.6 mg; Zinc 2.8 mg,mutton salna|salna mutton|chalna mutton
+146,Chicken Varuval,South Indian Non-Veg,180 g,280,7,27,16,1.5,Niacin 7 mg; B12 0.4 Âµg,Zinc 2.4 mg; Iron 2 mg,chicken varuval|kozhi varuval|chicken fry|chicken roast dry
+147,Nethili Fry (anchovy),South Indian Non-Veg,120 g,220,9,24,10,0.5,Vit D 4 Âµg; B12 6 Âµg; Omega-3 present,Calcium 200 mg; Selenium 40 Âµg; Iron 2 mg,nethili fry|anchovy fry|netholi fry|kavalu fry|small fish fry
+148,Crab Masala,South Indian Non-Veg,200 g,210,8,22,10,1.5,B12 6 Âµg; Vit A 30 Âµg,Zinc 4 mg; Selenium 40 Âµg; Copper 0.8 mg,crab masala|nandu masala|peetha masala|crab curry
+149,Chicken Ghee Roast (Mangalore),South Indian Non-Veg,200 g,320,8,27,20,1.5,Vit A 60 Âµg; Niacin 7 mg,Iron 2 mg; Zinc 2.2 mg,chicken ghee roast|mangalore ghee roast|kori ghee roast
+150,Kori Gassi (Mangalorean),South Indian Non-Veg,250 g,300,10,27,17,2.5,B12 0.5 Âµg; Niacin 6 mg,Iron 2.4 mg; Zinc 2.2 mg; Potassium 320 mg,kori gassi|mangalorean chicken curry|chicken gassi|kori curry
+151,Chicken Tikka (6 pcs),North Indian Non-Veg Starter,180 g,280,5,34,13,0.5,B12 0.4 Âµg; Niacin 11 mg; Vit B6 0.6 mg,Zinc 2.6 mg; Iron 1.6 mg; Phosphorus 280 mg,chicken tikka|tandoori chicken tikka|grilled chicken|murgh tikka
+152,Malai Chicken Tikka,North Indian Non-Veg Starter,190 g,360,6,32,23,0.5,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 80 mg; Zinc 2.4 mg,malai chicken tikka|malai tikka|cream chicken tikka|murgh malai
+153,Hariyali Chicken Tikka,North Indian Non-Veg Starter,185 g,290,6,32,15,1,Vit A 120 Âµg; Vit C 8 mg; B12 0.4 Âµg,Iron 1.8 mg; Zinc 2.4 mg,hariyali chicken tikka|green chicken tikka|haryali tikka|coriander chicken
+154,Achari Chicken Tikka,North Indian Non-Veg Starter,185 g,300,6,32,16,1,B12 0.4 Âµg; Vit C 6 mg,Iron 1.8 mg; Zinc 2.4 mg,achari chicken tikka|pickle chicken tikka|achari tikka
+155,Tandoori Chicken (half),North Indian Non-Veg Starter,300 g,400,6,50,19,0.5,B12 0.6 Âµg; Vit B6 1 mg; Niacin 14 mg,Zinc 3.4 mg; Iron 2.4 mg; Phosphorus 400 mg,tandoori chicken|tandoori chicken half|grilled chicken|tandoori murgh
+156,Tandoori Chicken (full),North Indian Non-Veg Starter,600 g,800,12,100,38,1,B12 1.2 Âµg; Vit B6 2 mg; Niacin 28 mg,Zinc 6.8 mg; Iron 4.8 mg; Phosphorus 800 mg,tandoori chicken full|full tandoori|whole tandoori chicken
+157,Chicken Seekh Kebab (4 pcs),North Indian Non-Veg Starter,160 g,300,6,28,18,1,B12 0.4 Âµg; Niacin 8 mg,Iron 2 mg; Zinc 2.6 mg,chicken seekh kebab|murgh seekh|chicken seekh|seekh kebab chicken
+158,Murg Malai Kebab,North Indian Non-Veg Starter,180 g,360,6,30,24,0.5,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 90 mg; Zinc 2.4 mg,murg malai kebab|malai kebab|reshmi kebab|chicken malai kebab
+159,Chicken Reshmi Kebab,North Indian Non-Veg Starter,180 g,340,6,30,21,0.5,B12 0.4 Âµg; Vit A 70 Âµg,Calcium 70 mg; Zinc 2.4 mg,chicken reshmi kebab|reshmi kebab|silken kebab|murgh reshmi
+160,Chicken Lollipop (4 pcs),North Indian Non-Veg Starter,200 g,360,14,28,21,1,B12 0.4 Âµg; Niacin 7 mg,Iron 2.2 mg; Zinc 2.2 mg,chicken lollipop|lollipop|drums of heaven|chicken lollypop
+161,Chilli Chicken (dry),North Indian Non-Veg Starter,200 g,340,16,28,18,2,Vit C 30 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2.2 mg,chilli chicken|chili chicken|chilly chicken|chicken chilli dry
+162,Drums of Heaven (4 pcs),North Indian Non-Veg Starter,200 g,350,14,28,20,1,B12 0.4 Âµg; Niacin 7 mg,Iron 2 mg; Zinc 2.2 mg,drums of heaven|chicken lollipop|doh|drumstick lollipop
+163,Mutton Seekh Kebab (4 pcs),North Indian Non-Veg Starter,160 g,340,5,26,24,0.5,B12 2 Âµg; Niacin 5 mg,Iron 3 mg; Zinc 4 mg,mutton seekh kebab|gosht seekh|mutton seekh|lamb seekh kebab
+164,Mutton Galouti Kebab (4 pcs),North Indian Non-Veg Starter,140 g,320,8,24,21,0.5,B12 2 Âµg; Niacin 4 mg,Iron 3.2 mg; Zinc 4 mg,galouti kebab|galawati kebab|mutton galouti|melt in mouth kebab
+165,Mutton Shami Kebab (4 pcs),North Indian Non-Veg Starter,160 g,300,12,24,17,3,B12 2 Âµg; Folate 40 Âµg,Iron 3 mg; Zinc 3.8 mg,shami kebab|mutton shami|shaami kebab|chana mutton kebab
+166,Fish Tikka (6 pcs),North Indian Non-Veg Starter,180 g,240,5,28,12,0.5,Vit D 3 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 45 Âµg; Iron 1.2 mg; Phosphorus 260 mg,fish tikka|tandoori fish|grilled fish|machli tikka
+167,Amritsari Fish (plate),North Indian Non-Veg Starter,200 g,320,14,26,18,1,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.4 mg,amritsari fish|amritsari machli|fish amritsari|punjabi fish fry
+168,Fish Amritsari (tandoori),North Indian Non-Veg Starter,180 g,250,6,28,13,0.5,Vit D 3 Âµg; B12 1.5 Âµg,Selenium 42 Âµg; Iron 1.2 mg,fish amritsari tandoori|tandoori amritsari fish|grilled amritsari
+169,Tandoori Prawns (6 pcs),North Indian Non-Veg Starter,150 g,200,5,26,8,0.5,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 48 Âµg; Zinc 2 mg; Iron 1.4 mg,tandoori prawns|grilled prawns|tandoori jhinga|prawn tikka
+170,Chicken Pakora (plate),North Indian Non-Veg Starter,180 g,340,18,24,19,2,B12 0.4 Âµg; Folate 40 Âµg,Iron 1.8 mg; Zinc 1.8 mg,chicken pakora|chicken pakoda|chicken fritter|murgh pakora
+171,Egg Pakora (4 pcs),North Indian Non-Veg Starter,160 g,280,16,13,18,2,B12 1 Âµg; Vit D 2 Âµg; Vit A 90 Âµg,Iron 1.8 mg; Phosphorus 140 mg,egg pakora|egg pakoda|anda pakora|egg bajji
+172,Chicken Spring Roll (2 pcs),North Indian Non-Veg Starter,160 g,300,32,14,13,2.5,Vit C 14 mg; B12 0.3 Âµg,Iron 1.6 mg; Potassium 240 mg,chicken spring roll|chicken roll|non veg spring roll
+173,Tangri Kebab (2 pcs),North Indian Non-Veg Starter,200 g,360,6,34,22,0.5,B12 0.5 Âµg; Niacin 9 mg,Zinc 3 mg; Iron 2.2 mg; Phosphorus 300 mg,tangri kebab|tangdi kebab|chicken drumstick kebab|tangedi
+174,Chicken Ghee Roast Kebab,North Indian Non-Veg Starter,190 g,340,7,30,21,1,Vit A 60 Âµg; B12 0.4 Âµg,Iron 2 mg; Zinc 2.2 mg,chicken ghee roast kebab|ghee roast chicken|kori ghee roast
+175,Mutton Boti Kebab (4 pcs),North Indian Non-Veg Starter,160 g,330,5,27,23,0.5,B12 2 Âµg; Niacin 5 mg,Iron 3.2 mg; Zinc 4.2 mg,mutton boti kebab|boti kebab|gosht boti|mutton boti
+176,Paneer Butter Masala,North Indian Paneer Gravy,200 g,420,18,16,32,3,Vit A 220 Âµg; Vit B2 0.3 mg,Calcium 480 mg; Phosphorus 280 mg,paneer butter masala|pbm|paneer makhani|butter paneer|makhani paneer
+177,Shahi Paneer,North Indian Paneer Gravy,200 g,440,18,16,34,2.5,Vit A 200 Âµg; Vit B2 0.3 mg,Calcium 460 mg; Phosphorus 270 mg,shahi paneer|royal paneer|shahi paneer gravy
+178,Kadai Paneer,North Indian Paneer Gravy,200 g,360,16,16,26,4,Vit C 45 mg; Vit A 120 Âµg,Calcium 440 mg; Iron 1.8 mg,kadai paneer|karahi paneer|kadhai paneer
+179,Palak Paneer,North Indian Paneer Gravy,200 g,300,12,15,22,4.5,Vit A 480 Âµg; Vit C 12 mg; Folate 90 Âµg,Iron 4 mg; Calcium 400 mg; Magnesium 70 mg,palak paneer|spinach paneer|saag paneer|hara paneer
+180,Matar Paneer,North Indian Paneer Gravy,200 g,320,20,14,20,5,Vit C 16 mg; Vit A 120 Âµg; Folate 60 Âµg,Calcium 320 mg; Iron 2 mg,matar paneer|mutter paneer|peas paneer|paneer matar
+181,Paneer Tikka Masala,North Indian Paneer Gravy,220 g,400,18,17,29,3.5,Vit A 150 Âµg; Vit C 10 mg,Calcium 460 mg; Iron 1.8 mg,paneer tikka masala|tikka masala paneer|grilled paneer curry
+182,Paneer Bhurji,North Indian Paneer Gravy,180 g,320,10,16,24,2.5,Vit A 90 Âµg; Vit C 8 mg,Calcium 440 mg; Iron 1.6 mg,paneer bhurji|scrambled paneer|bhurji paneer
+183,Methi Malai Paneer,North Indian Paneer Gravy,200 g,400,14,15,32,3,Vit A 140 Âµg; Vit C 6 mg,Calcium 420 mg; Iron 2 mg,methi malai paneer|methi paneer|malai methi paneer|fenugreek paneer
+184,Paneer Lababdar,North Indian Paneer Gravy,200 g,410,18,16,31,3,Vit A 200 Âµg; Vit B2 0.3 mg,Calcium 450 mg; Phosphorus 270 mg,paneer lababdar|lababdar paneer
+185,Paneer Do Pyaza,North Indian Paneer Gravy,200 g,360,16,15,27,3.5,Vit A 90 Âµg; Vit C 8 mg,Calcium 420 mg; Iron 1.6 mg,paneer do pyaza|do pyaza paneer|onion paneer
+186,Chilli Paneer (gravy),North Indian Paneer Gravy,200 g,380,22,16,26,3,Vit C 30 mg; Vit A 80 Âµg,Calcium 420 mg; Iron 1.6 mg,chilli paneer gravy|chili paneer gravy|chilly paneer curry
+187,Paneer Pasanda,North Indian Paneer Gravy,220 g,430,18,18,33,3,Vit A 180 Âµg; Vit B2 0.3 mg,Calcium 480 mg; Phosphorus 290 mg,paneer pasanda|pasanda paneer|stuffed paneer curry
+188,Malai Kofta (2 kofta + gravy),North Indian Veg Gravy,250 g,450,30,12,32,4,Vit A 180 Âµg; Vit C 8 mg,Calcium 280 mg; Iron 2 mg,malai kofta|kofta curry|paneer kofta|cream kofta
+189,Veg Kofta Curry,North Indian Veg Gravy,250 g,380,28,9,26,4.5,Vit A 160 Âµg; Vit C 10 mg,Iron 2 mg; Potassium 360 mg,veg kofta|vegetable kofta|kofta curry|lauki kofta
+190,Navratan Korma,North Indian Veg Gravy,250 g,400,32,10,26,5,Vit A 200 Âµg; Vit C 18 mg,Calcium 180 mg; Iron 2 mg,navratan korma|navrattan korma|mixed veg korma|nine gem korma
+191,Veg Kolhapuri,North Indian Veg Gravy,250 g,320,24,7,22,6,Vit C 24 mg; Vit A 180 Âµg,Iron 2.4 mg; Potassium 380 mg,veg kolhapuri|vegetable kolhapuri|kolhapuri
+192,Veg Jaipuri,North Indian Veg Gravy,250 g,340,26,8,23,5.5,Vit A 220 Âµg; Vit C 16 mg,Iron 2.2 mg; Potassium 360 mg,veg jaipuri|vegetable jaipuri|jaipuri
+193,Mixed Veg Curry,North Indian Veg Gravy,250 g,280,24,7,18,6,Vit A 300 Âµg; Vit C 30 mg; Folate 50 Âµg,Iron 2 mg; Potassium 400 mg,mixed veg|veg curry|mix vegetable|sabzi
+194,Veg Handi,North Indian Veg Gravy,250 g,340,26,9,23,5.5,Vit A 240 Âµg; Vit C 16 mg,Iron 2.2 mg; Potassium 380 mg,veg handi|vegetable handi|subz handi|diwani handi
+195,Dum Aloo (Kashmiri),North Indian Veg Gravy,200 g,300,34,6,16,4,Vit C 16 mg; Vit B6 0.3 mg,Potassium 540 mg; Iron 1.6 mg,dum aloo|kashmiri dum aloo|aloo dum|baby potato curry
+196,Aloo Gobi,North Indian Veg Gravy,200 g,220,26,6,11,6,Vit C 48 mg; Folate 50 Âµg,Potassium 520 mg; Iron 1.4 mg,aloo gobi|potato cauliflower|aloo gobhi|gobi aloo
+197,Bhindi Masala,North Indian Veg Gravy,180 g,200,16,4,13,6,Vit C 22 mg; Folate 95 Âµg; Vit A 60 Âµg,Iron 1.4 mg; Calcium 80 mg; Magnesium 50 mg,bhindi masala|okra masala|ladyfinger|vendakkai|bhendi
+198,Baingan Bharta,North Indian Veg Gravy,200 g,220,18,4,15,6.5,Folate 60 Âµg; Vit C 8 mg; Vit B6 0.2 mg,Potassium 420 mg; Iron 1.2 mg,baingan bharta|brinjal bharta|eggplant mash|bharta|baigan
+199,Jeera Aloo,North Indian Veg Gravy,180 g,220,30,4,10,4,Vit C 16 mg; Vit B6 0.3 mg,Potassium 520 mg; Iron 1.2 mg,jeera aloo|cumin potato|aloo jeera|zeera aloo
+200,Mushroom Masala,North Indian Veg Gravy,200 g,240,14,7,17,4,Vit B2 0.4 mg; Niacin 3 mg; Vit D 0.2 Âµg,Potassium 450 mg; Selenium 16 Âµg; Copper 0.4 mg,mushroom masala|mushroom curry|khumb masala|button mushroom curry
+201,Mushroom Matar,North Indian Veg Gravy,200 g,240,18,8,15,5.5,Vit B2 0.3 mg; Folate 70 Âµg,Potassium 420 mg; Iron 1.6 mg,mushroom matar|mushroom peas|khumb matar|matar mushroom
+202,Veg Makhanwala,North Indian Veg Gravy,250 g,400,28,9,28,4.5,Vit A 200 Âµg; Vit C 12 mg,Calcium 180 mg; Iron 2 mg,veg makhanwala|vegetable makhani|makhanwala|veg makhani
+203,Gobi Manchurian (gravy),North Indian Veg Gravy,200 g,320,36,7,16,5,Vit C 40 mg; Folate 50 Âµg,Iron 1.6 mg; Potassium 320 mg,gobi manchurian|cauliflower manchurian|gobi manchuria|manchurian gravy
+204,Veg Chettinad,North Indian Veg Gravy,250 g,300,22,7,20,6,Vit C 18 mg; Vit A 120 Âµg,Iron 2.2 mg; Potassium 360 mg,veg chettinad|vegetable chettinad|chettinad veg
+205,Stuffed Capsicum / Bharwa Shimla,North Indian Veg Gravy,200 g,280,26,7,16,5,Vit C 110 mg; Vit A 180 Âµg,Potassium 320 mg; Iron 1.6 mg,stuffed capsicum|bharwa shimla mirch|stuffed pepper|bharli mirchi
+206,Dal Makhani,North Indian Dal,200 g,330,38,14,14,9,Folate 130 Âµg; Vit B2 0.2 mg,Iron 3.6 mg; Calcium 160 mg; Magnesium 80 mg,dal makhani|maa ki dal|kali dal|black dal|dal makhni
+207,Dal Tadka,North Indian Dal,200 g,240,32,13,7,6,Folate 150 Âµg; Thiamin 0.3 mg,Iron 2.4 mg; Magnesium 60 mg; Potassium 380 mg,dal tadka|tadka dal|yellow dal|dal fry|tadka
+208,Dal Fry,North Indian Dal,200 g,260,33,13,9,6,Folate 150 Âµg; Thiamin 0.3 mg,Iron 2.6 mg; Magnesium 60 mg,dal fry|fried dal|dal tadka|toor dal fry
+209,Yellow Dal (Moong/Toor),North Indian Dal,200 g,200,30,12,4,5,Folate 160 Âµg; Thiamin 0.3 mg,Iron 2.2 mg; Magnesium 55 mg; Potassium 360 mg,yellow dal|moong dal|toor dal|arhar dal|pappu|plain dal
+210,Panchratan / Panchmel Dal,North Indian Dal,200 g,240,33,13,7,7,Folate 160 Âµg; Thiamin 0.3 mg,Iron 3 mg; Magnesium 65 mg,panchmel dal|panchratna dal|mixed dal|pancharatna|five dal
+211,Chana Masala / Chole,North Indian Dal,200 g,280,40,12,8,10,Folate 170 Âµg; Vit C 6 mg,Iron 3.6 mg; Magnesium 70 mg; Potassium 420 mg,chole|chana masala|chana|chickpea curry|chole masala|kabuli chana
+212,Pindi Chana,North Indian Dal,200 g,260,40,12,6,10,Folate 165 Âµg; Vit C 4 mg,Iron 3.4 mg; Magnesium 70 mg,pindi chana|pindi chole|rawalpindi chana|dry chana
+213,Rajma Masala,North Indian Dal,200 g,260,38,13,6,9.5,Folate 160 Âµg; Vit C 4 mg,Iron 3.4 mg; Magnesium 75 mg; Potassium 440 mg,rajma|kidney beans|rajma masala|rajmah|red beans curry
+214,Dal Palak,North Indian Dal,200 g,210,28,12,6,6,Vit A 280 Âµg; Folate 170 Âµg; Vit C 10 mg,Iron 3.4 mg; Calcium 120 mg; Magnesium 60 mg,dal palak|spinach dal|palak dal|keerai paruppu
+215,Lobia Masala,North Indian Dal,200 g,240,36,12,5,8.5,Folate 220 Âµg; Thiamin 0.3 mg,Iron 3.2 mg; Magnesium 70 mg; Potassium 420 mg,lobia|black eyed peas|lobia masala|alasandalu|cowpea curry
+216,Kala Chana Curry,North Indian Dal,200 g,250,38,12,6,11,Folate 160 Âµg; Vit C 4 mg,Iron 4 mg; Magnesium 75 mg,kala chana|black chana|brown chickpea|black gram curry
+217,Sookhi Urad Dal,North Indian Dal,180 g,230,32,13,5.5,7,Folate 130 Âµg; Thiamin 0.3 mg,Iron 2.8 mg; Magnesium 70 mg,sookhi urad dal|dry urad dal|black gram dal|urad dal dry
+218,Dal Amritsari,North Indian Dal,200 g,260,34,14,8,7.5,Folate 140 Âµg; Vit B2 0.2 mg,Iron 3 mg; Magnesium 70 mg,dal amritsari|amritsari dal|langar dal|sukhi dal
+219,Langarwali Dal,North Indian Dal,200 g,250,34,14,7,8,Folate 150 Âµg; Thiamin 0.3 mg,Iron 3.2 mg; Magnesium 75 mg,langarwali dal|langar dal|gurudwara dal|maa chole di dal
+220,Sambhar (North style),North Indian Dal,200 ml,200,30,9,5,6,Vit C 12 mg; Folate 120 Âµg; Vit A 50 Âµg,Iron 2.2 mg; Potassium 400 mg,sambar north|sambhar|mixed dal sambar|north sambar
+221,Butter Chicken,North Indian Non-Veg Gravy,250 g,480,14,32,33,2,Vit A 200 Âµg; B12 0.6 Âµg; Niacin 9 mg,Calcium 120 mg; Iron 2.2 mg; Phosphorus 280 mg,butter chicken|murgh makhani|makhani chicken|chicken makhani
+222,Chicken Tikka Masala,North Indian Non-Veg Gravy,250 g,420,14,32,27,2.5,B12 0.6 Âµg; Vit A 120 Âµg; Niacin 9 mg,Iron 2.4 mg; Zinc 2.4 mg,chicken tikka masala|ctm|tikka masala|murgh tikka masala
+223,Kadai Chicken,North Indian Non-Veg Gravy,250 g,340,12,30,20,3,Vit C 40 mg; B12 0.5 Âµg,Zinc 2.4 mg; Iron 2.4 mg,kadai chicken|karahi chicken|kadhai chicken|kadai murgh
+224,Chicken Curry (home/dhaba),North Indian Non-Veg Gravy,250 g,300,10,28,17,2,B12 0.5 Âµg; Niacin 8 mg,Iron 2.2 mg; Zinc 2.2 mg,chicken curry|murgh curry|chicken gravy|dhaba chicken|chicken masala
+225,Chicken Korma,North Indian Non-Veg Gravy,250 g,420,14,30,28,2,Vit A 60 Âµg; B12 0.5 Âµg,Calcium 90 mg; Iron 2.2 mg,chicken korma|murgh korma|korma|shahi chicken korma
+226,Chicken Rogan Josh,North Indian Non-Veg Gravy,250 g,360,12,30,22,2,B12 0.5 Âµg; Niacin 8 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken rogan josh|rogan josh chicken|roganjosh
+227,Methi Chicken,North Indian Non-Veg Gravy,250 g,330,11,30,19,3,Vit A 80 Âµg; B12 0.5 Âµg,Calcium 120 mg; Iron 2.4 mg,methi chicken|methi murgh|fenugreek chicken
+228,Chicken Saagwala,North Indian Non-Veg Gravy,250 g,320,11,30,18,3.5,Vit A 360 Âµg; Vit C 10 mg; B12 0.5 Âµg,Iron 3 mg; Calcium 130 mg,chicken saagwala|saag chicken|palak chicken|spinach chicken
+229,Chicken Do Pyaza,North Indian Non-Veg Gravy,250 g,320,13,29,18,3,Vit C 12 mg; B12 0.5 Âµg,Iron 2.2 mg; Zinc 2.2 mg,chicken do pyaza|do pyaza chicken|onion chicken
+230,Chicken Kolhapuri,North Indian Non-Veg Gravy,250 g,350,12,30,21,3.5,Vit C 16 mg; B12 0.5 Âµg,Iron 2.6 mg; Zinc 2.4 mg,chicken kolhapuri|kolhapuri chicken|spicy chicken curry
+231,Murg Lababdar,North Indian Non-Veg Gravy,250 g,420,14,30,28,2.5,Vit A 180 Âµg; B12 0.6 Âµg,Calcium 110 mg; Iron 2.4 mg,murg lababdar|chicken lababdar|lababdar chicken
+232,Chicken Chettinad (North menu),North Indian Non-Veg Gravy,250 g,340,10,30,21,2.5,Niacin 8 mg; B12 0.5 Âµg,Iron 2.4 mg; Zinc 2.4 mg,chicken chettinad|chettinad chicken|spicy chicken
+233,Mutton Rogan Josh,North Indian Non-Veg Gravy,250 g,420,10,30,30,2,B12 2.4 Âµg; Niacin 5 mg,Iron 3.6 mg; Zinc 4.5 mg; Phosphorus 240 mg,mutton rogan josh|rogan josh|gosht rogan josh|lamb rogan josh
+234,Mutton Curry (dhaba),North Indian Non-Veg Gravy,250 g,380,10,29,26,2,B12 2.2 Âµg; Niacin 5 mg,Iron 3.4 mg; Zinc 4.2 mg,mutton curry|gosht curry|mutton masala|lamb curry|dhaba mutton
+235,Mutton Korma,North Indian Non-Veg Gravy,250 g,440,12,29,32,2,B12 2.2 Âµg; Vit A 60 Âµg,Iron 3.4 mg; Zinc 4.2 mg,mutton korma|gosht korma|shahi mutton korma|lamb korma
+236,Mutton Keema (Matar),North Indian Non-Veg Gravy,200 g,360,12,27,24,3.5,B12 2.2 Âµg; Folate 50 Âµg,Iron 3.4 mg; Zinc 4.2 mg,mutton keema|keema matar|minced mutton|kheema|qeema
+237,Mutton Handi,North Indian Non-Veg Gravy,250 g,420,11,29,30,2.5,B12 2.2 Âµg; Niacin 5 mg,Iron 3.6 mg; Zinc 4.3 mg,mutton handi|gosht handi|handi mutton
+238,Egg Curry (North),North Indian Non-Veg Gravy,200 g,280,12,14,19,2.5,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 100 Âµg,Iron 1.8 mg; Phosphorus 160 mg; Selenium 20 Âµg,egg curry|anda curry|egg masala|anda masala
+239,Egg Masala / Anda Masala,North Indian Non-Veg Gravy,200 g,300,13,14,21,3,B12 1.1 Âµg; Vit A 100 Âµg,Iron 1.8 mg; Phosphorus 160 mg,anda masala|egg masala|masala egg|anda curry
+240,Fish Curry (North/Punjabi),North Indian Non-Veg Gravy,250 g,280,10,24,16,2,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,fish curry|machli curry|punjabi fish curry|fish masala
+241,Fish Masala / Machli Masala,North Indian Non-Veg Gravy,250 g,300,11,24,18,2.5,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,machli masala|fish masala|masala fish
+242,Prawn Masala (North),North Indian Non-Veg Gravy,200 g,260,10,24,14,2,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 2 mg; Iron 2 mg,prawn masala|jhinga masala|shrimp masala|prawn curry
+243,Chicken Changezi,North Indian Non-Veg Gravy,250 g,440,16,30,28,3,Vit A 90 Âµg; B12 0.6 Âµg,Calcium 110 mg; Iron 2.4 mg,chicken changezi|changezi chicken|murgh changezi
+244,Chicken Bhuna,North Indian Non-Veg Gravy,220 g,320,10,30,18,2.5,B12 0.5 Âµg; Niacin 8 mg,Iron 2.4 mg; Zinc 2.4 mg,chicken bhuna|bhuna chicken|bhuna murgh
+245,Chicken Achari,North Indian Non-Veg Gravy,250 g,340,11,30,20,2.5,B12 0.5 Âµg; Vit C 6 mg,Iron 2.4 mg; Zinc 2.4 mg,chicken achari|achari chicken|pickle chicken
+246,Murg Musallam (portion),North Indian Non-Veg Gravy,300 g,460,14,34,30,2.5,Vit A 90 Âµg; B12 0.6 Âµg; Niacin 10 mg,Zinc 3 mg; Iron 2.8 mg; Phosphorus 320 mg,murg musallam|murgh musallam|whole chicken curry|musallam
+247,Mutton Saagwala,North Indian Non-Veg Gravy,250 g,400,11,29,27,3.5,Vit A 360 Âµg; B12 2.2 Âµg; Vit C 10 mg,Iron 4 mg; Calcium 130 mg; Zinc 4.2 mg,mutton saagwala|saag mutton|palak mutton|spinach mutton
+248,Chicken Patiala,North Indian Non-Veg Gravy,250 g,420,14,31,27,2.5,Vit A 80 Âµg; B12 0.6 Âµg,Iron 2.4 mg; Zinc 2.4 mg,chicken patiala|patiala chicken|murgh patiala
+249,Chicken Kali Mirch,North Indian Non-Veg Gravy,250 g,340,10,30,20,1.5,B12 0.5 Âµg; Niacin 8 mg,Zinc 2.4 mg; Iron 2.2 mg,chicken kali mirch|black pepper chicken|kali mirch murgh|pepper chicken
+250,Fish Tikka Masala,North Indian Non-Veg Gravy,250 g,340,12,26,20,2.5,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,fish tikka masala|machli tikka masala|fish masala
+251,Tandoori Roti,Bread,60 g,120,24,4,0.8,3.5,Niacin 1.5 mg; Folate 12 Âµg,Iron 1.4 mg; Magnesium 40 mg,tandoori roti|roti|tandoori|clay oven bread
+252,Butter Tandoori Roti,Bread,65 g,160,24,4,5,3.5,Vit A 50 Âµg; Niacin 1.5 mg,Iron 1.4 mg; Magnesium 40 mg,butter roti|butter tandoori roti|makhan roti
+253,Rumali Roti,Bread,50 g,110,22,3.5,1,1.5,Niacin 1 mg,Iron 1.2 mg,rumali roti|roomali roti|handkerchief bread|thin roti
+254,Plain Naan,Bread,90 g,260,45,8,5,2,Folate 30 Âµg; Niacin 2 mg,Calcium 60 mg; Iron 2 mg,naan|plain naan|naan bread|tandoori naan
+255,Butter Naan,Bread,95 g,320,46,8,11,2,Vit A 60 Âµg; Folate 30 Âµg,Calcium 60 mg; Iron 2 mg,butter naan|makhan naan|naan butter
+256,Garlic Naan,Bread,95 g,300,46,8,9,2.5,Folate 32 Âµg; Niacin 2 mg,Calcium 70 mg; Iron 2 mg,garlic naan|lehsun naan|garlic bread naan
+257,Cheese Naan,Bread,110 g,400,47,14,17,2,Vit A 120 Âµg; B12 0.3 Âµg,Calcium 260 mg; Phosphorus 200 mg,cheese naan|cheese bread naan
+258,Cheese Garlic Naan,Bread,115 g,420,47,14,19,2.5,Vit A 120 Âµg; Folate 30 Âµg,Calcium 270 mg; Phosphorus 200 mg,cheese garlic naan|garlic cheese naan
+259,Stuffed Kulcha (Amritsari),Bread,120 g,320,50,9,9,4,Vit C 8 mg; Folate 35 Âµg,Potassium 380 mg; Iron 2.2 mg,amritsari kulcha|stuffed kulcha|kulcha|amritsari naan
+260,Aloo Kulcha,Bread,120 g,320,52,8,9,4,Vit C 12 mg; Folate 30 Âµg,Potassium 420 mg; Iron 2 mg,aloo kulcha|potato kulcha|aloo naan
+261,Paneer Kulcha,Bread,120 g,360,48,13,13,3.5,Vit A 80 Âµg; Folate 28 Âµg,Calcium 220 mg; Iron 2 mg,paneer kulcha|paneer naan|cottage cheese kulcha
+262,Onion Kulcha,Bread,115 g,310,50,8,8,4,Vit C 6 mg; Folate 30 Âµg,Potassium 280 mg; Iron 2 mg,onion kulcha|pyaz kulcha|onion naan
+263,Lachha Paratha,Bread,90 g,290,40,6,12,3.5,Niacin 2 mg; Folate 20 Âµg,Iron 1.6 mg; Magnesium 40 mg,lachha paratha|laccha paratha|layered paratha|parotta
+264,Plain Paratha (tawa),Bread,85 g,260,38,6,9,4,Niacin 2 mg; Folate 18 Âµg,Iron 1.6 mg; Magnesium 45 mg,plain paratha|tawa paratha|paratha|parantha
+265,Aloo Paratha (with butter),Bread,150 g,330,46,7,13,5,Vit C 12 mg; Vit B6 0.3 mg,Potassium 440 mg; Iron 1.8 mg,aloo paratha|potato paratha|aloo parantha|aloo paratha butter
+266,Gobi Paratha,Bread,140 g,300,42,7,11,5.5,Vit C 30 mg; Folate 45 Âµg,Iron 1.8 mg; Potassium 300 mg,gobi paratha|cauliflower paratha|gobhi parantha
+267,Paneer Paratha,Bread,150 g,360,44,13,15,4.5,Vit A 80 Âµg; Folate 25 Âµg,Calcium 240 mg; Iron 2 mg,paneer paratha|cottage cheese paratha|paneer parantha
+268,Mooli Paratha,Bread,140 g,280,42,6,10,5,Vit C 14 mg; Folate 30 Âµg,Potassium 280 mg; Iron 1.8 mg,mooli paratha|radish paratha|muli parantha
+269,Mix Veg Paratha,Bread,145 g,300,44,7,11,5.5,Vit A 240 Âµg; Vit C 14 mg,Iron 2 mg; Potassium 320 mg,mix veg paratha|vegetable paratha|veg parantha
+270,Methi Paratha,Bread,130 g,270,40,7,9,6,Vit A 120 Âµg; Folate 50 Âµg; Vit C 8 mg,Iron 2.8 mg; Calcium 120 mg,methi paratha|fenugreek paratha|methi parantha
+271,Malabar Parotta (2 pcs),Bread,180 g,480,64,9,20,3,Niacin 3 mg; Folate 30 Âµg,Iron 2.4 mg; Magnesium 50 mg,malabar parotta|parotta|kerala parotta|porotta|barotta
+272,Kerala Porotta (1 pc),Bread,90 g,240,32,4.5,10,1.5,Niacin 1.5 mg,Iron 1.2 mg,kerala porotta|porotta|parotta|barotta|layered bread
+273,Missi Roti,Bread,90 g,220,34,9,5,6,Folate 90 Âµg; Niacin 2 mg,Iron 2.2 mg; Magnesium 60 mg,missi roti|besan roti|gram flour roti
+274,Makki di Roti,Bread,90 g,180,30,4,5,4,Vit A 30 Âµg; Niacin 1.5 mg,Magnesium 50 mg; Iron 1.4 mg,makki di roti|maize roti|corn roti|makke ki roti
+275,Bhatura (1 pc),Bread,90 g,280,40,7,11,2,Folate 25 Âµg; Niacin 2 mg,Iron 1.6 mg,bhatura|bhature|fried bread|chole bhature bread
+276,Chole Bhature (plate),Bread,400 g,650,80,18,28,11,Folate 180 Âµg; Vit C 6 mg,Iron 4.4 mg; Magnesium 80 mg; Potassium 420 mg,chole bhature|chana bhatura|chole bhatura|bhature chole
+277,Puri (2 pcs),Bread,60 g,220,28,4,10,2,Niacin 1.5 mg; Folate 14 Âµg,Iron 1.2 mg,puri|poori|puris|fried puri
+278,Puri Bhaji (plate),Bread,300 g,480,60,9,22,6,Vit C 16 mg; Vit B6 0.3 mg,Potassium 520 mg; Iron 2.4 mg,puri bhaji|poori masala|puri sabzi|poori bhaji
+279,Tandoori Laccha Kulcha,Bread,110 g,300,46,8,9,3,Niacin 2 mg; Folate 25 Âµg,Iron 2 mg; Magnesium 40 mg,laccha kulcha|tandoori kulcha|layered kulcha
+280,Wheat Roti / Chapati,Bread,40 g,100,20,3.5,1,3,Niacin 1.2 mg; Folate 10 Âµg,Iron 1.4 mg; Magnesium 40 mg,roti|chapati|chapathi|phulka|wheat roti|rotli
+281,Steamed Rice (plate),Rice,250 g,200,44,4,0.4,1,Niacin 1.5 mg,Magnesium 25 mg; Phosphorus 60 mg,steamed rice|plain rice|white rice|sadam|annam|chawal|bhaat
+283,Veg Pulao,Rice,250 g,330,58,7,8,4,Vit A 220 Âµg; Vit C 8 mg,Iron 1.6 mg; Potassium 260 mg,veg pulao|vegetable pulao|pulav|pulao|pilaf
+284,Peas Pulao,Rice,250 g,320,56,8,7,5,Folate 70 Âµg; Vit C 8 mg,Iron 1.8 mg; Potassium 240 mg,peas pulao|matar pulao|mutter pulao|green peas rice
+285,Kashmiri Pulao,Rice,260 g,380,62,8,12,4,Vit A 60 Âµg; Vit C 8 mg,Iron 1.6 mg; Magnesium 40 mg,kashmiri pulao|kashmiri rice|fruit pulao|sweet pulao
+286,Veg Biryani (Mughlai),Rice,320 g,420,62,10,14,5.5,Vit A 240 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 380 mg,veg biryani|vegetable biryani|mughlai biryani|veg dum biryani
+287,Paneer Biryani,Rice,350 g,480,60,16,19,5,Vit A 110 Âµg; Folate 30 Âµg,Calcium 300 mg; Iron 2.2 mg,paneer biryani|cottage cheese biryani|paneer dum biryani
+288,Chicken Biryani (Lucknowi/Awadhi),Rice,400 g,560,64,30,19,4,B12 0.7 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg; Phosphorus 280 mg,chicken biryani|lucknowi biryani|awadhi biryani|murgh biryani
+289,Chicken Dum Biryani,Rice,400 g,580,64,30,21,4,B12 0.7 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg,chicken dum biryani|dum biryani|hyderabadi chicken biryani
+290,Mutton Dum Biryani,Rice,400 g,640,64,30,30,4,B12 2.2 Âµg; Niacin 6 mg,Iron 3.6 mg; Zinc 4.5 mg; Phosphorus 260 mg,mutton dum biryani|gosht biryani|mutton biryani|lamb dum biryani
+291,Egg Biryani,Rice,350 g,480,62,17,17,4,B12 0.9 Âµg; Vit D 1 Âµg; Vit A 100 Âµg,Iron 2.8 mg; Phosphorus 200 mg,egg biryani|anda biryani|muttai biryani
+292,Veg Fried Rice,Rice,250 g,320,54,7,8,3.5,Vit C 12 mg; Vit A 90 Âµg,Iron 1.4 mg; Potassium 220 mg,veg fried rice|vegetable fried rice|fried rice|chinese rice
+293,Schezwan Fried Rice,Rice,250 g,360,56,8,11,4,Vit C 16 mg; Vit A 80 Âµg,Iron 1.6 mg; Potassium 240 mg,schezwan fried rice|szechuan rice|schezwan rice|spicy fried rice
+294,Chicken Fried Rice,Rice,280 g,400,54,18,12,3,B12 0.4 Âµg; Niacin 5 mg,Iron 1.8 mg; Zinc 1.6 mg,chicken fried rice|chinese chicken rice|fried rice chicken
+295,Egg Fried Rice,Rice,260 g,360,54,12,11,3,B12 0.6 Âµg; Vit D 1 Âµg,Iron 1.6 mg; Phosphorus 130 mg,egg fried rice|anda fried rice|egg rice
+296,Paneer Fried Rice,Rice,270 g,400,54,13,13,3.5,Vit A 80 Âµg; Folate 25 Âµg,Calcium 220 mg; Iron 1.6 mg,paneer fried rice|cottage cheese fried rice
+297,Hyderabadi Veg Dum Biryani,Rice,330 g,440,64,11,15,5.5,Vit A 240 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 380 mg,hyderabadi veg biryani|veg dum biryani|vegetable dum biryani
+298,Prawn Biryani (Mughlai),Rice,380 g,540,62,26,20,4,B12 1.5 Âµg; Vit D 2 Âµg,Selenium 45 Âµg; Zinc 2 mg; Iron 2.6 mg,prawn biryani|jhinga biryani|shrimp biryani
+299,Curd Rice (North menu),Rice,300 g,250,42,7.5,6,1,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 200 mg; Potassium 180 mg,curd rice|dahi chawal|yogurt rice|thayir sadam
+300,Tawa Pulao,Rice,280 g,360,58,8,11,5,Vit C 30 mg; Vit A 200 Âµg,Iron 2.2 mg; Potassium 320 mg,tawa pulao|tawa pulav|mumbai tawa pulao|street pulao
+301,Veg Manchurian (dry),Indo-Chinese,180 g,300,36,7,15,5,Vit C 36 mg; Vit A 60 Âµg,Iron 1.6 mg; Potassium 320 mg,veg manchurian|vegetable manchurian dry|manchurian|veg balls
+302,Veg Manchurian (gravy),Indo-Chinese,250 g,320,40,7,15,5,Vit C 30 mg; Vit A 60 Âµg,Iron 1.6 mg; Potassium 340 mg,veg manchurian gravy|manchurian gravy|vegetable manchurian
+303,Gobi Manchurian (dry),Indo-Chinese,180 g,290,34,6,15,5,Vit C 40 mg; Folate 50 Âµg,Iron 1.6 mg; Potassium 300 mg,gobi manchurian|cauliflower manchurian|gobi manchurian dry
+304,Chilli Paneer (Indo-Chinese),Indo-Chinese,200 g,360,22,16,24,3,Vit C 30 mg; Vit A 80 Âµg,Calcium 420 mg; Iron 1.6 mg,chilli paneer|chili paneer|chilly paneer|paneer chilli
+305,Chilli Mushroom,Indo-Chinese,200 g,260,22,7,16,4,Vit C 30 mg; Vit B2 0.3 mg,Potassium 420 mg; Selenium 16 Âµg,chilli mushroom|chili mushroom|chilly mushroom|mushroom chilli
+306,Chilli Baby Corn,Indo-Chinese,200 g,280,32,6,14,4,Vit C 24 mg; Folate 40 Âµg,Iron 1.4 mg; Potassium 280 mg,chilli baby corn|baby corn chilli|chili babycorn
+307,Veg Hakka Noodles,Indo-Chinese,250 g,360,56,9,11,5,Vit C 18 mg; Vit A 120 Âµg,Iron 1.8 mg; Potassium 280 mg,hakka noodles|veg noodles|chowmein|noodles|veg hakka
+308,Schezwan Noodles,Indo-Chinese,250 g,390,56,9,14,5,Vit C 20 mg; Vit A 100 Âµg,Iron 1.8 mg; Potassium 300 mg,schezwan noodles|szechuan noodles|spicy noodles|schezwan chowmein
+309,Chicken Hakka Noodles,Indo-Chinese,280 g,420,54,20,14,4,B12 0.4 Âµg; Vit C 12 mg,Iron 2 mg; Zinc 1.6 mg,chicken hakka noodles|chicken noodles|chicken chowmein
+310,Chicken Manchurian,Indo-Chinese,250 g,360,24,26,17,2.5,Vit C 18 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2 mg,chicken manchurian|manchurian chicken|chicken balls
+311,Chilli Chicken (gravy),Indo-Chinese,250 g,380,22,28,19,2.5,Vit C 30 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2.2 mg,chilli chicken gravy|chili chicken|chilly chicken|chicken chilli gravy
+312,Chicken 65 (Indo-Chinese),Indo-Chinese,180 g,340,18,24,19,1.5,B12 0.4 Âµg; Niacin 6 mg,Iron 1.8 mg; Zinc 1.8 mg,chicken 65|chicken sixty five|fried chicken 65
+313,Veg Fried Rice + Manchurian (combo),Indo-Chinese,400 g,520,76,12,18,7,Vit C 36 mg; Vit A 120 Âµg,Iron 2.6 mg; Potassium 420 mg,fried rice manchurian|veg combo|rice manchurian combo
+314,American Chopsuey (veg),Indo-Chinese,300 g,420,64,9,14,5,Vit C 24 mg; Vit A 100 Âµg,Iron 2 mg; Potassium 320 mg,american chopsuey|chopsuey|crispy noodles|veg chopsuey
+315,Chicken Lollipop (Indo-Chinese 4 pcs),Indo-Chinese,200 g,360,14,28,21,1,B12 0.4 Âµg; Niacin 7 mg,Iron 2.2 mg; Zinc 2.2 mg,chicken lollipop|lollipop|drums of heaven
+316,Spring Roll (veg 2 pcs),Indo-Chinese,150 g,260,36,6,11,4,Vit A 200 Âµg; Vit C 20 mg,Iron 1.4 mg; Potassium 280 mg,spring roll|veg spring roll|spring rolls|vegetable roll
+317,Manchow Soup (veg),Soup,250 ml,140,20,4,5,3,Vit C 14 mg; Vit A 80 Âµg,Iron 1.2 mg; Potassium 220 mg,manchow soup|veg manchow|manchow|vegetable manchow soup
+318,Hot & Sour Soup (veg),Soup,250 ml,110,16,4,3.5,3,Vit C 12 mg; Vit A 60 Âµg,Iron 1 mg; Potassium 200 mg,hot and sour soup|hot sour soup|veg hot and sour
+319,Sweet Corn Soup (veg),Soup,250 ml,120,22,4,2,2.5,Vit A 60 Âµg; Folate 40 Âµg,Magnesium 30 mg; Potassium 180 mg,sweet corn soup|corn soup|veg sweet corn soup
+320,Chicken Manchow Soup,Soup,250 ml,170,18,11,6,2.5,B12 0.3 Âµg; Vit C 12 mg,Iron 1.2 mg; Zinc 1.2 mg,chicken manchow soup|chicken manchow|manchow chicken
+321,Chicken Sweet Corn Soup,Soup,250 ml,150,18,11,3.5,2,B12 0.3 Âµg; Vit A 50 Âµg,Iron 1 mg; Zinc 1.2 mg,chicken sweet corn soup|chicken corn soup|sweet corn chicken
+322,Paneer Chilli Garlic Noodles,Indo-Chinese,280 g,440,56,16,18,5,Vit C 14 mg; Vit A 90 Âµg,Calcium 320 mg; Iron 2 mg,paneer chilli garlic noodles|paneer noodles|chilli garlic noodles
+323,Triple Schezwan Rice,Indo-Chinese,350 g,560,78,18,20,6,Vit C 24 mg; B12 0.4 Âµg,Iron 2.6 mg; Potassium 360 mg,triple schezwan rice|triple rice|schezwan triple|combo schezwan
+324,Crispy Veg / Chilli Garlic,Indo-Chinese,200 g,320,36,6,17,4,Vit C 30 mg; Vit A 80 Âµg,Iron 1.6 mg; Potassium 280 mg,crispy veg|chilli garlic veg|crispy vegetable|honey chilli veg
+325,Dragon Chicken,Indo-Chinese,220 g,380,24,26,20,2,Vit C 24 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2 mg,dragon chicken|chicken dragon|cashew chicken chilli
+326,Pani Puri / Gol Gappa (6 pcs),Chaat,120 g,180,32,4,4,3,Vit C 8 mg; Folate 30 Âµg,Iron 1.6 mg; Potassium 220 mg,pani puri|gol gappa|golgappa|puchka|gup chup|water balls|pani patasha
+327,Bhel Puri,Chaat,150 g,220,38,6,6,4,Vit C 12 mg; Vit A 90 Âµg,Iron 2 mg; Potassium 280 mg,bhel puri|bhelpuri|bhel|jhal muri
+328,Sev Puri (6 pcs),Chaat,150 g,280,38,6,12,4,Vit C 10 mg; Folate 30 Âµg,Iron 2 mg; Potassium 280 mg,sev puri|sevpuri|sev batata puri
+329,Dahi Puri (6 pcs),Chaat,160 g,260,36,7,10,3.5,B12 0.3 Âµg; Vit C 8 mg,Calcium 140 mg; Iron 1.8 mg,dahi puri|dahi batata puri|curd puri|dahi gol gappa
+330,Papdi Chaat,Chaat,180 g,300,38,8,13,4,B12 0.3 Âµg; Vit C 8 mg,Calcium 150 mg; Iron 2 mg,papdi chaat|papri chaat|papad chaat
+331,Aloo Tikki Chaat,Chaat,220 g,320,44,8,13,5,Vit C 14 mg; Vit B6 0.3 mg,Potassium 480 mg; Iron 2.2 mg; Calcium 120 mg,aloo tikki chaat|tikki chaat|potato tikki chaat|ragda tikki
+332,Samosa Chaat,Chaat,220 g,380,48,9,17,5,Vit C 6 mg; Folate 40 Âµg,Iron 2.4 mg; Potassium 380 mg,samosa chaat|samosa chana chaat|chaat samosa
+333,Raj Kachori,Chaat,180 g,360,46,10,16,5,B12 0.3 Âµg; Vit C 8 mg,Calcium 160 mg; Iron 2.4 mg,raj kachori|raj kachauri|big kachori chaat
+334,Dahi Bhalla / Dahi Vada (2 pcs),Chaat,200 g,280,32,9,13,3.5,B12 0.3 Âµg; Folate 50 Âµg,Calcium 160 mg; Iron 2 mg,dahi bhalla|dahi vada|dahi bhalle|thayir vadai|curd vada
+335,Pav Bhaji (plate),Chaat,350 g,480,60,11,22,8,Vit A 300 Âµg; Vit C 40 mg; Vit B6 0.4 mg,Potassium 600 mg; Iron 3 mg,pav bhaji|pao bhaji|bhaji pav|mumbai pav bhaji
+336,Vada Pav,Chaat,150 g,290,42,7,11,4,Vit C 8 mg; Folate 30 Âµg,Iron 2 mg; Potassium 320 mg,vada pav|wada pav|batata vada pav|mumbai burger
+337,Misal Pav,Chaat,300 g,380,48,14,15,9,Folate 150 Âµg; Vit C 8 mg,Iron 3.6 mg; Potassium 480 mg,misal pav|misal|missal pav|usal pav
+338,Samosa (1 pc),Snack,60 g,150,22,3,6,2.5,Vit C 4 mg; Folate 20 Âµg,Potassium 220 mg; Iron 1 mg,samosa|samosas|singara|aloo samosa
+339,Kachori (1 pc),Snack,55 g,180,22,4,9,3,Folate 30 Âµg; Niacin 1 mg,Iron 1.4 mg; Magnesium 30 mg,kachori|kachauri|khasta kachori|dal kachori
+340,Aloo Chaat,Chaat,180 g,240,36,4,9,4,Vit C 14 mg; Vit B6 0.3 mg,Potassium 480 mg; Iron 1.2 mg,aloo chaat|potato chaat|aloo chat
+341,Chana Chaat,Chaat,180 g,220,32,9,6,8,Folate 140 Âµg; Vit C 8 mg,Iron 2.6 mg; Potassium 380 mg,chana chaat|chickpea chaat|chole chaat|chana chat
+342,Ragda Pattice,Chaat,280 g,360,50,11,13,8,Folate 90 Âµg; Vit C 10 mg,Iron 3 mg; Potassium 480 mg,ragda pattice|ragda patties|ragda pattis|matar pattice
+343,Kathi Roll (veg),Chaat,180 g,320,40,9,14,4,Vit C 14 mg; Vit A 120 Âµg,Iron 2 mg; Potassium 280 mg,kathi roll|veg kathi roll|veg roll|frankie|wrap
+344,Kathi Roll (chicken/egg),Chaat,200 g,400,38,20,18,3.5,B12 0.5 Âµg; Vit A 90 Âµg,Iron 2.4 mg; Zinc 1.8 mg,chicken kathi roll|egg kathi roll|chicken roll|kolkata roll
+345,Frankie (veg),Chaat,200 g,340,46,9,13,4,Vit A 120 Âµg; Vit C 12 mg,Iron 2 mg; Potassium 300 mg,frankie|veg frankie|veg wrap|mumbai frankie
+346,Dabeli,Chaat,140 g,280,42,6,10,4,Vit C 10 mg; Vit A 80 Âµg,Potassium 360 mg; Iron 2 mg,dabeli|kutchi dabeli|double roti
+347,Aloo Bonda (2 pcs),Snack,120 g,240,32,5,11,3.5,Vit C 14 mg; Vit B6 0.3 mg,Potassium 420 mg; Iron 1.4 mg,aloo bonda|batata vada|potato bonda|bonda
+348,Punugulu (plate),Snack,150 g,260,34,6,11,2.5,Folate 30 Âµg; Niacin 1 mg,Iron 1.6 mg; Magnesium 30 mg,punugulu|punukulu|dosa batter fritters|andhra snack
+349,Mirchi Bajji (chaat-style),Chaat,180 g,300,30,7,17,5,Vit C 60 mg; Vit A 80 Âµg,Iron 2 mg; Potassium 320 mg,mirchi bajji chaat|mirapakaya bajji|chilli bajji chaat|stuffed chilli
+350,Masala Puri (chaat),Chaat,220 g,320,44,9,12,6,Folate 80 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 420 mg,masala puri|masala poori|bangalore masala puri
+351,Veg Sandwich (grilled),Snack,180 g,280,40,9,9,5,Vit C 14 mg; Vit A 120 Âµg,Calcium 120 mg; Iron 1.8 mg,veg sandwich|grilled sandwich|vegetable sandwich|sandwich
+352,Bombay Masala Sandwich,Snack,200 g,320,44,9,12,6,Vit A 200 Âµg; Vit C 18 mg; Vit B6 0.3 mg,Potassium 420 mg; Iron 2 mg,bombay sandwich|masala sandwich|mumbai sandwich|veg masala sandwich
+353,Cheese Grilled Sandwich,Snack,180 g,380,42,14,17,4,Vit A 120 Âµg; B12 0.3 Âµg,Calcium 280 mg; Phosphorus 200 mg,cheese sandwich|grilled cheese|cheese grilled sandwich
+354,Paneer Tikka Sandwich,Snack,200 g,400,44,16,18,5,Vit A 100 Âµg; Vit C 8 mg,Calcium 300 mg; Iron 2 mg,paneer tikka sandwich|paneer sandwich|grilled paneer sandwich
+356,Veg Puff,Snack,80 g,220,26,4,11,2.5,Vit A 120 Âµg; Vit C 6 mg,Iron 1.2 mg; Potassium 180 mg,veg puff|vegetable puff|puff|veg patties puff
+357,Egg Puff,Snack,90 g,260,26,8,14,2,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 80 Âµg,Iron 1.4 mg; Phosphorus 100 mg,egg puff|anda puff|mutta puff
+358,Chicken Puff,Snack,90 g,280,26,11,15,2,B12 0.4 Âµg; Vit A 60 Âµg,Iron 1.4 mg; Zinc 1.2 mg,chicken puff|murgh puff|chicken patties puff
+359,Masala Maggi (plate),Snack,200 g,380,52,8,15,4,Vit A 100 Âµg; Vit C 8 mg,Iron 2 mg; Potassium 220 mg,masala maggi|maggi|veg maggi|maggie noodles
+360,Veg Burger,Snack,200 g,350,48,10,13,5,Vit C 8 mg; Vit A 100 Âµg,Calcium 120 mg; Iron 2.4 mg,veg burger|vegetable burger|aloo tikki burger|burger
+361,Chicken Burger,Snack,220 g,420,44,22,18,3,B12 0.5 Âµg; Vit A 60 Âµg,Iron 2.2 mg; Zinc 1.8 mg,chicken burger|murgh burger|crispy chicken burger
+362,French Fries (plate),Snack,150 g,320,42,4,16,4,Vit C 12 mg; Vit B6 0.3 mg,Potassium 580 mg; Iron 1 mg,french fries|fries|finger chips|aloo fries
+363,Peri Peri Fries,Snack,150 g,340,44,4.5,17,4,Vit C 14 mg; Vit A 60 Âµg,Potassium 580 mg; Iron 1.2 mg,peri peri fries|periperi fries|spicy fries
+364,Veg Momos (steamed 6 pcs),Snack,180 g,240,40,7,5,4,Vit A 150 Âµg; Vit C 12 mg,Iron 1.6 mg; Potassium 220 mg,veg momos|momos|steamed momos|dumplings|veg dumpling
+365,Chicken Momos (steamed 6 pcs),Snack,200 g,300,38,16,9,3,B12 0.4 Âµg; Vit A 60 Âµg,Iron 2 mg; Zinc 1.6 mg,chicken momos|chicken dumpling|momos chicken
+366,Fried Momos (6 pcs),Snack,200 g,340,42,8,15,4,Vit A 90 Âµg; Vit C 8 mg,Iron 1.6 mg; Potassium 220 mg,fried momos|crispy momos|kurkure momos
+367,Tandoori Momos (6 pcs),Snack,200 g,320,38,10,14,4,Vit A 100 Âµg; Vit C 10 mg,Iron 1.8 mg; Calcium 120 mg,tandoori momos|tandoori momo|grilled momos
+368,Pizza (Veg 2 slices),Snack,200 g,400,50,16,15,4,Vit A 120 Âµg; Vit C 10 mg; B12 0.3 Âµg,Calcium 280 mg; Iron 2.4 mg,pizza|veg pizza|vegetable pizza|cheese pizza
+369,Pasta (white sauce veg),Snack,250 g,420,54,14,17,4,Vit A 120 Âµg; B12 0.3 Âµg,Calcium 220 mg; Iron 2 mg,white sauce pasta|alfredo pasta|creamy pasta|veg pasta
+370,Pasta (red sauce veg),Snack,250 g,360,56,11,11,5,Vit C 18 mg; Vit A 120 Âµg,Iron 2.2 mg; Potassium 320 mg,red sauce pasta|arrabbiata pasta|tomato pasta|veg pasta
+371,Garlic Bread (with cheese 2 pcs),Snack,120 g,300,38,9,12,2.5,Vit A 80 Âµg; Folate 25 Âµg,Calcium 180 mg; Iron 1.6 mg,garlic bread|cheese garlic bread|garlic toast
+372,Onion Rings (plate),Snack,140 g,320,38,5,17,3,Vit C 6 mg; Folate 25 Âµg,Iron 1.4 mg; Potassium 180 mg,onion rings|crispy onion rings|onion fritters
+373,Cheese Corn Balls (4 pcs),Snack,150 g,340,36,9,18,3,Vit A 120 Âµg; Folate 30 Âµg,Calcium 200 mg; Iron 1.4 mg,cheese corn balls|corn cheese balls|cheese balls
+374,Hara Bhara Sandwich,Snack,180 g,300,40,9,11,6,Vit A 280 Âµg; Vit C 14 mg; Folate 70 Âµg,Iron 2.4 mg; Calcium 120 mg,hara bhara sandwich|green sandwich|spinach sandwich
+375,Club Sandwich (veg),Snack,220 g,360,46,12,14,5,Vit A 120 Âµg; Vit C 14 mg,Calcium 160 mg; Iron 2.2 mg,club sandwich|veg club sandwich|triple decker sandwich
+376,Filter Coffee (with milk & sugar),South Indian Beverage,150 ml,90,12,3,3,0,B12 0.3 Âµg; Vit B2 0.1 mg,Calcium 100 mg; Potassium 120 mg,filter coffee|kaapi|madras coffee|degree coffee|south indian coffee
+377,Filter Coffee (less sugar),South Indian Beverage,150 ml,60,7,3,3,0,B12 0.3 Âµg; Vit B2 0.1 mg,Calcium 100 mg; Potassium 120 mg,filter coffee less sugar|kaapi|sugarless coffee|light coffee
+378,Madras Filter Coffee (strong),South Indian Beverage,180 ml,100,13,3.5,3.5,0,B12 0.3 Âµg; Vit B2 0.1 mg,Calcium 110 mg; Potassium 130 mg,madras coffee|strong filter coffee|degree coffee|kumbakonam coffee
+379,Masala Chai,South Indian Beverage,150 ml,80,12,2.5,2.5,0,Vit B2 0.1 mg,Calcium 90 mg; Potassium 90 mg,masala chai|masala tea|chai|spiced tea|tea
+380,Buttermilk / Neer Mor,South Indian Beverage,200 ml,40,4,2.5,1.5,0,B12 0.3 Âµg; Vit B2 0.1 mg,Calcium 100 mg; Potassium 150 mg,buttermilk|neer mor|chaas|majjiga|moru|spiced buttermilk
+381,Spiced Buttermilk (Masala Chaas),South Indian Beverage,200 ml,45,4.5,2.5,1.5,0.5,B12 0.3 Âµg; Vit C 2 mg,Calcium 100 mg; Potassium 160 mg,masala chaas|spiced buttermilk|masala mor|masala majjiga|chaas
+382,Tender Coconut Water (glass),South Indian Beverage,250 ml,45,9,1.5,0.2,1,Vit C 4 mg,Potassium 250 mg; Magnesium 25 mg; Sodium 25 mg,tender coconut water|elaneer|nariyal pani|coconut water|bondam
+383,Rose Milk,South Indian Beverage,250 ml,180,28,6,5,0,Vit A 50 Âµg; B12 0.4 Âµg,Calcium 200 mg; Phosphorus 160 mg,rose milk|rose milk shake|gulab milk
+384,Badam Milk,South Indian Beverage,250 ml,200,24,7,8,1,Vit E 3 mg; Vit A 60 Âµg; B12 0.4 Âµg,Calcium 240 mg; Magnesium 40 mg,badam milk|almond milk|badam doodh|almond drink
+385,Jigarthanda,South Indian Beverage,300 ml,320,48,8,11,1,Vit A 50 Âµg; B12 0.4 Âµg,Calcium 220 mg; Phosphorus 180 mg,jigarthanda|madurai jigarthanda|jigar thanda
+386,Nannari Sarbath,South Indian Beverage,250 ml,120,30,0.3,0.1,0,Vit C 2 mg,Potassium 40 mg,nannari sarbath|sarsaparilla sherbet|nannari syrup|sarbath
+387,Paneer Soda / Goli Soda,South Indian Beverage,200 ml,90,23,0,0,0,â€”,Sodium 20 mg,paneer soda|goli soda|banta|rose soda|panneer soda
+388,Sukku Coffee (dry ginger),South Indian Beverage,150 ml,50,11,0.5,0.3,0.5,Vit C 1 mg,Potassium 60 mg,sukku coffee|dry ginger coffee|chukku kaapi|ginger coffee
+389,Ragi Malt,South Indian Beverage,250 ml,180,34,4.5,2,4,Folate 20 Âµg; Niacin 1 mg,Calcium 190 mg; Iron 1.8 mg; Magnesium 60 mg,ragi malt|ragi java|finger millet drink|ragi ambli|ragi porridge
+390,Lime Soda (sweet/salt),South Indian Beverage,250 ml,80,20,0.2,0,0,Vit C 20 mg,Potassium 60 mg; Sodium 30 mg,lime soda|nimbu soda|fresh lime soda|sweet lime soda|salt lime soda
+391,Sweet Lassi,North Indian Beverage,250 ml,220,32,7,7,0,B12 0.4 Âµg; Vit B2 0.2 mg,Calcium 250 mg; Phosphorus 180 mg,sweet lassi|lassi|punjabi lassi|meethi lassi
+392,Salted Lassi,North Indian Beverage,250 ml,150,12,7,8,0,B12 0.4 Âµg; Vit B2 0.2 mg,Calcium 250 mg; Sodium 200 mg,salted lassi|namkeen lassi|salt lassi|chaas lassi
+393,Mango Lassi,North Indian Beverage,250 ml,260,42,7,7,1,Vit A 120 Âµg; Vit C 14 mg; B12 0.4 Âµg,Calcium 220 mg; Potassium 240 mg,mango lassi|aam lassi|mango yogurt drink
+394,Masala Chai (cutting),North Indian Beverage,100 ml,70,11,2,2,0,Vit B2 0.1 mg,Calcium 80 mg; Potassium 80 mg,cutting chai|masala chai|chai|tea|cutting tea
+395,Adrak / Elaichi Chai,North Indian Beverage,150 ml,80,12,2.5,2.5,0,Vit B2 0.1 mg,Calcium 90 mg; Potassium 90 mg,adrak chai|ginger tea|elaichi chai|cardamom tea|masala chai
+396,Thandai,North Indian Beverage,250 ml,280,32,8,13,1.5,Vit E 3 mg; Vit A 60 Âµg; B12 0.4 Âµg,Calcium 220 mg; Magnesium 50 mg,thandai|thandai milk|holi drink|sardai
+397,Jaljeera (glass),North Indian Beverage,250 ml,30,6,0.8,0.2,0.5,Vit C 4 mg; Niacin 0.4 mg,Iron 1 mg; Potassium 120 mg,jaljeera|jal jeera|cumin drink|digestive drink
+398,Aam Panna (glass),North Indian Beverage,250 ml,90,22,0.5,0.2,0.5,Vit C 30 mg; Vit A 40 Âµg,Potassium 120 mg,aam panna|raw mango drink|kairi panna|mango panna
+399,Nimbu Pani / Shikanji,North Indian Beverage,250 ml,60,15,0.2,0,0,Vit C 20 mg,Potassium 60 mg; Sodium 30 mg,nimbu pani|shikanji|lemonade|lemon water|nimboo pani
+400,Chaas (Gujarati/Punjabi),North Indian Beverage,200 ml,45,4.5,2.5,1.5,0,B12 0.3 Âµg,Calcium 100 mg; Potassium 150 mg,chaas|buttermilk|chhachh|mattha|spiced buttermilk
+401,Rooh Afza Milk,North Indian Beverage,250 ml,200,32,6,5,0,Vit A 50 Âµg; B12 0.4 Âµg,Calcium 200 mg; Phosphorus 160 mg,rooh afza|rooh afza milk|rose sharbat milk
+402,Kesar Badam Milk,North Indian Beverage,250 ml,220,26,7,9,1,Vit E 3 mg; Vit A 60 Âµg; B12 0.4 Âµg,Calcium 240 mg; Magnesium 45 mg,kesar badam milk|saffron almond milk|kesar doodh|badam kesar
+403,Cold Coffee (with ice cream),North Indian Beverage,300 ml,280,36,7,12,0,Vit A 80 Âµg; B12 0.5 Âµg,Calcium 200 mg; Phosphorus 160 mg,cold coffee|iced coffee|cold coffee ice cream|frappe
+404,Hot Chocolate,North Indian Beverage,250 ml,240,32,8,9,1.5,Vit A 60 Âµg; B12 0.4 Âµg,Calcium 220 mg; Magnesium 50 mg,hot chocolate|hot cocoa|chocolate milk
+405,Kashmiri Kahwa,North Indian Beverage,150 ml,40,8,0.5,0.5,0.5,Vit C 2 mg; antioxidants present,Potassium 50 mg,kashmiri kahwa|kahwa|saffron green tea|kahwah
+406,Gulab Jamun (2 pcs),Dessert,100 g,300,44,4,12,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 80 mg; Phosphorus 90 mg,gulab jamun|gulab jamoon|jamun|gulab jambu
+407,Gulab Jamun with Ice Cream,Dessert,180 g,420,56,6,19,0.5,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 140 mg; Phosphorus 120 mg,gulab jamun ice cream|jamun with ice cream|hot gulab jamun
+408,Rasgulla (2 pcs),Dessert,120 g,240,42,6,5,0,B12 0.3 Âµg,Calcium 120 mg; Phosphorus 110 mg,rasgulla|rosogolla|rasgola|sponge rasgulla
+409,Rasmalai (2 pcs),Dessert,160 g,320,38,9,15,0,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 240 mg; Phosphorus 180 mg,rasmalai|ras malai|rossomalai
+410,Gajar Halwa (bowl),Dessert,150 g,320,42,5,15,3,Vit A 850 Âµg; B12 0.3 Âµg,Calcium 160 mg; Potassium 280 mg,gajar halwa|carrot halwa|gajar ka halwa|carrot pudding
+411,Moong Dal Halwa,Dessert,150 g,380,44,8,19,3,Folate 60 Âµg; Vit A 60 Âµg,Iron 2 mg; Magnesium 60 mg,moong dal halwa|mung dal halwa|dal halwa
+412,Kaju Katli (4 pcs),Dessert,60 g,280,28,6,16,1,Vit E 1 mg; Folate 20 Âµg,Magnesium 60 mg; Phosphorus 100 mg,kaju katli|kaju barfi|cashew fudge|kaju katari
+413,Jalebi (100 g),Dessert,100 g,380,60,3,14,0.5,Niacin 0.5 mg,Iron 0.8 mg,jalebi|jilebi|jilapi|imarti|sweet pretzel
+414,Jalebi with Rabri,Dessert,180 g,480,64,8,22,0.5,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 180 mg; Phosphorus 140 mg,jalebi rabri|jalebi with rabdi|jilebi rabri
+415,Rabri (bowl),Dessert,150 g,320,34,9,17,0,Vit A 120 Âµg; B12 0.5 Âµg,Calcium 280 mg; Phosphorus 200 mg,rabri|rabdi|lachha rabri|thickened milk
+416,Kheer / Payasam (bowl),Dessert,150 g,280,42,7,9,1,Vit A 60 Âµg; B12 0.4 Âµg,Calcium 220 mg; Phosphorus 160 mg,kheer|payasam|payasa|rice kheer|paal payasam|firni
+417,Semiya Payasam,Dessert,150 g,260,40,6,8,1,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 200 mg; Phosphorus 140 mg,semiya payasam|vermicelli kheer|seviyan|sevai payasam
+418,Kulfi (1 pc),Dessert,80 g,200,22,5,11,0.5,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 180 mg; Phosphorus 130 mg,kulfi|matka kulfi|malai kulfi|indian ice cream
+419,Falooda,Dessert,250 ml,360,56,8,11,1.5,Vit A 60 Âµg; B12 0.4 Âµg,Calcium 220 mg; Iron 1.4 mg,falooda|faluda|rose falooda|kulfi falooda
+420,Phirni,Dessert,150 g,220,32,5,8,0.5,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 180 mg; Phosphorus 120 mg,phirni|firni|ground rice pudding
+421,Mysore Pak (2 pcs),Dessert,80 g,320,32,4,20,1,Folate 20 Âµg,Iron 1 mg; Magnesium 30 mg,mysore pak|mysore paak|ghee mysore pak
+422,Double Ka Meetha,Dessert,150 g,380,46,8,18,1,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 180 mg; Iron 1.4 mg,double ka meetha|shahi tukda|bread halwa|hyderabadi sweet
+423,Qubani ka Meetha,Dessert,150 g,240,50,2,4,4,Vit A 200 Âµg; Vit C 4 mg,Iron 1.6 mg; Potassium 320 mg,qubani ka meetha|apricot dessert|khubani meetha
+424,Shahi Tukda,Dessert,150 g,400,48,8,20,1,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 200 mg; Iron 1.4 mg,shahi tukda|shahi tukra|double ka meetha|bread pudding
+425,Malpua (2 pcs),Dessert,120 g,360,50,5,16,1,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 90 mg; Iron 1.2 mg,malpua|malpura|amalu|pua
+426,Sandesh (2 pcs),Dessert,80 g,180,18,9,8,0,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 260 mg; Phosphorus 170 mg,sandesh|sondesh|bengali sandesh
+427,Mishti Doi (bowl),Dessert,150 g,200,30,6,6,0,B12 0.4 Âµg; Vit B2 0.2 mg,Calcium 220 mg; Phosphorus 160 mg,mishti doi|misti doi|sweet curd|sweet yogurt
+428,Cham Cham (2 pcs),Dessert,120 g,260,40,7,8,0,B12 0.3 Âµg,Calcium 180 mg; Phosphorus 120 mg,cham cham|chum chum|chom chom
+429,Soan Papdi (2 pcs),Dessert,60 g,220,30,3,11,0.5,Folate 15 Âµg,Iron 0.8 mg; Magnesium 25 mg,soan papdi|son papdi|patisa|soanpapdi
+430,Ice Cream (2 scoops vanilla),Dessert,120 g,280,32,5,15,0,Vit A 120 Âµg; B12 0.4 Âµg,Calcium 180 mg; Phosphorus 130 mg,ice cream|vanilla ice cream|icecream|scoop
+431,Fruit Custard,Dessert,180 g,220,36,5,6,3,Vit C 24 mg; Vit A 90 Âµg; B12 0.3 Âµg,Calcium 150 mg; Potassium 280 mg,fruit custard|custard|fruit salad custard|mixed fruit custard
+432,Basundi (bowl),Dessert,150 g,320,36,9,16,0,Vit A 120 Âµg; B12 0.5 Âµg,Calcium 280 mg; Phosphorus 200 mg,basundi|basoondi|rabri gujarati
+433,Boondi Ladoo (2 pcs),Dessert,100 g,320,42,5,15,1,Folate 30 Âµg; Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,boondi ladoo|bundi laddu|boondi laddoo|ladoo
+434,Besan Ladoo (2 pcs),Dessert,100 g,340,38,7,18,2,Folate 80 Âµg; Niacin 1 mg,Iron 1.8 mg; Magnesium 45 mg,besan ladoo|besan laddu|gram flour ladoo|laddoo
+435,Motichoor Ladoo (2 pcs),Dessert,100 g,320,44,5,15,1,Folate 30 Âµg,Iron 1.6 mg; Magnesium 28 mg,motichoor ladoo|motichur laddu|motichoor laddoo|ladoo
+436,Badam Halwa,Dessert,120 g,380,36,8,24,2,Vit E 5 mg; Folate 30 Âµg,Magnesium 80 mg; Calcium 90 mg,badam halwa|almond halwa|badam ka halwa
+437,Coconut Barfi (2 pcs),Dessert,80 g,280,32,3,16,2.5,Folate 12 Âµg,Magnesium 40 mg; Potassium 140 mg,coconut barfi|nariyal barfi|thengai barfi|coconut burfi
+438,Kalakand (2 pcs),Dessert,100 g,300,32,9,15,0,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 280 mg; Phosphorus 200 mg,kalakand|milk cake|kalakand barfi
+439,Pootharekulu (2 pcs),Dessert,80 g,200,32,2,8,0.5,Niacin 0.4 mg,Iron 0.8 mg,pootharekulu|putharekulu|paper sweet|andhra sweet
+440,Ariselu (2 pcs),Dessert,100 g,280,44,3,11,1,Niacin 0.5 mg; Folate 10 Âµg,Iron 1.4 mg; Magnesium 30 mg,ariselu|adhirasam|ariselu|kajjaya
+441,Shukto,Bengali,180 g,130,15,4,6,4.5,Vit A 220 Âµg; Vit C 12 mg; Folate 50 Âµg,Potassium 360 mg; Iron 1.6 mg,shukto|shukto|bengali mixed vegetable|bitter vegetable curry
+442,Aloo Posto,Bengali,150 g,200,26,4.5,9,3.5,Folate 30 Âµg; Thiamin 0.3 mg,Calcium 160 mg; Magnesium 60 mg,aloo posto|potato poppy seed|posto|aloo poshto
+443,Cholar Dal,Bengali,200 g,230,33,11.5,6,7,Folate 130 Âµg; Vit A 30 Âµg,Iron 2.6 mg; Magnesium 60 mg,cholar dal|bengali chana dal|chana dal bengali
+444,Macher Jhol,Bengali,200 g,200,9,22,9,2,Vit D 3 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,macher jhol|fish curry bengali|maach jhol|fish jhol
+445,Doi Maach,Bengali,200 g,220,7,23,11,1.5,Vit D 2 Âµg; B12 1.5 Âµg,Calcium 130 mg; Selenium 38 Âµg,doi maach|yogurt fish curry|dahi machli bengali
+446,Shorshe Ilish,Bengali,200 g,280,5,23,18,1,Vit D 4 Âµg; B12 2 Âµg; Omega-3 high,Selenium 40 Âµg; Iron 1.6 mg,shorshe ilish|hilsa mustard|ilish mach|mustard fish
+447,Kosha Mangsho,Bengali,250 g,420,11,29,29,2,B12 2.4 Âµg; Niacin 5 mg,Iron 3.6 mg; Zinc 4.5 mg,kosha mangsho|bengali mutton|spicy mutton bengali|mangsho
+448,Chingri Malai Curry,Bengali,220 g,320,10,22,22,1.5,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 2 mg,chingri malai curry|prawn malai curry|malai chingri|coconut prawn curry
+449,Luchi (4 pcs),Bengali,120 g,320,40,6,15,1.5,Niacin 1.5 mg; Folate 20 Âµg,Iron 1.4 mg,luchi|bengali puri|maida puri|loochi
+450,Mishti Pulao,Bengali,250 g,360,60,6,11,2,Vit A 50 Âµg; Folate 20 Âµg,Iron 1.4 mg; Potassium 180 mg,mishti pulao|sweet pulao|basanti pulao|bengali sweet rice
+451,Gujarati Thali,Gujarati,700 g,700,100,18,24,12,Vit A 300 Âµg; Vit C 20 mg; Folate 120 Âµg,Iron 4 mg; Calcium 200 mg; Potassium 800 mg,gujarati thali|gujju thali|kathiyawadi thali|gujarati meals
+452,Dhokla (4 pcs),Gujarati,160 g,240,40,9,5,4,Folate 90 Âµg; Thiamin 0.2 mg,Iron 1.8 mg; Magnesium 40 mg,dhokla|khaman dhokla|dhokra|steamed gram cake
+453,Khaman (4 pcs),Gujarati,160 g,260,36,12,8,6,Folate 120 Âµg; Thiamin 0.2 mg,Iron 2.2 mg; Magnesium 50 mg,khaman|khaman dhokla|nylon khaman|besan dhokla
+454,Khandvi (6 pcs),Gujarati,150 g,200,24,9,7,4.5,Folate 90 Âµg; Vit A 40 Âµg,Iron 1.6 mg; Calcium 60 mg,khandvi|patuli|dahivada gujarati|gram flour rolls
+455,Thepla (2 pcs),Gujarati,120 g,230,35,7.5,7,6,Vit A 120 Âµg; Folate 50 Âµg,Iron 2.8 mg; Calcium 110 mg,thepla|methi thepla|gujarati paratha|theplas
+456,Undhiyu,Gujarati,200 g,280,32,8,14,9,Vit A 280 Âµg; Vit C 24 mg; Folate 110 Âµg,Iron 2.8 mg; Potassium 480 mg,undhiyu|undhiyo|umbadiyu|mixed vegetable gujarati
+457,Handvo (slice),Gujarati,120 g,220,32,8,7,4.5,Folate 60 Âµg; Vit A 60 Âµg,Iron 2 mg; Magnesium 50 mg,handvo|ondhwo|savory cake|lentil cake
+458,Fafda Jalebi (plate),Gujarati,200 g,480,64,10,20,4,Folate 40 Âµg; Niacin 1 mg,Iron 2 mg; Magnesium 40 mg,fafda jalebi|fafda|ganthiya jalebi|gujarati snack
+459,Sev Tameta,Gujarati,180 g,220,20,5,13,3.5,Vit C 30 mg; Vit A 90 Âµg; Lycopene present,Iron 1.8 mg; Potassium 320 mg,sev tameta|sev tomato|sev tamatar|tameta nu shaak
+460,Gujarati Kadhi (bowl),Gujarati,200 ml,110,12,5,4.5,1,B12 0.3 Âµg; Vit A 30 Âµg,Calcium 160 mg; Potassium 180 mg,gujarati kadhi|kadhi|sweet kadhi|khatti meethi kadhi
+461,Misal Pav (Maharashtrian),Maharashtrian,300 g,380,48,14,15,9,Folate 150 Âµg; Vit C 8 mg,Iron 3.6 mg; Potassium 480 mg,misal pav|misal|kolhapuri misal|puneri misal|usal
+462,Puran Poli (1 pc),Maharashtrian,100 g,280,48,7,7,4,Folate 90 Âµg; Niacin 1 mg,Iron 2 mg; Magnesium 50 mg,puran poli|puran poli|holige|obbattu|bobbatlu
+463,Sabudana Khichdi,Maharashtrian,200 g,320,52,6,10,2.5,Niacin 0.5 mg; Folate 12 Âµg,Magnesium 55 mg; Potassium 120 mg,sabudana khichdi|sago khichdi|sabudana|tapioca khichdi
+464,Vada Pav (Maharashtrian),Maharashtrian,150 g,290,42,7,11,4,Vit C 8 mg; Folate 30 Âµg,Iron 2 mg; Potassium 320 mg,vada pav|wada pav|batata vada pav|mumbai vada pav
+465,Thalipeeth,Maharashtrian,120 g,210,34,6.5,5.5,5.5,Folate 50 Âµg; Niacin 1 mg,Iron 2.6 mg; Magnesium 70 mg,thalipeeth|multigrain flatbread|bhajani thalipeeth
+466,Zunka Bhakar,Maharashtrian,250 g,320,46,11,10,8,Folate 130 Âµg; Niacin 1.5 mg,Iron 3 mg; Magnesium 90 mg,zunka bhakar|jhunka bhakri|pithla bhakri|besan zunka
+467,Kothimbir Vadi (4 pcs),Maharashtrian,140 g,240,28,8,11,5,Folate 90 Âµg; Vit A 120 Âµg,Iron 2.4 mg; Magnesium 50 mg,kothimbir vadi|coriander fritters|cilantro vadi
+468,Bharli Vangi,Maharashtrian,180 g,180,16,5,11,6.5,Folate 40 Âµg; Vit C 8 mg,Magnesium 80 mg; Potassium 380 mg,bharli vangi|stuffed brinjal|stuffed eggplant maharashtrian
+469,Solkadhi (glass),Maharashtrian,200 ml,90,6,1.5,7,1,Vit C 4 mg; antioxidants present,Calcium 60 mg; Potassium 180 mg,solkadhi|sol kadhi|kokum coconut drink|sola kadi
+470,Pithla Bhakri,Maharashtrian,250 g,300,42,10,10,7,Folate 120 Âµg; Niacin 1.5 mg,Iron 3 mg; Magnesium 80 mg,pithla bhakri|pithle|besan curry bhakri|zunka
+471,Sarson da Saag + Makki Roti,Punjabi,350 g,420,40,12,24,9,Vit A 600 Âµg; Vit C 30 mg; Folate 120 Âµg,Iron 5 mg; Calcium 280 mg; Potassium 520 mg,sarson da saag|sarson saag|makki roti|mustard greens|saag makki
+472,Amritsari Chole Kulcha,Punjabi,400 g,600,84,18,22,12,Folate 180 Âµg; Vit C 6 mg,Iron 4.4 mg; Potassium 480 mg,amritsari chole kulcha|chole kulche|chana kulcha|kulcha chole
+473,Dal Makhani + Naan (combo),Punjabi,400 g,590,84,22,19,11,Folate 130 Âµg; Vit A 60 Âµg,Iron 4.4 mg; Calcium 220 mg,dal makhani naan|dal makhani combo|dal naan
+474,Rajma Chawal (plate),Punjabi,400 g,480,82,17,7,11,Folate 160 Âµg; Vit C 4 mg,Iron 4 mg; Magnesium 90 mg; Potassium 520 mg,rajma chawal|rajma rice|kidney beans rice|rajma chaval
+475,Chole Chawal (plate),Punjabi,400 g,500,84,16,10,13,Folate 170 Âµg; Vit C 6 mg,Iron 4.4 mg; Magnesium 80 mg,chole chawal|chana rice|chole rice|chickpea rice
+476,Kadhi Chawal (plate),Punjabi,400 g,420,68,12,11,4,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 200 mg; Iron 2.4 mg,kadhi chawal|kadhi rice|punjabi kadhi rice|kadi chawal
+477,Stuffed Paratha Thali,Punjabi,450 g,620,88,16,24,9,Vit A 200 Âµg; Vit C 14 mg; B12 0.3 Âµg,Calcium 220 mg; Iron 3.4 mg,stuffed paratha thali|paratha thali|punjabi paratha meal
+478,Punjabi Lassi (tall with malai),Punjabi,350 ml,320,36,9,16,0,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 300 mg; Phosphorus 220 mg,punjabi lassi|malai lassi|tall lassi|sweet lassi
+479,Aloo Wadi,Punjabi,180 g,240,26,8,12,4,Folate 40 Âµg; Vit C 8 mg,Iron 2 mg; Potassium 360 mg,aloo wadi|punjabi wadi|wadi aloo|dal wadi curry
+480,Pindi Chana + Bhatura,Punjabi,400 g,620,80,18,26,12,Folate 165 Âµg; Vit C 4 mg,Iron 4.6 mg; Magnesium 80 mg,pindi chana bhatura|chole bhature|pindi chole bhatura
+481,Mutton Nihari,Mughlai,300 g,480,14,30,34,1.5,B12 2.4 Âµg; Niacin 5 mg,Iron 4 mg; Zinc 4.5 mg,mutton nihari|nihari|gosht nihari|nihari mutton
+482,Chicken Nihari,Mughlai,300 g,420,14,30,27,1.5,B12 0.6 Âµg; Niacin 8 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken nihari|murgh nihari|nihari chicken
+483,Mutton Korma (Awadhi),Mughlai,250 g,460,14,29,33,2,B12 2.2 Âµg; Vit A 60 Âµg,Iron 3.6 mg; Zinc 4.2 mg,mutton korma|awadhi korma|gosht korma|shahi korma
+484,Murgh Musallam,Mughlai,300 g,460,14,34,30,2.5,Vit A 90 Âµg; B12 0.6 Âµg; Niacin 10 mg,Zinc 3 mg; Iron 2.8 mg,murgh musallam|murg musallam|whole chicken mughlai
+485,Galouti Kebab (4 pcs),Mughlai,140 g,320,8,24,21,0.5,B12 2 Âµg; Niacin 4 mg,Iron 3.2 mg; Zinc 4 mg,galouti kebab|galawati kebab|lucknowi kebab|melt in mouth kebab
+486,Shami Kebab (4 pcs),Mughlai,160 g,300,12,24,17,3,B12 2 Âµg; Folate 40 Âµg,Iron 3 mg; Zinc 3.8 mg,shami kebab|shaami kebab|mutton shami|chana mutton kebab
+487,Mutton Biryani (Awadhi plate),Mughlai,400 g,640,64,30,30,4,B12 2.2 Âµg; Niacin 6 mg,Iron 3.6 mg; Zinc 4.5 mg,awadhi mutton biryani|lucknowi biryani|mutton dum biryani
+488,Sheermal (1 pc),Mughlai,90 g,260,42,7,7,1.5,Vit A 60 Âµg; Folate 25 Âµg,Calcium 80 mg; Iron 1.6 mg,sheermal|shirmal|saffron bread|sweet naan
+489,Nahari Kulcha,Mughlai,110 g,280,46,8,7,2.5,Niacin 2 mg; Folate 25 Âµg,Iron 1.8 mg; Calcium 60 mg,nahari kulcha|nihari kulcha|kulcha
+490,Phirni (Awadhi),Mughlai,150 g,220,32,5,8,0.5,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 180 mg; Phosphorus 120 mg,phirni|firni|awadhi phirni|rice pudding
+491,Dal Baati Churma (plate),Rajasthani,400 g,720,90,18,32,10,Folate 140 Âµg; Vit A 60 Âµg,Iron 4 mg; Magnesium 90 mg,dal baati churma|dal bati|baati churma|rajasthani dal bati
+492,Gatte ki Sabzi,Rajasthani,200 g,260,28,10,12,5,Folate 110 Âµg; Vit A 40 Âµg,Calcium 150 mg; Iron 2.4 mg,gatte ki sabzi|gatta curry|besan gatte|gatte
+493,Ker Sangri,Rajasthani,150 g,200,18,5,12,8,Vit A 60 Âµg; Vit C 6 mg,Iron 2.6 mg; Potassium 380 mg,ker sangri|kair sangri|rajasthani dry vegetable
+494,Laal Maas,Rajasthani,250 g,440,8,30,32,2,B12 2.4 Âµg; Niacin 5 mg,Iron 4 mg; Zinc 4.5 mg,laal maas|lal maas|red mutton curry|rajasthani mutton
+495,Pyaaz Kachori (1 pc),Rajasthani,80 g,220,26,5,11,3,Folate 30 Âµg; Vit C 4 mg,Iron 1.4 mg; Potassium 180 mg,pyaaz kachori|onion kachori|pyaz kachori|kachori
+496,Mirchi Vada (1 pc),Rajasthani,100 g,240,26,6,13,4,Vit C 50 mg; Folate 30 Âµg,Iron 1.6 mg; Potassium 260 mg,mirchi vada|mirchi bada|jodhpuri mirchi vada|chilli vada
+497,Bajre ki Roti + Lehsun Chutney,Rajasthani,120 g,200,32,6,5,5,Niacin 1.5 mg; Folate 20 Âµg,Iron 3 mg; Magnesium 80 mg,bajre ki roti|bajra roti|pearl millet roti|lehsun chutney
+498,Besan Gatta Curry,Rajasthani,200 g,280,30,11,13,5,Folate 110 Âµg; Vit A 30 Âµg,Iron 2.4 mg; Calcium 140 mg,besan gatta curry|gatta curry|gatte ki sabzi|gram flour dumpling curry
+499,Churma Ladoo (2 pcs),Rajasthani,120 g,360,50,6,16,3,Folate 30 Âµg; Niacin 1 mg,Iron 2 mg; Magnesium 50 mg,churma ladoo|churma laddu|rajasthani ladoo
+500,Rajasthani Kadhi,Rajasthani,200 ml,130,13,5,6.5,1.5,B12 0.3 Âµg; Vit A 30 Âµg,Calcium 160 mg; Potassium 180 mg,rajasthani kadhi|kadhi|besan kadhi
+501,Pizza Dosa,South Indian Tiffin,220 g,380,52,11,14,4,Vit A 120 Âµg; Vit C 10 mg,Calcium 200 mg; Iron 1.8 mg,pizza dosa|cheese pizza dosa|fusion dosa
+502,Chocolate Dosa,South Indian Tiffin,200 g,360,56,6,12,2,Vit A 40 Âµg; B12 0.2 Âµg,Calcium 80 mg; Iron 1.4 mg,chocolate dosa|choco dosa|nutella dosa|kids dosa
+503,Jini Dosa,South Indian Tiffin,220 g,360,52,8,13,4,Vit C 18 mg; Vit A 90 Âµg,Iron 1.8 mg; Potassium 320 mg,jini dosa|jhini dosa|mumbai jini dosa|stuffed dosa
+504,Butter Masala Dosa,South Indian Tiffin,270 g,360,50,6,15,4,Vit A 90 Âµg; Vit C 10 mg,Potassium 480 mg; Iron 1.8 mg,butter masala dosa|butter dosa|makhan masala dosa
+505,Kal Dosa (2 pcs),South Indian Tiffin,200 g,240,44,6,4,2,Folate 28 Âµg,Iron 1.2 mg; Magnesium 24 mg,kal dosa|kallappam|soft dosa|kal dose
+506,Kuzhi Paniyaram (6 pcs),South Indian Tiffin,150 g,220,38,6,5,2,Folate 24 Âµg; Thiamin 0.1 mg,Iron 1.6 mg; Magnesium 30 mg,kuzhi paniyaram|paniyaram|appe|gunta ponganalu|paddu
+507,Sweet Paniyaram (4 pcs),South Indian Tiffin,120 g,240,42,4,6,1.5,Niacin 0.5 mg,Iron 1.2 mg; Magnesium 24 mg,sweet paniyaram|sweet appe|nei appam|unniyappam
+508,Uthappam Podi,South Indian Tiffin,180 g,220,38,6,5.5,2.5,Folate 26 Âµg,Iron 1.8 mg; Magnesium 30 mg,uthappam podi|podi uthappam|podi uttapam
+509,Davangere Benne Dosa,South Indian Tiffin,180 g,340,50,6,13,2,Vit A 70 Âµg; Folate 24 Âµg,Iron 1.4 mg; Calcium 30 mg,davangere benne dosa|benne dosa|butter dosa karnataka
+510,Rava Kichadi,South Indian Tiffin,200 g,260,42,7,7,3.5,Vit A 180 Âµg; Vit C 8 mg,Iron 1.6 mg; Potassium 240 mg,rava kichadi|rava khichdi|kichadi|sooji kichadi
+511,Semiya Upma,South Indian Tiffin,200 g,230,42,6,4,2.5,Vit A 190 Âµg; Folate 22 Âµg,Iron 1.2 mg; Potassium 200 mg,semiya upma|vermicelli upma|shavige bath|seviyan upma
+512,Aval Upma (poha),South Indian Tiffin,200 g,250,44,5,6,2.5,Folate 20 Âµg; Vit C 6 mg,Iron 3.6 mg; Potassium 230 mg,aval upma|poha|avalakki|flattened rice upma
+513,Godhuma Rava Upma,South Indian Tiffin,200 g,230,40,7,5,5,Folate 30 Âµg; Niacin 1 mg,Iron 1.8 mg; Magnesium 50 mg,godhuma rava upma|wheat rava upma|broken wheat upma|dalia upma
+514,Millet Pongal,South Indian Tiffin,200 g,260,44,9,5.5,5,Folate 30 Âµg; Niacin 1 mg,Iron 2.2 mg; Magnesium 70 mg,millet pongal|siruthaniya pongal|foxtail millet pongal
+515,Sakkarai Pongal (sweet),South Indian Tiffin,200 g,320,56,6,8,2.5,Vit A 30 Âµg; Folate 20 Âµg,Iron 2 mg; Magnesium 40 mg,sakkarai pongal|sweet pongal|chakkara pongali|sarkarai pongal
+516,Idiyappam (plain 3 pcs),South Indian Tiffin,150 g,240,51,4,2,1.5,Folate 8 Âµg,Iron 1 mg; Magnesium 14 mg,idiyappam|string hoppers|noolputtu|sevai|nool appam
+517,Kal Appam,South Indian Tiffin,100 g,160,32,3,2.5,1,Folate 10 Âµg,Calcium 18 mg; Magnesium 14 mg,kal appam|kallappam|vellayappam|soft appam
+518,Vellai Paniyaram (2 pcs),South Indian Tiffin,120 g,180,30,4,5,1.5,Folate 18 Âµg,Iron 1.2 mg; Magnesium 20 mg,vellai paniyaram|white paniyaram|uppu paniyaram
+519,Karadaiyan / Adai Sweet,South Indian Tiffin,120 g,220,38,6,5,4,Folate 40 Âµg; Thiamin 0.2 mg,Iron 1.6 mg; Magnesium 40 mg,karadaiyan nombu adai|sweet adai|kara adai
+520,Ragi Mudde (1 pc),South Indian Tiffin,150 g,210,45,4.5,0.9,6,Folate 18 Âµg,Calcium 220 mg; Iron 2.5 mg; Magnesium 90 mg,ragi mudde|ragi ball|ragi sangati|finger millet ball|ragi muddhe
+521,Akki Roti (1 pc),South Indian Tiffin,120 g,140,27,2.5,2.5,1.5,Niacin 0.8 mg,Iron 0.8 mg; Magnesium 20 mg,akki roti|rice roti|akki rotti
+522,Pathiri (2 pcs),South Indian Tiffin,120 g,200,44,3.6,0.8,1.6,Niacin 1 mg,Iron 0.8 mg,pathiri|ari pathiri|rice roti kerala|malabar pathiri
+523,Kerala Appam (lacy 2 pcs),South Indian Tiffin,120 g,180,35,3,3,1.5,Folate 12 Âµg,Calcium 20 mg; Magnesium 14 mg,kerala appam|lace appam|palappam|vellayappam|appam
+524,Vegetable Stew (Kerala bowl),South Indian Curry,200 ml,230,18,4,16,4,Vit A 200 Âµg; Vit C 8 mg,Potassium 360 mg; Magnesium 30 mg,vegetable stew|kerala stew|veg ishtu|white stew
+525,Egg Appam,South Indian Tiffin,160 g,240,35,9,8,1.5,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 60 Âµg,Calcium 30 mg; Phosphorus 100 mg,egg appam|mutta appam|nutts appam|egg hopper
+526,Mango Pachadi,South Indian Curry,100 g,90,16,1,2.5,1.5,Vit C 22 mg; Vit A 60 Âµg,Potassium 120 mg,mango pachadi|maangai pachadi|sweet mango|vethu pachadi
+527,Vendakka (Okra) Poriyal,South Indian Curry,120 g,110,11,3,6,5.5,Folate 90 Âµg; Vit C 18 mg,Calcium 80 mg; Magnesium 50 mg,vendakka poriyal|okra fry|bhindi poriyal|ladyfinger curry
+528,Cabbage Poriyal,South Indian Curry,120 g,100,10,3,5.5,4.5,Vit C 30 mg; Folate 40 Âµg,Potassium 200 mg; Calcium 40 mg,cabbage poriyal|muttaikose poriyal|cabbage fry|patta gobi poriyal
+529,Beetroot Poriyal,South Indian Curry,120 g,115,14,2.5,5.5,4.5,Folate 120 Âµg; Vit C 6 mg,Potassium 320 mg; Iron 1 mg,beetroot poriyal|beet fry|beetroot curry
+530,Carrot Beans Poriyal,South Indian Curry,120 g,110,12,3,5.5,4.5,Vit A 800 Âµg; Vit C 6 mg; Folate 40 Âµg,Potassium 240 mg; Iron 1 mg,carrot beans poriyal|carrot beans fry|carrot poriyal
+531,Keerai Masiyal,South Indian Curry,120 g,80,7,4,4,4,Vit A 480 Âµg; Vit C 18 mg; Folate 120 Âµg,Iron 4.2 mg; Calcium 110 mg,keerai masiyal|spinach mash|palak masiyal|greens curry
+532,Murungakkai Sambar,South Indian Curry,200 ml,165,26,8,3,6.5,Vit C 28 mg; Folate 90 Âµg; Vit A 70 Âµg,Iron 2.2 mg; Potassium 440 mg,murungakkai sambar|drumstick sambar|munagakaya sambar
+533,Paruppu Urundai Kuzhambu,South Indian Curry,200 g,220,28,11,8,6,Folate 140 Âµg; Vit C 4 mg,Iron 3 mg; Magnesium 60 mg,paruppu urundai kuzhambu|lentil ball curry|dal dumpling curry
+534,Ennai Kathirikai,South Indian Curry,150 g,170,19,4,9,6.5,Folate 40 Âµg; Vit C 6 mg,Iron 1.8 mg; Potassium 360 mg,ennai kathirikai|stuffed brinjal|oil brinjal|gutti vankaya
+535,Urulai Roast (potato),South Indian Curry,150 g,180,28,3,7,4,Vit C 16 mg; Vit B6 0.3 mg,Potassium 500 mg; Iron 1 mg,urulai roast|potato roast|aloo roast|urulaikizhangu varuval
+536,Avarakkai Poriyal,South Indian Curry,120 g,110,12,3.5,5.5,5,Folate 70 Âµg; Vit C 8 mg,Iron 1.4 mg; Potassium 240 mg,avarakkai poriyal|broad beans fry|flat beans curry|chikkudukaya
+537,Chow Chow Kootu,South Indian Curry,150 g,150,18,7,5,5,Folate 90 Âµg; Vit C 6 mg,Iron 1.8 mg; Potassium 280 mg,chow chow kootu|chayote kootu|chowchow curry|seemai kathirikai
+538,Pavakkai (Bitter Gourd) Pitlai,South Indian Curry,150 g,160,22,7,5,6,Vit C 30 mg; Folate 70 Âµg,Iron 2 mg; Potassium 320 mg,pavakkai pitlai|bitter gourd curry|karela pitlai|kakarakaya
+539,More Kuzhambu (ash gourd),South Indian Curry,200 ml,110,9,4,6.5,2,B12 0.2 Âµg; Vit C 4 mg,Calcium 160 mg; Potassium 180 mg,more kuzhambu|mor kuzhambu|majjiga pulusu|buttermilk curry
+540,Idli Podi (with gingelly oil),South Indian Chutney,30 g,110,8,4,7,3,Niacin 1 mg,Iron 2 mg; Calcium 50 mg,idli podi|gun powder|milagai podi|chutney powder|gunpowder
+541,Paruppu Podi,South Indian Chutney,25 g,90,10,5,3.5,3,Folate 30 Âµg; Thiamin 0.1 mg,Iron 1.8 mg; Magnesium 40 mg,paruppu podi|dal powder|kandi podi|lentil powder
+542,Curry Leaf Podi,South Indian Chutney,25 g,80,8,3.5,4,3,Vit A 90 Âµg; Folate 20 Âµg,Iron 2.4 mg; Calcium 90 mg,curry leaf podi|karuveppilai podi|karivepaku podi
+543,Tomato Thokku,South Indian Chutney,50 g,100,12,2,5,2.5,Vit C 16 mg; Vit A 60 Âµg; Lycopene present,Potassium 180 mg; Iron 0.8 mg,tomato thokku|thakkali thokku|tomato pickle|tomato relish
+544,Brinjal Gothsu,South Indian Curry,150 g,110,15,4,4,4.5,Folate 50 Âµg; Vit C 6 mg,Iron 1.4 mg; Potassium 280 mg,brinjal gothsu|gothsu|kathirikai gothsu|tiffin sambar
+545,Kara Chutney (red),South Indian Chutney,40 g,70,7,1.8,4,2,Vit C 14 mg; Vit A 60 Âµg,Iron 1 mg; Potassium 120 mg,kara chutney|red chutney|spicy chutney|kara chammanthi
+546,Pudina Chutney (S. Indian),South Indian Chutney,40 g,50,5,1.5,2.5,1.5,Vit A 120 Âµg; Vit C 14 mg; Folate 20 Âµg,Iron 1.2 mg; Calcium 50 mg,pudina chutney|mint chutney|pudhina chutney|mint dip
+547,Ginger (Allam) Chutney,South Indian Chutney,40 g,60,9,1.5,2,1.5,Vit C 4 mg; Niacin 0.4 mg,Potassium 140 mg; Magnesium 20 mg,ginger chutney|allam pachadi|inji chutney|adrak chutney
+548,Gongura Pachadi,South Indian Chutney,50 g,110,9,3,7,3,Vit A 200 Âµg; Vit C 18 mg; Folate 40 Âµg,Iron 3 mg; Calcium 80 mg,gongura pachadi|sorrel chutney|pulicha keerai|gongura
+549,Vatha Kuzhambu Podi mix,South Indian Chutney,25 g,90,12,2.5,4,2.5,Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,vatha kuzhambu podi|kuzhambu powder|puli kuzhambu mix
+550,Paruppu Thogayal,South Indian Chutney,40 g,120,11,6,6,3.5,Folate 40 Âµg; Thiamin 0.1 mg,Iron 2 mg; Magnesium 40 mg,paruppu thogayal|dal chutney|lentil thogayal|thuvaiyal
+551,Paneer Kalimirch,North Indian Paneer Gravy,200 g,380,12,16,30,2,Vit A 120 Âµg; Vit B2 0.3 mg,Calcium 440 mg; Phosphorus 270 mg,paneer kalimirch|black pepper paneer|kali mirch paneer
+552,Paneer Korma,North Indian Paneer Gravy,220 g,420,18,16,32,3,Vit A 200 Âµg; Vit B2 0.3 mg,Calcium 460 mg; Phosphorus 280 mg,paneer korma|shahi paneer korma|korma paneer
+553,Paneer Makhani,North Indian Paneer Gravy,200 g,430,18,16,33,2.5,Vit A 220 Âµg; Vit B2 0.3 mg,Calcium 470 mg; Phosphorus 280 mg,paneer makhani|paneer butter masala|makhani paneer|pbm
+554,Paneer Jalfrezi,North Indian Paneer Gravy,220 g,340,18,15,24,4,Vit C 50 mg; Vit A 120 Âµg,Calcium 420 mg; Iron 1.8 mg,paneer jalfrezi|jalfrezi paneer|paneer capsicum
+555,Paneer Hyderabadi,North Indian Paneer Gravy,220 g,400,16,16,30,3,Vit A 150 Âµg; Vit C 8 mg,Calcium 440 mg; Iron 1.8 mg,paneer hyderabadi|hyderabadi paneer
+556,Paneer Angara,North Indian Paneer Gravy,220 g,410,16,16,31,3,Vit A 180 Âµg; Vit C 8 mg,Calcium 450 mg; Iron 1.8 mg,paneer angara|angara paneer|smoky paneer
+557,Paneer Khurchan,North Indian Paneer Gravy,200 g,380,14,16,28,3,Vit A 120 Âµg; Vit C 10 mg,Calcium 440 mg; Iron 1.6 mg,paneer khurchan|khurchan paneer|shredded paneer
+558,Achari Paneer,North Indian Paneer Gravy,200 g,360,14,15,28,3,Vit A 100 Âµg; Vit C 6 mg,Calcium 430 mg; Iron 1.6 mg,achari paneer|pickle paneer|achari paneer masala
+559,Paneer Reshmi Handi,North Indian Paneer Gravy,220 g,420,18,16,32,3,Vit A 180 Âµg; Vit B2 0.3 mg,Calcium 460 mg; Phosphorus 280 mg,paneer reshmi handi|reshmi paneer|handi paneer
+560,Chaman / Kashmiri Paneer,North Indian Paneer Gravy,200 g,360,14,16,27,2.5,Vit A 90 Âµg; Vit C 6 mg,Calcium 440 mg; Iron 1.6 mg,chaman|kashmiri paneer|chaman qaliya|kashmiri chaman
+561,Methi Chaman,North Indian Paneer Gravy,200 g,340,13,15,26,3.5,Vit A 140 Âµg; Vit C 6 mg; Folate 40 Âµg,Iron 2 mg; Calcium 420 mg,methi chaman|methi paneer|fenugreek paneer chaman
+562,Veg Diwani Handi,North Indian Veg Gravy,250 g,360,26,9,24,5.5,Vit A 240 Âµg; Vit C 16 mg,Iron 2.2 mg; Potassium 380 mg,veg diwani handi|diwani handi|subz handi|vegetable handi
+563,Subz Miloni,North Indian Veg Gravy,250 g,320,24,8,21,6,Vit A 280 Âµg; Vit C 18 mg,Iron 2.2 mg; Potassium 380 mg,subz miloni|sabz miloni|mixed vegetable curry
+564,Veg Hyderabadi,North Indian Veg Gravy,250 g,340,24,8,23,5.5,Vit A 200 Âµg; Vit C 14 mg,Iron 2.4 mg; Potassium 360 mg,veg hyderabadi|hyderabadi vegetable|veg hyderabadi curry
+565,Lauki Kofta,North Indian Veg Gravy,250 g,320,24,8,22,5,Vit A 160 Âµg; Vit C 10 mg,Potassium 360 mg; Iron 1.8 mg,lauki kofta|bottle gourd kofta|ghiya kofta
+566,Methi Mutter Malai,North Indian Veg Gravy,250 g,400,18,10,30,6,Vit A 200 Âµg; Vit C 12 mg; Folate 70 Âµg,Calcium 220 mg; Iron 2.4 mg,methi mutter malai|methi matar malai|fenugreek peas cream
+567,Corn Palak,North Indian Veg Gravy,250 g,280,24,9,16,5.5,Vit A 380 Âµg; Vit C 14 mg; Folate 90 Âµg,Iron 3 mg; Calcium 180 mg,corn palak|makai palak|spinach corn|sweet corn spinach
+568,Bhindi Do Pyaza,North Indian Veg Gravy,180 g,200,16,4,13,6,Folate 95 Âµg; Vit C 18 mg,Iron 1.4 mg; Magnesium 50 mg,bhindi do pyaza|okra onion|ladyfinger do pyaza
+569,Bharwa Bhindi,North Indian Veg Gravy,180 g,220,18,5,14,6.5,Folate 100 Âµg; Vit C 20 mg,Iron 1.6 mg; Magnesium 55 mg,bharwa bhindi|stuffed okra|stuffed bhindi|bharli bhendi
+570,Aloo Methi,North Indian Veg Gravy,180 g,220,28,5,10,5,Vit A 120 Âµg; Folate 50 Âµg; Vit C 10 mg,Iron 2.6 mg; Calcium 130 mg,aloo methi|potato fenugreek|aloo methi sabzi
+571,Aloo Palak,North Indian Veg Gravy,200 g,220,26,5,11,5,Vit A 320 Âµg; Vit C 12 mg; Folate 90 Âµg,Iron 3 mg; Calcium 120 mg,aloo palak|potato spinach|aloo palak sabzi
+572,Aloo Jeera Matar,North Indian Veg Gravy,200 g,240,32,6,10,5.5,Vit C 16 mg; Folate 50 Âµg,Potassium 480 mg; Iron 1.6 mg,aloo jeera matar|jeera aloo matar|potato peas cumin
+573,Sev Bhaji,North Indian Veg Gravy,200 g,280,24,6,18,4,Vit C 24 mg; Vit A 80 Âµg; Lycopene present,Iron 2 mg; Potassium 320 mg,sev bhaji|sev tameta|sev tamatar|khandeshi sev bhaji
+574,Veg Patiala,North Indian Veg Gravy,250 g,360,26,9,25,5.5,Vit A 220 Âµg; Vit C 14 mg,Iron 2.2 mg; Calcium 160 mg,veg patiala|patiala vegetable|vegetable patiala
+575,Khoya Matar,North Indian Veg Gravy,220 g,360,24,11,24,5,Vit A 120 Âµg; Folate 70 Âµg; B12 0.3 Âµg,Calcium 200 mg; Iron 2 mg,khoya matar|mawa matar|peas khoya curry
+576,Dal Bukhara,North Indian Dal,200 g,340,38,14,15,9,Folate 130 Âµg; Vit B2 0.2 mg,Iron 3.6 mg; Calcium 160 mg; Magnesium 80 mg,dal bukhara|bukhara dal|black dal|dal makhani style
+577,Maa ki Dal,North Indian Dal,200 g,320,36,14,14,8.5,Folate 130 Âµg; Thiamin 0.3 mg,Iron 3.4 mg; Magnesium 75 mg,maa ki dal|maa di dal|black urad dal|kali dal
+578,Dal Dhaba (mixed),North Indian Dal,200 g,260,34,13,8,7,Folate 150 Âµg; Thiamin 0.3 mg,Iron 2.8 mg; Magnesium 65 mg,dal dhaba|dhaba dal|mixed dal|tadka dal
+579,Sambar Dal (N. style),North Indian Dal,200 ml,200,30,9,5,6,Vit C 12 mg; Folate 120 Âµg,Iron 2.2 mg; Potassium 400 mg,sambar dal|north sambar|mixed dal sambar
+580,Khatti Dal (Hyderabadi),North Indian Dal,200 g,220,30,12,6,6,Vit C 14 mg; Folate 140 Âµg,Iron 2.4 mg; Potassium 380 mg,khatti dal|hyderabadi khatti dal|tangy dal|tamarind dal
+581,Dal Lasooni,North Indian Dal,200 g,250,32,13,8,6,Folate 140 Âµg; Vit C 4 mg,Iron 2.6 mg; Magnesium 60 mg,dal lasooni|garlic dal|lehsuni dal|lasooni dal
+582,Whole Masoor Dal,North Indian Dal,200 g,230,32,13,5.5,7,Folate 140 Âµg; Thiamin 0.3 mg,Iron 3.4 mg; Magnesium 60 mg,whole masoor dal|brown lentil dal|sabut masoor|masoor dal
+583,Moth Dal / Matki Curry,North Indian Dal,200 g,220,30,12,5,8,Folate 130 Âµg; Thiamin 0.3 mg,Iron 3.2 mg; Magnesium 70 mg,moth dal|matki|matki usal|moth beans curry|turkish gram
+584,Mixed Sprout Curry,North Indian Dal,200 g,200,28,12,4.5,8.5,Folate 170 Âµg; Vit C 12 mg,Iron 3 mg; Magnesium 70 mg,mixed sprout curry|sprouts curry|moong sprout curry|usal
+585,Kala Masoor Dal,North Indian Dal,200 g,230,32,13,5.5,7,Folate 140 Âµg; Thiamin 0.3 mg,Iron 3.2 mg; Magnesium 60 mg,kala masoor dal|black masoor|whole masoor|brown lentil
+586,Chicken Handi,North Indian Non-Veg Gravy,250 g,400,14,30,26,2.5,B12 0.5 Âµg; Niacin 8 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken handi|murgh handi|handi chicken
+587,Chicken Lababdar,North Indian Non-Veg Gravy,250 g,420,16,30,27,2.5,Vit A 180 Âµg; B12 0.6 Âµg,Calcium 110 mg; Iron 2.4 mg,chicken lababdar|murg lababdar|lababdar chicken
+588,Chicken Angara,North Indian Non-Veg Gravy,250 g,400,12,30,26,2.5,B12 0.5 Âµg; Niacin 8 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken angara|angara chicken|murgh angara|smoky chicken
+589,Chicken Tariwala (dhaba),North Indian Non-Veg Gravy,250 g,300,10,28,17,2,B12 0.5 Âµg; Niacin 8 mg,Iron 2.2 mg; Zinc 2.2 mg,chicken tariwala|tariwala chicken|dhaba chicken curry|tari chicken
+590,Chicken Hariyali,North Indian Non-Veg Gravy,250 g,340,11,30,20,3,Vit A 280 Âµg; Vit C 10 mg; B12 0.5 Âµg,Iron 2.6 mg; Calcium 100 mg,chicken hariyali|hariyali chicken|green chicken curry
+591,Chicken Methi,North Indian Non-Veg Gravy,250 g,330,11,30,19,3.5,Vit A 80 Âµg; B12 0.5 Âµg; Folate 40 Âµg,Calcium 120 mg; Iron 2.4 mg,chicken methi|methi chicken|fenugreek chicken
+592,Chicken Reshmi Handi,North Indian Non-Veg Gravy,250 g,420,14,30,28,2,Vit A 70 Âµg; B12 0.5 Âµg,Calcium 90 mg; Iron 2.4 mg,chicken reshmi handi|reshmi chicken|handi reshmi
+593,Chicken Shahi Korma,North Indian Non-Veg Gravy,250 g,440,16,30,29,2,Vit A 60 Âµg; B12 0.5 Âµg,Calcium 100 mg; Iron 2.4 mg,chicken shahi korma|shahi korma|chicken korma
+594,Chicken Kadhai (extra masala),North Indian Non-Veg Gravy,250 g,360,14,30,21,3.5,Vit C 45 mg; B12 0.5 Âµg,Zinc 2.4 mg; Iron 2.6 mg,chicken kadhai|kadai chicken|karahi chicken|kadhai murgh
+595,Chicken Tikka Lababdar,North Indian Non-Veg Gravy,250 g,430,16,31,28,2.5,B12 0.6 Âµg; Vit A 120 Âµg,Calcium 110 mg; Iron 2.4 mg,chicken tikka lababdar|tikka lababdar|lababdar tikka
+596,Mutton Bhuna,North Indian Non-Veg Gravy,220 g,400,10,29,28,2,B12 2.2 Âµg; Niacin 5 mg,Iron 3.6 mg; Zinc 4.4 mg,mutton bhuna|bhuna gosht|bhuna mutton
+597,Mutton Achari,North Indian Non-Veg Gravy,250 g,420,11,29,30,2,B12 2.2 Âµg; Vit C 6 mg,Iron 3.6 mg; Zinc 4.3 mg,mutton achari|achari gosht|pickle mutton
+598,Mutton Kadhai,North Indian Non-Veg Gravy,250 g,420,12,29,29,3,B12 2.2 Âµg; Vit C 30 mg,Iron 3.6 mg; Zinc 4.4 mg,mutton kadhai|kadai mutton|karahi mutton|kadhai gosht
+599,Mutton Do Pyaza,North Indian Non-Veg Gravy,250 g,400,13,28,28,3,B12 2.2 Âµg; Vit C 10 mg,Iron 3.4 mg; Zinc 4.2 mg,mutton do pyaza|do pyaza mutton|onion mutton
+600,Mutton Kheema Pav,North Indian Non-Veg Gravy,300 g,460,38,26,24,4,B12 2.2 Âµg; Folate 40 Âµg,Iron 3.8 mg; Zinc 4.2 mg,mutton kheema pav|keema pav|kheema pao|minced mutton pav
+601,Pudina Paratha,Bread,90 g,280,40,6,11,4,Vit A 120 Âµg; Vit C 6 mg,Iron 1.6 mg; Magnesium 40 mg,pudina paratha|mint paratha|pudhina paratha
+602,Laccha Pyaaz Paratha,Bread,95 g,300,42,6.5,12,4.5,Vit C 8 mg; Folate 25 Âµg,Iron 1.8 mg; Potassium 200 mg,laccha pyaaz paratha|onion laccha paratha|pyaz paratha
+603,Egg Paratha,Bread,140 g,320,40,13,13,4,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 70 Âµg,Iron 2 mg; Phosphorus 130 mg,egg paratha|anda paratha|mutta paratha|egg parantha
+604,Keema Paratha,Bread,160 g,400,42,20,18,4,B12 2 Âµg; Niacin 4 mg,Iron 3 mg; Zinc 2.6 mg,keema paratha|kheema paratha|mutton paratha|minced paratha
+605,Chur Chur Naan,Bread,130 g,380,50,9,16,3,Vit A 60 Âµg; Folate 30 Âµg,Calcium 70 mg; Iron 2.2 mg,chur chur naan|amritsari naan|crushed naan
+606,Amritsari Kulcha (loaded),Bread,140 g,360,52,10,13,4.5,Vit C 12 mg; Folate 35 Âµg,Potassium 420 mg; Iron 2.2 mg,amritsari kulcha|loaded kulcha|stuffed kulcha|amritsari naan
+607,Keema Naan,Bread,120 g,380,46,18,15,2.5,B12 1.5 Âµg; Niacin 4 mg,Iron 2.8 mg; Zinc 2 mg,keema naan|kheema naan|mutton naan|minced naan
+608,Roomali Roti (2 pcs),Bread,100 g,220,44,7,2,3,Niacin 2 mg; Folate 20 Âµg,Iron 1.6 mg; Magnesium 40 mg,roomali roti|rumali roti|handkerchief bread|thin roti
+609,Tandoori Butter Roti,Bread,65 g,160,24,4,5,3.5,Vit A 50 Âµg; Niacin 1.5 mg,Iron 1.4 mg; Magnesium 40 mg,tandoori butter roti|butter roti|makhan roti
+610,Multigrain Roti,Bread,45 g,110,21,4,1,4,Niacin 1.2 mg; Folate 12 Âµg,Iron 1.4 mg; Magnesium 50 mg,multigrain roti|mixed grain roti|healthy roti
+611,Bajra/Jowar Roti,Bread,50 g,110,23,3.5,0.8,3,Niacin 1.5 mg; Folate 14 Âµg,Magnesium 50 mg; Iron 2 mg,bajra roti|jowar roti|pearl millet roti|sorghum roti|bhakri
+612,Schezwan Chicken Fried Rice,Indo-Chinese,280 g,440,56,20,15,4,Vit C 18 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 1.6 mg,schezwan chicken fried rice|chicken schezwan rice|spicy chicken rice
+613,Singapore Noodles,Indo-Chinese,250 g,400,56,12,14,5,Vit C 16 mg; Vit A 100 Âµg,Iron 2 mg; Potassium 300 mg,singapore noodles|curry noodles|singapore rice noodles
+614,Burnt Garlic Fried Rice,Indo-Chinese,250 g,360,56,8,12,3.5,Vit C 6 mg; Niacin 1.5 mg,Iron 1.6 mg; Potassium 240 mg,burnt garlic fried rice|garlic rice|burnt garlic rice
+615,Mushroom Fried Rice,Indo-Chinese,250 g,350,54,9,11,4,Vit B2 0.3 mg; Vit C 8 mg,Potassium 380 mg; Selenium 14 Âµg,mushroom fried rice|mushroom rice|veg mushroom rice
+616,Veg Biryani (Ambur/Dindigul),Rice,320 g,420,62,10,14,5,Vit A 200 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 380 mg,ambur veg biryani|dindigul biryani|veg biryani|seeraga samba biryani
+617,Chicken Biryani (Ambur),Rice,400 g,560,64,30,19,4,B12 0.7 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg,ambur chicken biryani|ambur biryani|star biryani|chicken biryani
+618,Chicken Biryani (Thalassery),Rice,400 g,580,66,29,20,4,B12 0.7 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg,thalassery biryani|kerala chicken biryani|malabar biryani
+619,Beef Fry (Kerala),South Indian Non-Veg,180 g,320,8,28,20,2,B12 2.2 Âµg; Niacin 5 mg,Iron 3.4 mg; Zinc 4.6 mg,beef fry|kerala beef fry|beef ularthiyathu|nadan beef
+620,Veg Dum Biryani (Kolkata w/ aloo),Rice,350 g,440,68,10,14,5,Vit A 100 Âµg; Vit C 8 mg,Potassium 480 mg; Iron 2.4 mg,kolkata veg biryani|aloo biryani|bengali veg biryani
+621,Paneer Manchurian,Indo-Chinese,220 g,380,24,16,24,3,Vit C 14 mg; Vit A 80 Âµg,Calcium 420 mg; Iron 1.6 mg,paneer manchurian|manchurian paneer|paneer chinese
+622,Baby Corn Manchurian,Indo-Chinese,200 g,300,36,6,15,4,Vit C 18 mg; Folate 40 Âµg,Iron 1.4 mg; Potassium 280 mg,baby corn manchurian|babycorn manchurian|corn manchurian
+623,Mushroom Manchurian,Indo-Chinese,200 g,280,30,8,14,4,Vit B2 0.3 mg; Vit C 8 mg,Potassium 420 mg; Selenium 16 Âµg,mushroom manchurian|manchurian mushroom
+624,Veg Manchow Noodles,Indo-Chinese,250 g,380,56,9,13,5,Vit C 16 mg; Vit A 100 Âµg,Iron 1.8 mg; Potassium 300 mg,manchow noodles|veg manchow noodles|spicy noodles
+625,Chicken Schezwan Noodles,Indo-Chinese,280 g,440,56,20,15,4,B12 0.4 Âµg; Vit C 16 mg,Iron 2 mg; Zinc 1.6 mg,chicken schezwan noodles|schezwan chicken noodles|spicy chicken noodles
+626,Egg Noodles,Indo-Chinese,260 g,380,56,12,12,4,B12 0.6 Âµg; Vit D 1 Âµg,Iron 1.8 mg; Phosphorus 130 mg,egg noodles|anda noodles|egg chowmein
+627,Chilli Garlic Noodles,Indo-Chinese,250 g,380,56,9,13,4,Vit C 6 mg; Niacin 1.5 mg,Iron 1.8 mg; Potassium 260 mg,chilli garlic noodles|garlic noodles|chili garlic noodles
+628,Veg Chowmein,Indo-Chinese,250 g,360,56,9,11,5,Vit C 14 mg; Vit A 100 Âµg,Iron 1.8 mg; Potassium 280 mg,veg chowmein|chow mein|veg noodles|hakka noodles
+629,Chicken Chowmein,Indo-Chinese,280 g,420,54,20,14,4,B12 0.4 Âµg; Vit C 12 mg,Iron 2 mg; Zinc 1.6 mg,chicken chowmein|chicken chow mein|chicken noodles
+630,Schezwan Paneer,Indo-Chinese,220 g,380,24,16,24,3,Vit C 14 mg; Vit A 80 Âµg,Calcium 420 mg; Iron 1.6 mg,schezwan paneer|szechuan paneer|paneer schezwan
+631,Chilli Fish,Indo-Chinese,220 g,320,18,26,16,2,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,chilli fish|chili fish|fish chilli|chilly fish
+632,Fish Manchurian,Indo-Chinese,220 g,340,24,24,16,2,Vit D 2 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 38 Âµg; Iron 1.6 mg,fish manchurian|manchurian fish
+633,Prawn Chilli (Indo-Chinese),Indo-Chinese,200 g,300,18,24,14,2,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 2 mg,prawn chilli|chilli prawns|chili prawn|prawn chili
+634,Garlic Chicken,Indo-Chinese,220 g,340,18,28,17,2,B12 0.4 Âµg; Niacin 7 mg,Zinc 2 mg; Iron 2 mg,garlic chicken|garlic chicken dry|chinese garlic chicken
+635,Hong Kong Chicken,Indo-Chinese,220 g,360,22,26,18,2,Vit C 18 mg; B12 0.4 Âµg,Iron 2 mg; Zinc 2 mg,hong kong chicken|hongkong chicken|crispy chicken hongkong
+636,Veg Lollipop / Corn Lollipop (4),Indo-Chinese,150 g,300,36,7,14,4,Vit A 90 Âµg; Folate 40 Âµg,Iron 1.4 mg; Potassium 240 mg,veg lollipop|corn lollipop|vegetable lollipop
+637,Crispy Honey Chilli Cauliflower,Indo-Chinese,200 g,320,40,6,15,5,Vit C 40 mg; Folate 50 Âµg,Iron 1.6 mg; Potassium 300 mg,honey chilli cauliflower|crispy gobi|honey chilli gobi
+638,Lemon Coriander Soup,Soup,250 ml,90,14,3,2.5,2.5,Vit C 20 mg; Vit A 90 Âµg; Folate 30 Âµg,Iron 1 mg; Potassium 200 mg,lemon coriander soup|lemon soup|coriander soup
+639,Chicken Clear Soup,Soup,250 ml,110,6,14,4,1,B12 0.3 Âµg; Niacin 4 mg,Iron 1 mg; Zinc 1.2 mg,chicken clear soup|clear soup|chicken broth|chicken consomme
+640,Wonton Soup (veg),Soup,250 ml,140,22,5,3.5,2.5,Vit A 60 Âµg; Vit C 8 mg,Iron 1.2 mg; Potassium 200 mg,wonton soup|veg wonton soup|dumpling soup
+641,Aloo Chana Chaat,Chaat,180 g,260,38,8,8,8,Vit C 14 mg; Folate 90 Âµg,Iron 2.6 mg; Potassium 420 mg,aloo chana chaat|potato chickpea chaat|chana aloo chaat
+642,Fruit Chaat,Chaat,200 g,140,32,2,1,5,Vit C 60 mg; Vit A 120 Âµg; Folate 30 Âµg,Potassium 420 mg; Iron 0.6 mg,fruit chaat|fruit salad|mixed fruit chaat
+643,Corn Chaat,Chaat,150 g,180,30,5,5,5,Vit C 8 mg; Folate 40 Âµg; Vit A 60 Âµg,Magnesium 40 mg; Potassium 280 mg,corn chaat|masala corn|sweet corn chaat|bhutta chaat
+644,Palak Patta Chaat,Chaat,180 g,280,30,7,14,4,Vit A 360 Âµg; Vit C 12 mg; Folate 90 Âµg,Iron 2.6 mg; Calcium 120 mg,palak patta chaat|spinach chaat|crispy spinach chaat
+645,Tokri Chaat,Chaat,200 g,360,46,9,16,6,Vit C 14 mg; Vit A 120 Âµg; Folate 80 Âµg,Iron 2.8 mg; Potassium 420 mg,tokri chaat|katori chaat|basket chaat
+646,Matar Kulcha (street),Chaat,300 g,380,60,14,9,11,Folate 160 Âµg; Vit C 10 mg,Iron 3.4 mg; Potassium 480 mg,matar kulcha|matra kulcha|chole kulcha|ragda kulcha
+647,Chana Bhatura,Chaat,400 g,600,80,17,24,11,Folate 170 Âµg; Vit C 6 mg,Iron 4.4 mg; Magnesium 80 mg,chana bhatura|chole bhature|chana bhature
+648,Litti Chokha (2 pcs),Chaat,250 g,380,52,12,14,8,Folate 120 Âµg; Vit C 10 mg,Iron 3 mg; Magnesium 80 mg,litti chokha|litti chokha|bihari litti|sattu litti
+649,Kachori Sabzi (plate),Chaat,300 g,420,52,10,19,6,Folate 60 Âµg; Vit C 8 mg,Iron 2.8 mg; Potassium 420 mg,kachori sabzi|kachori sabji|kachauri aloo sabzi
+650,Aloo Pyaaz Kachori,Snack,80 g,220,26,5,11,3.5,Vit C 6 mg; Folate 30 Âµg,Potassium 340 mg; Iron 1.4 mg,aloo pyaaz kachori|onion potato kachori|kachori
+651,Dahi Papdi Chaat,Chaat,180 g,300,38,8,13,4,B12 0.3 Âµg; Vit C 8 mg,Calcium 150 mg; Iron 2 mg,dahi papdi chaat|papdi chaat|dahi papri chaat
+652,Bhalla Papdi,Chaat,200 g,320,38,9,14,4,B12 0.3 Âµg; Vit C 8 mg,Calcium 160 mg; Iron 2 mg,bhalla papdi|dahi bhalla papdi|papdi bhalla
+653,Aloo Tikki Ragda,Chaat,280 g,360,50,11,13,8,Vit C 12 mg; Folate 90 Âµg,Iron 3 mg; Potassium 480 mg,aloo tikki ragda|ragda tikki|tikki ragda chaat
+654,Sev Khamani,Chaat,180 g,260,32,11,10,6,Folate 120 Âµg; Thiamin 0.2 mg,Iron 2.2 mg; Magnesium 50 mg,sev khamani|khaman sev|surti khamani|sev khaman
+655,Khasta Kachori Chaat,Chaat,200 g,380,46,9,18,5,Folate 50 Âµg; Vit C 6 mg,Iron 2.4 mg; Potassium 360 mg,khasta kachori chaat|kachori chaat|raj kachori|dal kachori chaat
+656,Aloo Sandwich Chaat,Chaat,200 g,280,40,6,11,4,Vit C 14 mg; Vit A 80 Âµg,Potassium 420 mg; Iron 1.6 mg,aloo sandwich chaat|potato sandwich chaat|aloo chaat sandwich
+657,Masala Pav,Chaat,180 g,300,42,8,11,5,Vit C 24 mg; Vit A 200 Âµg,Potassium 360 mg; Iron 2.2 mg,masala pav|masala pao|tava pav|mumbai masala pav
+658,Bun Maska,Snack,120 g,280,40,6,11,1.5,Vit A 80 Âµg; Folate 25 Âµg,Calcium 60 mg; Iron 1.6 mg,bun maska|bun butter|maska bun|irani bun
+659,Keema Pav,Chaat,250 g,420,40,22,19,3.5,B12 2 Âµg; Niacin 4 mg,Iron 3.2 mg; Zinc 3 mg,keema pav|kheema pav|mutton keema pav|keema pao
+660,Egg Bhurji Pav,Chaat,250 g,360,38,16,17,3,B12 1 Âµg; Vit D 2 Âµg; Vit A 90 Âµg,Iron 2.4 mg; Phosphorus 160 mg,egg bhurji pav|anda bhurji pav|egg burji pav
+661,Idli Vada Combo (2 idli + 1 vada),South Indian Combo,250 g,290,40,9,11,5,Folate 50 Âµg; Vit C 6 mg,Iron 2.4 mg; Potassium 320 mg,idli vada combo|idli vada|idli wada|combo plate
+662,Pongal Vada Combo,South Indian Combo,320 g,420,56,14,16,6,Folate 60 Âµg; Vit A 40 Âµg,Iron 3.4 mg; Magnesium 70 mg,pongal vada combo|pongal vadai|ghee pongal vada
+663,Mini Tiffin (idli+pongal+vada+dosa),South Indian Combo,450 g,560,80,18,18,8,Folate 70 Âµg; Vit C 8 mg,Iron 4 mg; Potassium 480 mg,mini tiffin|mini meals|tiffin combo|sampler tiffin
+664,Dosa + Idli Combo,South Indian Combo,280 g,340,58,9,7,4,Folate 50 Âµg; Vit C 6 mg,Iron 2 mg; Magnesium 40 mg,dosa idli combo|idli dosa|breakfast combo
+665,Poori Masala (S. Indian plate),South Indian Combo,300 g,460,58,9,21,5,Vit C 14 mg; Vit B6 0.3 mg,Potassium 480 mg; Iron 2.4 mg,poori masala|puri masala|poori kizhangu|puri saagu
+666,Chapati Kurma (2 pcs),South Indian Combo,280 g,380,50,11,15,6,Vit A 160 Âµg; Vit C 12 mg,Iron 2.6 mg; Potassium 320 mg,chapati kurma|chapathi kurma|roti kurma|chapati korma
+667,Parotta Kurma (2 pcs),South Indian Combo,320 g,540,70,12,23,4,Vit A 120 Âµg; Niacin 3 mg,Iron 2.6 mg; Calcium 60 mg,parotta kurma|barotta kurma|parotta salna|porotta kurma
+668,Idiyappam + Egg Curry,South Indian Combo,350 g,420,56,16,14,5,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 90 Âµg,Iron 2.6 mg; Phosphorus 160 mg,idiyappam egg curry|string hopper egg curry|noolputtu egg
+669,Appam + Veg Stew,South Indian Combo,350 g,340,50,7,13,4,Vit A 200 Âµg; Vit C 8 mg,Potassium 360 mg; Calcium 40 mg,appam veg stew|appam stew|aappam ishtu
+670,Puttu + Pappadam + Curry,South Indian Combo,350 g,400,62,12,11,9,Folate 120 Âµg; Vit C 4 mg,Iron 3.5 mg; Potassium 420 mg,puttu pappadam curry|puttu kadala|puttu combo
+671,Lemon Rice + Curd Combo,South Indian Combo,400 g,380,60,9,12,3,Vit C 12 mg; B12 0.3 Âµg,Calcium 180 mg; Iron 1.8 mg,lemon rice curd combo|chitranna curd|lemon rice thayir
+672,Curd Rice + Pickle + Papad,South Indian Combo,350 g,320,50,8.5,9,2,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 210 mg; Iron 1.4 mg,curd rice pickle papad|thayir sadam combo|curd rice combo
+673,Veg Sambar Rice + Papad,South Indian Combo,350 g,340,56,11,7,6.5,Vit C 14 mg; Folate 90 Âµg,Iron 2.6 mg; Potassium 440 mg,sambar rice papad|sambar sadam combo|huli anna papad
+674,Thatte Idli (2 pcs),South Indian Tiffin,180 g,200,40,6,1,2.5,Folate 30 Âµg,Iron 1.2 mg; Magnesium 28 mg,thatte idli|plate idli|tatte idli|big idli
+675,Set Dosa + Saagu (combo),South Indian Combo,350 g,360,60,9,9,5,Vit A 200 Âµg; Vit C 12 mg,Iron 2 mg; Potassium 320 mg,set dosa saagu|set dose saagu|sponge dosa kurma
+676,Masala Dosa + Filter Coffee,South Indian Combo,400 g,380,60,8,12,4,B12 0.3 Âµg; Vit C 10 mg,Calcium 120 mg; Iron 1.8 mg,masala dosa coffee combo|dosa filter coffee|breakfast combo
+677,Rava Kichadi + Coconut Chutney,South Indian Combo,250 g,350,46,8,15,4,Vit A 180 Âµg; Vit C 8 mg,Magnesium 40 mg; Iron 1.8 mg,rava kichadi chutney|kichadi combo|rava khichdi chutney
+678,Onion Uttapam + Sambar,South Indian Combo,370 g,360,60,11,8,6,Vit C 14 mg; Folate 90 Âµg,Iron 2.4 mg; Potassium 420 mg,onion uttapam sambar|uttapam sambar combo|uthappam sambar
+679,Pesarattu + Upma (combo),South Indian Combo,400 g,400,60,14,11,8,Folate 160 Âµg; Vit A 40 Âµg,Iron 2.8 mg; Magnesium 75 mg,pesarattu upma|mla pesarattu|pesarattu combo
+680,Ghee Pongal + Vada + Coffee,South Indian Combo,400 g,480,62,14,20,5,Folate 60 Âµg; B12 0.3 Âµg,Iron 3 mg; Calcium 120 mg,ghee pongal vada coffee|pongal vada combo|pongal breakfast
+681,Veg Thali (North Indian),North Indian Thali,720 g,720,96,22,26,14,Vit A 400 Âµg; Vit C 24 mg; Folate 160 Âµg,Iron 4.6 mg; Calcium 260 mg; Potassium 900 mg,veg thali north|north indian thali|veg thali|punjabi thali
+682,Special Veg Thali (with sweet),North Indian Thali,850 g,880,120,26,32,15,Vit A 420 Âµg; Vit C 26 mg; Folate 170 Âµg,Iron 5 mg; Calcium 300 mg; Potassium 1000 mg,special veg thali|royal thali|maharaja thali|deluxe thali
+683,Non-Veg Thali (chicken),North Indian Thali,850 g,850,90,42,34,11,Vit A 300 Âµg; B12 0.8 Âµg; Niacin 10 mg,Iron 5.4 mg; Zinc 4 mg; Calcium 220 mg,non veg thali|chicken thali|nonveg thali
+684,Mutton Thali,North Indian Thali,900 g,920,88,44,42,11,B12 2.4 Âµg; Vit A 300 Âµg; Niacin 8 mg,Iron 6 mg; Zinc 5.5 mg; Calcium 220 mg,mutton thali|gosht thali|lamb thali
+685,Mini Veg Thali,North Indian Thali,500 g,520,72,16,18,10,Vit A 280 Âµg; Vit C 16 mg; Folate 120 Âµg,Iron 3.4 mg; Calcium 200 mg,mini veg thali|small thali|mini meals north
+686,Dal Makhani + Jeera Rice (combo),North Indian Combo,400 g,560,78,20,18,12,Folate 130 Âµg; Vit A 60 Âµg,Iron 4.4 mg; Calcium 200 mg,dal makhani jeera rice|dal makhani rice|dal rice combo
+687,Paneer Butter Masala + Naan,North Indian Combo,420 g,680,64,24,38,5,Vit A 280 Âµg; Folate 40 Âµg,Calcium 540 mg; Iron 3.4 mg,paneer butter masala naan|pbm naan|paneer naan combo
+688,Butter Chicken + Naan,North Indian Combo,450 g,740,60,40,38,4,Vit A 260 Âµg; B12 0.6 Âµg; Niacin 9 mg,Calcium 180 mg; Iron 4 mg,butter chicken naan|murgh makhani naan|butter chicken combo
+689,Chole + Rice (combo),North Indian Combo,400 g,500,84,16,10,13,Folate 170 Âµg; Vit C 6 mg,Iron 4.4 mg; Magnesium 80 mg,chole rice combo|chana rice|chole chawal
+690,Rajma + Rice (combo),North Indian Combo,400 g,480,82,17,7,11,Folate 160 Âµg; Vit C 4 mg,Iron 4 mg; Magnesium 90 mg,rajma rice combo|rajma chawal|kidney beans rice
+691,Kadhi + Rice (combo),North Indian Combo,400 g,420,68,12,11,4,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 200 mg; Iron 2.4 mg,kadhi rice combo|kadhi chawal|kadi rice
+692,Chicken Curry + Rice,North Indian Combo,450 g,540,60,32,20,5,B12 0.5 Âµg; Niacin 8 mg,Iron 3.2 mg; Zinc 2.4 mg,chicken curry rice|chicken rice combo|chicken gravy rice
+693,Egg Curry + Rice,North Indian Combo,420 g,480,60,18,20,4,B12 1.1 Âµg; Vit D 2 Âµg,Iron 2.6 mg; Phosphorus 180 mg,egg curry rice|anda curry rice|egg rice combo
+694,Mix Veg + Roti (2) combo,North Indian Combo,400 g,420,56,13,17,10,Vit A 320 Âµg; Vit C 24 mg; Folate 70 Âµg,Iron 3.4 mg; Potassium 480 mg,mix veg roti combo|sabzi roti|vegetable roti combo
+695,Paneer + Roti (2) combo,North Indian Combo,400 g,520,52,24,26,8,Vit A 240 Âµg; Folate 40 Âµg,Calcium 540 mg; Iron 3.4 mg,paneer roti combo|paneer roti|paneer sabzi roti
+696,Dal + Roti (2) + Salad,North Indian Combo,400 g,380,56,18,9,11,Folate 150 Âµg; Vit C 14 mg,Iron 3.8 mg; Magnesium 80 mg,dal roti salad|dal roti|dal chawal roti
+697,Stuffed Kulcha + Chole,North Indian Combo,400 g,580,86,18,18,12,Folate 180 Âµg; Vit C 8 mg,Iron 4.2 mg; Potassium 480 mg,stuffed kulcha chole|amritsari kulcha chole|kulcha chana
+698,Chole Bhature + Lassi,North Indian Combo,650 g,870,116,25,35,11,Folate 180 Âµg; B12 0.5 Âµg,Calcium 300 mg; Iron 4.4 mg,chole bhature lassi|chole bhature combo|chana bhatura lassi
+699,Tandoori Platter (mixed sharing),North Indian Combo,500 g,720,24,56,44,4,Vit A 200 Âµg; B12 1.2 Âµg; Niacin 14 mg,Zinc 5 mg; Iron 4.4 mg; Phosphorus 480 mg,tandoori platter|mixed tandoori|non veg platter|grill platter
+700,Veg Tandoori Platter,North Indian Combo,450 g,560,36,24,36,8,Vit A 200 Âµg; Vit C 40 mg,Calcium 480 mg; Iron 3.4 mg,veg tandoori platter|vegetarian platter|tandoori veg platter
+701,Mango Shake,Beverage Shake,300 ml,280,44,7,8,1.5,Vit A 120 Âµg; Vit C 14 mg; B12 0.4 Âµg,Calcium 200 mg; Potassium 280 mg,mango shake|mango milkshake|aam shake
+702,Banana Shake,Beverage Shake,300 ml,260,42,8,7,2,Vit B6 0.4 mg; B12 0.4 Âµg; Vit C 8 mg,Potassium 600 mg; Calcium 200 mg,banana shake|banana milkshake|kela shake
+703,Chikoo Shake,Beverage Shake,300 ml,280,46,7,7,3,Vit C 8 mg; B12 0.4 Âµg,Iron 1.4 mg; Calcium 200 mg; Potassium 320 mg,chikoo shake|sapota shake|chiku milkshake
+704,Strawberry Shake,Beverage Shake,300 ml,260,40,7,8,2,Vit C 40 mg; B12 0.4 Âµg,Calcium 200 mg; Potassium 240 mg,strawberry shake|strawberry milkshake
+705,Oreo / Chocolate Shake,Beverage Shake,300 ml,360,50,8,14,1,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 220 mg; Phosphorus 180 mg,oreo shake|chocolate shake|choco shake|cookie shake
+706,Cold Coffee (plain),Beverage Shake,300 ml,200,28,7,6,0,Vit A 60 Âµg; B12 0.5 Âµg,Calcium 200 mg; Phosphorus 160 mg,cold coffee|iced coffee|cold coffee plain|frappe
+707,Watermelon Juice,Beverage Juice,250 ml,90,22,1.5,0.3,0.6,Vit C 18 mg; Vit A 60 Âµg; Lycopene present,Potassium 220 mg; Magnesium 20 mg,watermelon juice|tarbooz juice|watermelon
+708,Mosambi (Sweet Lime) Juice,Beverage Juice,250 ml,90,21,1,0.3,0.5,Vit C 50 mg; Folate 30 Âµg,Potassium 200 mg; Calcium 40 mg,mosambi juice|sweet lime juice|musambi|battayi juice
+709,Orange Juice (fresh),Beverage Juice,250 ml,110,25,1.5,0.4,0.8,Vit C 70 mg; Folate 40 Âµg; Vit A 40 Âµg,Potassium 240 mg; Calcium 40 mg,orange juice|fresh orange juice|santra juice
+710,Pineapple Juice,Beverage Juice,250 ml,120,28,1,0.3,0.6,Vit C 40 mg; Vit B6 0.2 mg,Manganese 1.5 mg; Potassium 180 mg,pineapple juice|ananas juice
+711,Pomegranate Juice,Beverage Juice,250 ml,130,30,1.5,0.5,0.5,Vit C 16 mg; Vit K 20 Âµg; antioxidants present,Potassium 320 mg; Iron 0.6 mg,pomegranate juice|anar juice|anar ras
+712,Mixed Fruit Juice,Beverage Juice,250 ml,120,27,1.5,0.4,1,Vit C 40 mg; Vit A 80 Âµg; Folate 30 Âµg,Potassium 260 mg; Calcium 30 mg,mixed fruit juice|fruit juice|mixed juice
+713,Carrot Juice,Beverage Juice,250 ml,90,18,2,0.4,2,Vit A 1500 Âµg; Vit C 8 mg; Vit K 16 Âµg,Potassium 320 mg; Calcium 40 mg,carrot juice|gajar juice|gajar ka ras
+714,ABC Juice (apple-beet-carrot),Beverage Juice,250 ml,130,28,2,0.5,3,Vit A 800 Âµg; Vit C 10 mg; Folate 90 Âµg,Potassium 360 mg; Iron 1 mg,abc juice|apple beet carrot juice|detox juice|miracle juice
+715,Sugarcane Juice,Beverage Juice,250 ml,180,44,0.4,0.2,0,Vit C 4 mg; antioxidants present,Iron 1.2 mg; Potassium 150 mg; Calcium 40 mg,sugarcane juice|ganne ka ras|karumbu juice|cane juice
+716,Iced Tea (lemon),Beverage,250 ml,90,22,0.2,0,0,Vit C 8 mg; antioxidants present,Potassium 40 mg,iced tea|lemon iced tea|ice tea|cold tea
+717,Green Tea,Beverage,200 ml,5,1,0.3,0,0,antioxidants present; Vit C 2 mg,Manganese 0.2 mg,green tea|hari chai|herbal tea
+718,Masala Soda,Beverage,250 ml,70,17,0.3,0,0.5,Vit C 4 mg,Sodium 40 mg; Potassium 40 mg,masala soda|jeera soda|masala lemonade|spicy soda
+719,Virgin Mojito,Beverage,250 ml,110,28,0.3,0,0.5,Vit C 10 mg; antioxidants present,Potassium 50 mg,virgin mojito|mojito|mint lime cooler|lime mojito
+720,Blue Lagoon / Mocktail,Beverage,250 ml,140,35,0,0,0,Vit C 4 mg,Sodium 20 mg,blue lagoon|mocktail|blue curacao mocktail
+721,Rasmalai (premium 2 pcs),Dessert,180 g,340,38,10,16,0,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 260 mg; Phosphorus 190 mg,rasmalai premium|ras malai|rossomalai
+722,Angoori Rasmalai (4 small),Dessert,150 g,280,36,8,12,0,Vit A 70 Âµg; B12 0.4 Âµg,Calcium 220 mg; Phosphorus 160 mg,angoori rasmalai|mini rasmalai|small rasmalai
+723,Chocolate Brownie with Ice Cream,Dessert,180 g,480,56,7,26,2,Vit A 80 Âµg; B12 0.3 Âµg,Calcium 140 mg; Iron 1.8 mg,chocolate brownie ice cream|brownie with ice cream|brownie sundae
+724,Sizzling Brownie,Dessert,220 g,540,64,8,28,2.5,Vit A 90 Âµg; B12 0.3 Âµg,Calcium 160 mg; Iron 2 mg,sizzling brownie|hot brownie|sizzler brownie
+725,Gajar ka Halwa (premium),Dessert,150 g,360,44,6,18,3,Vit A 850 Âµg; B12 0.4 Âµg,Calcium 180 mg; Potassium 300 mg,gajar ka halwa|carrot halwa|gajar halwa premium
+726,Anjeer Halwa,Dessert,120 g,340,46,6,15,5,Vit A 30 Âµg; Vit K 10 Âµg,Calcium 160 mg; Iron 2 mg; Magnesium 50 mg,anjeer halwa|fig halwa|anjir halwa
+727,Beetroot Halwa,Dessert,150 g,300,42,5,13,4,Folate 90 Âµg; Vit C 4 mg,Iron 1.2 mg; Potassium 280 mg,beetroot halwa|beet halwa|chukandar halwa
+728,Lauki Halwa,Dessert,150 g,280,38,5,12,3,Vit A 30 Âµg; B12 0.3 Âµg,Calcium 150 mg; Potassium 220 mg,lauki halwa|bottle gourd halwa|dudhi halwa|ghiya halwa
+729,Apple Pie / Jalebi Fusion,Dessert,150 g,360,56,4,14,2,Vit C 4 mg; Vit A 30 Âµg,Calcium 40 mg; Iron 1 mg,apple pie|apple jalebi|fusion jalebi
+730,Imarti (2 pcs),Dessert,100 g,320,52,5,11,1.5,Folate 30 Âµg; Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,imarti|jangiri|amriti|urad jalebi
+731,Balushahi (2 pcs),Dessert,100 g,340,44,4,17,0.5,Folate 15 Âµg,Iron 1 mg,balushahi|badusha|khurmi
+732,Ghevar (1 pc),Dessert,120 g,360,48,6,16,1,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 120 mg; Iron 1.4 mg,ghevar|ghewar|rajasthani ghevar|malai ghevar
+733,Rabri Falooda,Dessert,300 ml,420,60,10,15,1.5,Vit A 120 Âµg; B12 0.5 Âµg,Calcium 260 mg; Iron 1.6 mg,rabri falooda|rabdi falooda|falooda rabri
+734,Kulfi Falooda,Dessert,300 ml,380,54,8,14,1.5,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 220 mg; Iron 1.4 mg,kulfi falooda|falooda kulfi|kulfi faluda
+735,Matka Kulfi,Dessert,80 g,220,24,5,12,0.5,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 180 mg; Phosphorus 130 mg,matka kulfi|pot kulfi|kulfi|earthen kulfi
+736,Malai Kulfi,Dessert,80 g,240,24,6,14,0,Vit A 100 Âµg; B12 0.4 Âµg,Calcium 200 mg; Phosphorus 140 mg,malai kulfi|cream kulfi|kulfi malai
+737,Paan Kulfi,Dessert,80 g,220,26,5,11,0.5,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 180 mg; Potassium 120 mg,paan kulfi|betel kulfi|paan ice cream
+738,Tender Coconut Ice Cream,Dessert,100 g,240,26,4,14,1,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 140 mg; Magnesium 20 mg,tender coconut ice cream|coconut ice cream|elaneer ice cream
+739,Gulkand Ice Cream,Dessert,100 g,260,30,5,14,0.5,Vit A 80 Âµg; B12 0.3 Âµg,Calcium 160 mg; Phosphorus 120 mg,gulkand ice cream|rose ice cream|gulkand icecream
+740,Sitaphal (Custard Apple) Ice Cream,Dessert,100 g,240,30,5,12,1.5,Vit C 16 mg; Vit B6 0.2 mg; B12 0.3 Âµg,Calcium 140 mg; Potassium 200 mg,sitaphal ice cream|custard apple ice cream|seetaphal ice cream
+741,Kesar Pista Kulfi,Dessert,80 g,240,26,6,13,0.5,Vit A 90 Âµg; Vit E 1 mg; B12 0.4 Âµg,Calcium 180 mg; Magnesium 25 mg,kesar pista kulfi|saffron pistachio kulfi|kesar kulfi
+742,Payasam (Ada Pradhaman),Dessert,150 g,320,48,5,12,2,Vit A 30 Âµg; Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,ada pradhaman|payasam|kerala payasam|pradhaman
+743,Paal Payasam,Dessert,150 g,280,44,7,8,0.5,Vit A 60 Âµg; B12 0.4 Âµg,Calcium 220 mg; Phosphorus 160 mg,paal payasam|paal payasa|milk kheer|rice payasam
+744,Pal Kova,Dessert,80 g,320,38,9,15,0,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 280 mg; Phosphorus 200 mg,pal kova|palkova|milk khoya|therattipal
+745,Carrot Kheer,Dessert,150 g,260,36,6,10,2.5,Vit A 700 Âµg; B12 0.4 Âµg,Calcium 200 mg; Potassium 280 mg,carrot kheer|gajar kheer|carrot payasam
+746,Sabudana Kheer,Dessert,150 g,260,42,5,8,1,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 180 mg; Magnesium 30 mg,sabudana kheer|sago kheer|javvarisi payasam|sabudana payasam
+747,Makhana Kheer,Dessert,150 g,240,36,6,8,2,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 200 mg; Magnesium 40 mg,makhana kheer|fox nut kheer|lotus seed kheer|phool makhana kheer
+748,Gond ke Ladoo (2 pcs),Dessert,100 g,360,42,6,19,3,Folate 30 Âµg; Vit E 2 mg,Calcium 120 mg; Iron 2 mg; Magnesium 50 mg,gond ke ladoo|gond laddu|edible gum ladoo|dink ladoo
+749,Dry Fruit Halwa,Dessert,120 g,380,38,8,23,3,Vit E 4 mg; Folate 30 Âµg,Magnesium 70 mg; Iron 2 mg; Calcium 90 mg,dry fruit halwa|mixed dry fruit halwa|nuts halwa
+750,Kaju Pista Roll (4 pcs),Dessert,80 g,300,30,7,17,1.5,Vit E 1 mg; Folate 20 Âµg,Magnesium 60 mg; Phosphorus 110 mg,kaju pista roll|cashew pista roll|kaju roll
+751,Andhra Chicken Curry (spicy),South Indian Non-Veg,250 g,320,10,28,19,2.5,B12 0.5 Âµg; Niacin 8 mg,Iron 2.6 mg; Zinc 2.4 mg,andhra chicken curry|andhra kodi kura|spicy chicken curry|kodi vepudu
+752,Gongura Mutton,South Indian Non-Veg,250 g,360,9,28,24,3,Vit A 180 Âµg; B12 2.2 Âµg; Vit C 12 mg,Iron 3.8 mg; Zinc 4.4 mg,gongura mutton|gongura mamsam|sorrel mutton|gongura aatu kari
+753,Gongura Chicken,South Indian Non-Veg,250 g,320,9,28,19,3,Vit A 160 Âµg; Vit C 12 mg; B12 0.5 Âµg,Iron 2.8 mg; Zinc 2.4 mg,gongura chicken|gongura kodi|sorrel chicken
+754,Natu Kodi Pulusu (country chicken),South Indian Non-Veg,250 g,300,9,28,17,2.5,B12 0.6 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg,natu kodi pulusu|country chicken curry|nati koli|naatu kozhi
+755,Royyala Iguru (prawn),South Indian Non-Veg,180 g,240,8,24,12,2,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 1.8 mg; Iron 2 mg,royyala iguru|prawn iguru|eral masala|prawn fry andhra
+756,Andhra Meals (spicy thali),South Indian Meals,720 g,720,100,20,26,12,Vit A 300 Âµg; Vit C 22 mg; Folate 130 Âµg,Iron 4.5 mg; Calcium 200 mg; Potassium 850 mg,andhra meals|andhra thali|andhra bhojanam|spicy meals
+757,Pesarattu MLA (Andhra special),South Indian Tiffin,280 g,360,56,13,9,6,Folate 160 Âµg; Vit A 40 Âµg,Iron 2.8 mg; Magnesium 75 mg,mla pesarattu|pesarattu upma|andhra pesarattu
+758,Ulavacharu (horse gram soup),South Indian Curry,200 ml,120,16,7,3,4,Folate 60 Âµg; Niacin 1 mg,Iron 2.4 mg; Calcium 90 mg; Magnesium 60 mg,ulavacharu|horse gram soup|kollu rasam|ulava charu
+759,Bobbatlu / Puran Poli (Andhra),South Indian Tiffin,100 g,280,48,7,7,4,Folate 90 Âµg; Niacin 1 mg,Iron 2 mg; Magnesium 50 mg,bobbatlu|puran poli|obbattu|bakshalu|holige
+760,Pootharekulu (sweet 2 pcs),Dessert,80 g,200,32,2,8,0.5,Niacin 0.4 mg,Iron 0.8 mg,pootharekulu|putharekulu|paper sweet|andhra paper sweet
+761,Bisi Bele Bath (Karnataka special),South Indian Meals,300 g,340,54,11,9,6.5,Vit A 60 Âµg; Vit C 8 mg; Folate 80 Âµg,Iron 2.6 mg; Potassium 360 mg,bisi bele bath|bisibelebath|karnataka sambar rice
+762,Ragi Mudde + Saaru,South Indian Combo,300 g,320,56,9,5,8,Folate 18 Âµg; Niacin 1 mg,Calcium 230 mg; Iron 3 mg; Magnesium 90 mg,ragi mudde saaru|ragi ball curry|ragi sangati saaru
+763,Neer Dosa + Chicken Curry,South Indian Combo,350 g,380,40,22,15,2,B12 0.5 Âµg; Niacin 7 mg,Iron 2.4 mg; Zinc 2 mg,neer dosa chicken curry|neer dose chicken|mangalore combo
+764,Mangalore Buns (2 pcs),South Indian Tiffin,140 g,280,44,5,10,2,Vit A 30 Âµg; B6 0.2 mg,Potassium 280 mg; Iron 1.4 mg,mangalore buns|banana buns|mangaluru buns
+765,Goli Baje / Mangalore Bajji (4),South Indian Tiffin,150 g,260,36,6,11,2,Folate 20 Âµg; Niacin 1 mg,Iron 1.4 mg; Calcium 60 mg,goli baje|mangalore bajji|mangalore bonda|maida bonda
+766,Kori Rotti,South Indian Non-Veg,300 g,360,32,24,16,3,B12 0.5 Âµg; Niacin 7 mg,Iron 2.8 mg; Zinc 2.2 mg,kori rotti|chicken rotti|mangalorean chicken rotti
+767,Chicken Sukka (Mangalorean),South Indian Non-Veg,180 g,280,8,27,16,2.5,B12 0.4 Âµg; Niacin 7 mg,Iron 2.2 mg; Zinc 2.2 mg,chicken sukka mangalore|kori sukka|mangalorean chicken dry
+768,Kane Rava Fry (lady fish),South Indian Non-Veg,150 g,240,10,24,11,0.5,Vit D 4 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 45 Âµg; Iron 1.4 mg,kane rava fry|lady fish fry|kane fry|rava fish fry
+769,Tamil Nadu Mutton Kola Urundai (4),South Indian Non-Veg,160 g,300,10,24,18,2,B12 2 Âµg; Niacin 4 mg,Iron 3.2 mg; Zinc 4 mg,kola urundai|mutton kola|meatball|mutton balls tamil
+770,Chettinad Mushroom (veg),South Indian Veg Gravy,200 g,240,14,7,17,4,Vit B2 0.4 mg; Vit C 12 mg,Potassium 420 mg; Selenium 16 Âµg,chettinad mushroom|mushroom chettinad|kaalan chettinad
+771,Litti Chokha (Bihari 3 pcs),Bihari,300 g,480,64,15,18,10,Folate 130 Âµg; Vit C 10 mg; Thiamin 0.4 mg,Iron 3.6 mg; Magnesium 90 mg,litti chokha|bihari litti|sattu litti|baati chokha
+772,Sattu Paratha (2 pcs),Bihari,160 g,380,56,14,11,9,Folate 90 Âµg; Thiamin 0.4 mg,Iron 3.4 mg; Magnesium 90 mg,sattu paratha|sattu paratha|chana sattu paratha|bihari paratha
+773,Champaran Mutton (Ahuna),Bihari,250 g,440,10,30,32,2,B12 2.4 Âµg; Niacin 5 mg,Iron 4 mg; Zinc 4.5 mg,champaran mutton|ahuna mutton|handi mutton|matka mutton
+774,Kashmiri Rogan Josh,Kashmiri,250 g,420,10,30,30,2,B12 2.4 Âµg; Niacin 5 mg,Iron 3.8 mg; Zinc 4.4 mg,kashmiri rogan josh|rogan josh|kashmiri mutton|roganjosh
+775,Kashmiri Dum Aloo,Kashmiri,200 g,320,34,6,18,4,Vit C 16 mg; Vit B6 0.3 mg,Potassium 540 mg; Iron 1.6 mg,kashmiri dum aloo|dum aloo|aloo dum|baby potato kashmiri
+776,Kashmiri Yakhni (mutton),Kashmiri,250 g,400,8,30,28,1.5,B12 2.2 Âµg; Vit B2 0.2 mg,Calcium 90 mg; Iron 3.6 mg; Zinc 4.4 mg,kashmiri yakhni|mutton yakhni|yakhni|yoghurt mutton curry
+777,Nadru Yakhni (lotus stem),Kashmiri,200 g,220,18,5,14,4,Vit C 8 mg; B12 0.2 Âµg,Iron 2 mg; Potassium 380 mg; Copper 0.2 mg,nadru yakhni|lotus stem curry|nadru|kamal kakdi yakhni
+778,Haak Saag (Kashmiri greens),Kashmiri,150 g,90,8,4,4.5,4,Vit A 480 Âµg; Vit C 30 mg; Folate 90 Âµg,Iron 3 mg; Calcium 130 mg,haak saag|kashmiri haak|collard greens|haakh
+779,Modur Pulav,Kashmiri,250 g,360,60,7,10,2.5,Vit A 60 Âµg; Vit C 6 mg,Iron 1.6 mg; Potassium 200 mg,modur pulav|sweet pulao kashmiri|modur pulao
+780,Dilli Chaap Masala,North Indian Veg Gravy,220 g,320,18,22,17,5,Vit C 6 mg; B2 0.2 mg,Iron 4 mg; Calcium 120 mg; Magnesium 60 mg,dilli chaap|soya chaap masala|chaap masala|delhi chaap
+781,Bengali Fish Fry (Kolkata cutlet),Bengali,150 g,320,18,22,18,1,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,bengali fish fry|kolkata fish fry|fish cutlet|fish chop
+782,Kolkata Chicken Roll,Bengali,220 g,420,40,20,20,3,B12 0.5 Âµg; Vit A 90 Âµg,Iron 2.4 mg; Zinc 1.8 mg,kolkata chicken roll|kathi roll|chicken egg roll|kolkata roll
+783,Kosha Mangsho (premium),Bengali,250 g,440,11,30,31,2,B12 2.4 Âµg; Niacin 5 mg,Iron 3.8 mg; Zinc 4.6 mg,kosha mangsho|bengali mutton|spicy mutton|mangsho
+784,Aloo Dum (Bengali),Bengali,200 g,240,32,5,11,4,Vit C 12 mg; Vit B6 0.3 mg,Potassium 520 mg; Iron 1.4 mg,aloo dum bengali|dum aloo|bengali dum aloo|alur dom
+785,Mughlai Paratha (egg Bengali),Bengali,160 g,420,44,14,21,3,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 70 Âµg,Iron 2.6 mg; Phosphorus 140 mg,mughlai paratha|moghlai paratha|egg paratha bengali
+786,Macher Kalia,Bengali,200 g,280,9,24,16,2,Vit D 3 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,macher kalia|fish kalia|bengali fish curry|maach kalia
+787,Prawn Malaikari (Bengali),Bengali,220 g,340,10,22,24,1.5,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 2 mg,prawn malaikari|chingri malai curry|malai prawn|prawn malai curry
+788,Aloo Bhaja + Dal Bhaat,Bengali,400 g,420,70,14,9,6,Folate 120 Âµg; Vit C 8 mg,Iron 2.8 mg; Potassium 480 mg,aloo bhaja dal bhaat|dal bhat aloo bhaja|bengali rice dal
+789,Pakhala Bhaat (Odia),Odia,350 g,240,50,5,1.5,2,B12 0.3 Âµg; B-vitamins present; Folate 20 Âµg,Iron 1.4 mg; Potassium 180 mg,pakhala bhaat|pakhala|fermented rice|water rice|panta bhat
+790,Dalma (Odia),Odia,200 g,220,30,10,6,7,Vit A 200 Âµg; Folate 130 Âµg; Vit C 8 mg,Iron 2.6 mg; Potassium 380 mg,dalma|odia dalma|dal vegetable|odisha dal
+791,Assam Masor Tenga (sour fish),Assamese,200 g,200,9,22,8,2,Vit C 12 mg; Vit D 2 Âµg; Omega-3 present,Selenium 38 Âµg; Iron 1.6 mg,masor tenga|sour fish curry|assam fish curry|tenga
+792,Pork Bharta (NE),North-East,200 g,360,8,24,27,2,Thiamin 0.6 mg; B12 0.7 Âµg; Niacin 5 mg,Iron 2.4 mg; Zinc 2.6 mg,pork bharta|naga pork|smoked pork|pork bhorta
+793,Thukpa (veg),North-East,350 ml,320,50,10,9,5,Vit A 200 Âµg; Vit C 14 mg,Iron 2.4 mg; Potassium 320 mg,thukpa|veg thukpa|noodle soup|tibetan noodle soup
+794,Thukpa (chicken),North-East,350 ml,380,48,20,12,4,B12 0.4 Âµg; Vit C 12 mg,Iron 2.4 mg; Zinc 1.6 mg,chicken thukpa|thukpa chicken|chicken noodle soup
+795,Momo Jhol / Soup Momo (6),North-East,300 g,320,42,10,12,4,Vit C 14 mg; Vit A 100 Âµg,Iron 1.8 mg; Potassium 280 mg,momo jhol|jhol momo|soup momo|momo soup
+796,Goan Pork Vindaloo,Goan,250 g,420,12,26,30,2,Thiamin 0.6 mg; B12 0.6 Âµg; Vit C 6 mg,Iron 2.6 mg; Zinc 2.6 mg,pork vindaloo|goan vindaloo|vindaloo|vindalho
+797,Goan Chicken Xacuti,Goan,250 g,360,12,28,23,3,B12 0.5 Âµg; Niacin 7 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken xacuti|xacuti|goan chicken|shakuti
+798,Goan Prawn Curry Rice,Goan,400 g,480,60,22,16,4,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Iron 2.6 mg,goan prawn curry rice|prawn curry rice|goan prawn|prawn xitti kodi
+799,Sorpotel,Goan,200 g,400,8,24,31,1.5,Thiamin 0.5 mg; B12 0.8 Âµg,Iron 3.4 mg; Zinc 2.8 mg,sorpotel|goan pork sorpotel|sarapatel
+800,Goan Fish Curry Rice (combo),Goan,400 g,520,64,26,18,4,Vit D 3 Âµg; B12 1.8 Âµg; Omega-3 present,Selenium 42 Âµg; Iron 2.4 mg,goan fish curry rice|fish curry rice|xitti kodi|goan fish thali
+801,Aloo Beans,North Indian Veg Sabzi,150 g,160,22,4,6,5.5,Vit C 14 mg; Folate 60 Âµg,Iron 1.4 mg; Potassium 360 mg,aloo beans|potato beans|aloo french beans|beans aloo
+802,Aloo Capsicum,North Indian Veg Sabzi,150 g,180,26,4,7,4,Vit C 60 mg; Vit A 90 Âµg,Potassium 380 mg; Iron 1.2 mg,aloo capsicum|aloo shimla mirch|potato capsicum
+803,Aloo Matar,North Indian Veg Sabzi,180 g,200,28,6,7,5.5,Vit C 16 mg; Folate 50 Âµg,Potassium 420 mg; Iron 1.6 mg,aloo matar|potato peas|aloo mutter|matar aloo
+804,Cabbage Matar Sabzi,North Indian Veg Sabzi,150 g,120,14,4.5,5,5,Vit C 30 mg; Folate 50 Âµg; Vit A 60 Âµg,Potassium 240 mg; Calcium 50 mg,cabbage matar|cabbage peas|patta gobi matar|cabbage sabzi
+805,Lauki Sabzi,North Indian Veg Sabzi,150 g,90,12,2,4,3.5,Vit C 8 mg; Folate 20 Âµg,Potassium 320 mg; Magnesium 20 mg,lauki sabzi|bottle gourd|ghiya sabzi|dudhi sabzi
+806,Tinda Masala,North Indian Veg Sabzi,150 g,95,12,2,4.5,3.5,Vit C 12 mg; Folate 20 Âµg,Potassium 280 mg; Magnesium 18 mg,tinda masala|apple gourd|tinde ki sabzi|round gourd
+807,Karela Sabzi,North Indian Veg Sabzi,150 g,110,12,2.5,6,4.5,Vit C 30 mg; Folate 40 Âµg,Iron 1.4 mg; Potassium 280 mg,karela sabzi|bitter gourd|pavakkai|kakarakaya|karela fry
+808,Tori (Turai) Sabzi,North Indian Veg Sabzi,150 g,90,10,2,5,3.5,Vit C 6 mg; Folate 20 Âµg,Potassium 240 mg; Magnesium 16 mg,tori sabzi|turai|ridge gourd|beerakaya|peerkangai
+809,Arbi Masala,North Indian Veg Sabzi,150 g,160,26,3,6,4,Vit C 4 mg; Vit B6 0.2 mg,Potassium 480 mg; Magnesium 30 mg,arbi masala|colocasia|taro|seppankizhangu|arvi
+810,Kathal (Jackfruit) Sabzi,North Indian Veg Sabzi,180 g,200,26,4,9,5,Vit C 20 mg; Vit A 30 Âµg; Vit B6 0.3 mg,Potassium 420 mg; Magnesium 40 mg,kathal sabzi|jackfruit curry|raw jackfruit|kathal ki sabzi
+811,Sem (Flat Beans) Sabzi,North Indian Veg Sabzi,150 g,130,16,5,5.5,6,Folate 70 Âµg; Vit C 10 mg; Vit A 40 Âµg,Iron 1.6 mg; Potassium 280 mg,sem sabzi|flat beans|avarakkai|chikkudukaya|broad beans
+812,Gawar Phali Sabzi,North Indian Veg Sabzi,150 g,120,14,4,5.5,6,Folate 60 Âµg; Vit C 8 mg,Iron 1.8 mg; Potassium 260 mg,gawar phali|cluster beans|kothavarangai|guar
+813,Kaddu (Pumpkin) Sabzi,North Indian Veg Sabzi,150 g,110,18,2,4,3.5,Vit A 420 Âµg; Vit C 8 mg,Potassium 300 mg; Magnesium 18 mg,kaddu sabzi|pumpkin|sitaphal sabzi|parangikai|gummadikaya
+814,Shimla Mirch Besan,North Indian Veg Sabzi,150 g,180,16,6,11,5,Vit C 90 mg; Vit A 90 Âµg,Iron 1.8 mg; Magnesium 40 mg,shimla mirch besan|besan capsicum|capsicum besan sabzi
+815,Bharwa Karela (2 pcs),North Indian Veg Sabzi,150 g,200,18,4.5,13,5.5,Vit C 30 mg; Folate 40 Âµg,Iron 1.6 mg; Potassium 280 mg,bharwa karela|stuffed bitter gourd|stuffed karela
+816,Soyabean Bhurji,North Indian Veg Sabzi,150 g,220,14,16,12,6,Folate 60 Âµg; Vit K 20 Âµg,Iron 4 mg; Calcium 120 mg; Magnesium 70 mg,soya bhurji|soyabean bhurji|soy keema|nutrela bhurji
+817,Mushroom Do Pyaza,North Indian Veg Sabzi,180 g,220,16,7,15,4,Vit B2 0.4 mg; Vit D 0.2 Âµg; Niacin 3 mg,Potassium 450 mg; Selenium 16 Âµg,mushroom do pyaza|do pyaza mushroom|khumb do pyaza
+818,Baby Corn Masala,North Indian Veg Sabzi,180 g,220,26,6,11,5,Vit C 18 mg; Folate 40 Âµg,Iron 1.4 mg; Potassium 280 mg,baby corn masala|babycorn masala|baby corn curry
+819,Green Peas Masala,North Indian Veg Sabzi,180 g,220,28,9,8,8,Vit C 22 mg; Folate 90 Âµg; Vit A 60 Âµg,Iron 2 mg; Potassium 320 mg,green peas masala|matar masala|mutter masala|peas curry
+820,Veg Kadai (dry),North Indian Veg Sabzi,200 g,260,22,7,17,6,Vit C 50 mg; Vit A 240 Âµg,Iron 2.2 mg; Potassium 360 mg,veg kadai|kadai vegetable|karahi veg|kadhai sabzi
+821,Hara Bhara Veg Sabzi,North Indian Veg Sabzi,180 g,200,18,7,12,6,Vit A 380 Âµg; Vit C 18 mg; Folate 90 Âµg,Iron 2.6 mg; Calcium 120 mg,hara bhara sabzi|green vegetable curry|palak veg sabzi
+822,Achari Aloo,North Indian Veg Sabzi,180 g,220,30,4,10,4,Vit C 12 mg; Vit B6 0.3 mg,Potassium 500 mg; Iron 1.4 mg,achari aloo|pickle potato|achaari aloo|aloo achari
+823,Dahi Aloo,North Indian Veg Sabzi,180 g,200,26,5,9,3.5,B12 0.3 Âµg; Vit C 10 mg,Calcium 120 mg; Potassium 460 mg,dahi aloo|curd potato|yogurt potato curry
+824,Dahi Bhindi,North Indian Veg Sabzi,180 g,200,16,5,13,6,Folate 95 Âµg; Vit C 18 mg; B12 0.3 Âµg,Calcium 130 mg; Iron 1.4 mg,dahi bhindi|curd okra|yogurt okra|dahi wali bhindi
+825,Methi Aloo,North Indian Veg Sabzi,180 g,220,28,5,10,5,Vit A 120 Âµg; Folate 50 Âµg; Vit C 8 mg,Iron 2.6 mg; Calcium 130 mg,methi aloo|aloo methi|fenugreek potato
+826,Egg Bhurji,Egg,150 g,220,6,14,15.5,1.5,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 120 Âµg,Iron 1.8 mg; Phosphorus 160 mg; Selenium 22 Âµg,egg bhurji|anda bhurji|scrambled egg|egg burji|mutta podimas
+827,Egg Ghotala,Egg,180 g,280,10,15,20,2,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 120 Âµg,Iron 2 mg; Phosphorus 160 mg,egg ghotala|surti ghotala|egg masala scramble
+828,Egg Kejriwal,Egg,160 g,320,22,16,19,2,B12 1 Âµg; Vit A 120 Âµg; Vit D 2 Âµg,Calcium 200 mg; Iron 1.8 mg,egg kejriwal|cheese chilli egg toast|kejriwal
+829,Half Boil / Bull's Eye (2),Egg,110 g,180,1,12,14,0,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 160 Âµg,Iron 1.8 mg; Phosphorus 200 mg; Selenium 30 Âµg,half boil|bulls eye|sunny side up|fried egg|nokku egg
+830,Egg Pepper Masala,Egg,200 g,280,10,14,20,2,B12 1.1 Âµg; Vit A 100 Âµg; Niacin 1 mg,Iron 2 mg; Phosphorus 160 mg,egg pepper masala|pepper egg|milagu muttai|egg pepper fry
+831,Kadai Egg,Egg,200 g,280,12,14,19,3,Vit C 40 mg; B12 1.1 Âµg; Vit A 100 Âµg,Iron 2 mg; Potassium 320 mg,kadai egg|kadhai anda|karahi egg|egg kadai masala
+832,Egg Korma,Egg,200 g,320,14,14,23,2,B12 1.1 Âµg; Vit A 90 Âµg,Calcium 100 mg; Iron 2 mg,egg korma|anda korma|egg kurma|mutta kurma
+833,Chicken Kothu (boneless premium),South Indian Non-Veg,400 g,600,56,28,30,3,B12 0.6 Âµg; Niacin 6 mg,Iron 3 mg; Zinc 2.6 mg,chicken kothu|boneless kothu|kothu parotta chicken
+834,Butter Garlic Chicken,North Indian Non-Veg Gravy,220 g,380,8,30,26,1,Vit A 80 Âµg; B12 0.5 Âµg,Iron 2.2 mg; Zinc 2.2 mg,butter garlic chicken|garlic butter chicken|makhani garlic chicken
+835,Chicken Stroganoff (Indo),North Indian Non-Veg Gravy,250 g,380,14,28,24,2,Vit A 60 Âµg; B12 0.5 Âµg,Calcium 120 mg; Iron 2.2 mg,chicken stroganoff|stroganoff|creamy chicken stroganoff
+836,Pepper Chicken Dry (N. menu),North Indian Non-Veg Gravy,180 g,280,8,28,15,1.5,Niacin 8 mg; B12 0.5 Âµg,Zinc 2.4 mg; Iron 2 mg,pepper chicken dry|kali mirch chicken|black pepper chicken
+837,Chicken Cafreal,Goan,220 g,340,10,28,21,2.5,Vit A 120 Âµg; Vit C 10 mg; B12 0.5 Âµg,Iron 2.6 mg; Zinc 2.4 mg,chicken cafreal|cafreal|goan green chicken|kaffreal
+838,Chicken Vindaloo,Goan,250 g,380,12,28,24,2,B12 0.5 Âµg; Vit C 6 mg; Thiamin 0.2 mg,Iron 2.6 mg; Zinc 2.4 mg,chicken vindaloo|vindaloo chicken|goan vindaloo
+839,Fish Tawa Masala,Non-Veg Seafood,200 g,280,10,24,16,2,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Selenium 40 Âµg; Iron 1.6 mg,fish tawa masala|tawa fish|fish masala|grilled fish masala
+840,Pomfret Fry (whole 1),Non-Veg Seafood,200 g,320,8,30,19,0.5,Vit D 4 Âµg; B12 2 Âµg; Omega-3 present,Selenium 50 Âµg; Iron 1.6 mg; Phosphorus 240 mg,pomfret fry|whole pomfret|paplet fry|vavval fry
+841,Surmai (Kingfish) Fry,Non-Veg Seafood,180 g,280,6,30,16,0.5,Vit D 4 Âµg; B12 2 Âµg; Omega-3 present,Selenium 48 Âµg; Iron 1.4 mg,surmai fry|kingfish fry|seer fish fry|vanjaram fry|anjal fry
+842,Bombil (Bombay Duck) Fry,Non-Veg Seafood,150 g,240,12,22,12,0.5,Vit D 3 Âµg; B12 1.5 Âµg; Omega-3 present,Calcium 100 mg; Selenium 40 Âµg,bombil fry|bombay duck fry|bombil|bombil rava fry
+843,Prawn Koliwada,Non-Veg Seafood,180 g,300,18,24,15,1,B12 1.5 Âµg; Vit D 1 Âµg,Selenium 45 Âµg; Zinc 2 mg; Iron 2 mg,prawn koliwada|koliwada prawns|prawn pakora|jhinga koliwada
+844,Squid (Calamari) Fry,Non-Veg Seafood,180 g,260,14,24,13,0.5,B12 1.3 Âµg; Vit D 1 Âµg; Niacin 3 mg,Selenium 45 Âµg; Zinc 1.6 mg; Copper 1.8 mg,calamari fry|squid fry|koonthal fry|calamari rings
+845,Crab Masala (premium),Non-Veg Seafood,250 g,220,8,22,11,1.5,B12 6 Âµg; Vit A 30 Âµg; Niacin 2 mg,Zinc 4 mg; Selenium 40 Âµg; Copper 0.8 mg,crab masala|nandu masala|peetha masala|crab curry premium
+846,Mutton Liver Fry,Non-Veg Offal,150 g,260,6,26,15,0.5,Vit A 4000 Âµg; B12 30 Âµg; Folate 200 Âµg; Riboflavin 2 mg,Iron 6 mg; Zinc 4 mg; Copper 4 mg,mutton liver fry|kaleji|liver fry|eeral varuval|gurda kaleji
+847,Chicken Liver Fry,Non-Veg Offal,150 g,220,5,24,12,0.5,Vit A 3500 Âµg; B12 16 Âµg; Folate 320 Âµg; Riboflavin 1.8 mg,Iron 8 mg; Zinc 3 mg; Selenium 60 Âµg,chicken liver fry|chicken kaleji|liver masala|murgh kaleji
+848,Brain Fry,Non-Veg Offal,150 g,280,4,18,22,0,B12 9 Âµg; Vit C 12 mg; Omega-3 present,Phosphorus 300 mg; Selenium 18 Âµg,brain fry|bheja fry|magaj fry|brain masala
+849,Mutton Paya (trotters soup),Non-Veg Offal,250 ml,300,6,24,21,0.5,B12 2 Âµg; collagen present,Calcium 90 mg; Iron 3 mg; Zinc 3 mg,mutton paya|paya soup|trotters|aatu kaal paya|nihari paya
+850,Chicken Soup / Yakhni,Soup,250 ml,120,5,14,5,0.5,B12 0.3 Âµg; Niacin 4 mg,Iron 1 mg; Zinc 1.2 mg,chicken soup|chicken yakhni|chicken shorba|chicken broth
+851,Paneer 65 (dry premium),Snack,180 g,340,20,16,22,2.5,Vit A 90 Âµg; Vit C 6 mg,Calcium 400 mg; Iron 1.6 mg,paneer 65|paneer sixty five|fried paneer|paneer 65 dry
+852,Veg Manchurian Dry Starter,Snack,180 g,300,36,7,15,5,Vit C 36 mg; Vit A 60 Âµg,Iron 1.6 mg; Potassium 320 mg,veg manchurian dry|manchurian starter|dry manchurian
+853,Cheese Corn Nuggets (6),Snack,150 g,320,38,9,16,2.5,Vit A 120 Âµg; Folate 30 Âµg,Calcium 200 mg; Iron 1.4 mg,cheese corn nuggets|corn cheese nuggets|cheese nuggets
+854,Veg Seekh Roll,Snack,200 g,320,42,9,13,4,Vit A 200 Âµg; Vit C 12 mg,Iron 2 mg; Potassium 300 mg,veg seekh roll|seekh roll|veg kebab roll|veg wrap
+855,Paneer Tikka Roll,Snack,220 g,400,42,16,19,4,Vit A 100 Âµg; Vit C 8 mg,Calcium 300 mg; Iron 2 mg,paneer tikka roll|paneer roll|paneer kathi roll|paneer wrap
+856,Egg Roll (double),Snack,200 g,380,40,14,19,3,B12 1 Âµg; Vit D 2 Âµg; Vit A 90 Âµg,Iron 2.4 mg; Phosphorus 150 mg,egg roll|double egg roll|anda roll|kolkata egg roll
+857,Chicken Tikka Roll,Snack,220 g,420,40,22,18,3,B12 0.5 Âµg; Vit A 90 Âµg,Iron 2.4 mg; Zinc 1.8 mg,chicken tikka roll|chicken roll|chicken kathi roll|chicken wrap
+858,Veg Crispy Corn Cheese,Snack,150 g,320,40,8,15,3.5,Vit A 120 Âµg; Folate 40 Âµg,Calcium 180 mg; Iron 1.4 mg,crispy corn cheese|corn cheese|cheese corn
+859,Tandoori Soya Chaap Roll,Snack,220 g,380,42,18,16,5,Vit B2 0.2 mg; Vit A 60 Âµg,Iron 3.4 mg; Calcium 120 mg,soya chaap roll|chaap roll|tandoori chaap roll|veg chaap wrap
+860,Hara Bhara Kebab Wrap,Snack,220 g,360,46,11,14,7,Vit A 280 Âµg; Vit C 14 mg; Folate 80 Âµg,Iron 3 mg; Calcium 120 mg,hara bhara kebab wrap|green kebab wrap|spinach kebab roll
+861,Cheese Chilli Toast,Snack,150 g,340,38,12,16,3,Vit A 80 Âµg; Vit C 8 mg,Calcium 240 mg; Iron 1.6 mg,cheese chilli toast|chilli cheese toast|cheese toast
+862,Bread Pakora (2 pcs),Snack,150 g,300,36,7,14,3.5,Folate 30 Âµg; Vit C 6 mg,Iron 1.8 mg; Potassium 220 mg,bread pakora|bread pakoda|bread bajji|aloo bread pakora
+863,Aloo Bonda (Mysore bonda),Snack,120 g,240,32,5,11,3.5,Vit C 14 mg; Vit B6 0.3 mg,Potassium 420 mg; Iron 1.4 mg,aloo bonda|mysore bonda|batata vada|potato bonda
+864,Maddur Vada (2 pcs),Snack,120 g,260,34,5,12,2.5,Niacin 1 mg; Folate 20 Âµg,Iron 1.4 mg; Calcium 40 mg,maddur vada|maddur vade|rice vada|karnataka vada
+865,Masala Vada (Paruppu Vadai 2),Snack,110 g,260,28,10,12,6,Folate 120 Âµg; Thiamin 0.2 mg,Iron 2.4 mg; Magnesium 55 mg,masala vada|paruppu vadai|chana dal vada|aamai vadai
+866,Cut Mirchi (Andhra),Snack,150 g,220,22,5,13,4,Vit C 50 mg; Vit A 80 Âµg,Iron 2 mg; Potassium 280 mg,cut mirchi|cut mirapakaya|andhra cut mirchi|chilli snack
+867,Bajji Platter (mixed),Snack,200 g,320,34,7,18,4,Vit C 30 mg; Vit A 80 Âµg,Iron 2 mg; Potassium 320 mg,bajji platter|mixed bajji|bonda bajji|mixed bajji platter
+868,Bonda Soup,Snack,250 g,220,28,6,9,3,Vit C 12 mg; Folate 30 Âµg,Iron 1.6 mg; Potassium 240 mg,bonda soup|bonda saaru|bonda rasam|mangalore bonda soup
+869,Veg Lollipop (corn-veg 4),Snack,150 g,300,38,7,14,4,Vit A 90 Âµg; Folate 40 Âµg,Iron 1.4 mg; Potassium 240 mg,veg lollipop|corn veg lollipop|vegetable lollipop
+870,Cheese Garlic Bread Sticks,Snack,140 g,320,40,10,14,2.5,Vit A 80 Âµg; Folate 30 Âµg,Calcium 200 mg; Iron 1.6 mg,cheese garlic bread sticks|garlic bread sticks|cheese sticks
+871,Nachos with Cheese,Snack,180 g,380,42,9,20,4,Vit A 120 Âµg; Vit C 8 mg,Calcium 220 mg; Iron 1.4 mg,nachos|nachos cheese|loaded nachos|cheese nachos
+872,Loaded Fries (cheese),Snack,200 g,420,46,10,22,4,Vit A 120 Âµg; Vit C 12 mg,Calcium 200 mg; Potassium 560 mg,loaded fries|cheese fries|cheesy fries|loaded cheese fries
+873,Potato Wedges,Snack,150 g,280,40,4,12,4.5,Vit C 14 mg; Vit B6 0.3 mg,Potassium 560 mg; Iron 1 mg,potato wedges|wedges|spicy wedges|masala wedges
+874,Chilli Cheese Toast,Snack,150 g,320,36,12,15,2.5,Vit A 80 Âµg; Vit C 6 mg,Calcium 240 mg; Iron 1.6 mg,chilli cheese toast|cheese chilli toast|cheese toast
+875,Veg Au Gratin,Snack,250 g,380,32,12,23,5,Vit A 200 Âµg; Vit C 16 mg; B12 0.3 Âµg,Calcium 300 mg; Iron 2 mg,veg au gratin|au gratin|baked vegetable cheese|gratin
+876,Garlic Butter Kulcha,Bread,120 g,320,48,9,11,3,Vit A 60 Âµg; Folate 30 Âµg,Calcium 70 mg; Iron 2.2 mg,garlic butter kulcha|garlic kulcha|butter kulcha
+877,Pesto / Herb Naan,Bread,100 g,320,46,9,12,2.5,Vit A 80 Âµg; Vit K 12 Âµg; Folate 30 Âµg,Calcium 70 mg; Iron 2.2 mg,pesto naan|herb naan|basil naan|fusion naan
+878,Multigrain Tandoori Roti,Bread,55 g,130,24,5,1.5,5,Niacin 1.5 mg; Folate 16 Âµg,Iron 1.6 mg; Magnesium 55 mg,multigrain tandoori roti|multigrain roti|mixed grain roti
+879,Khichdi (moong dal plate),Rice,300 g,290,52,12,4.5,5,Folate 120 Âµg; Thiamin 0.3 mg,Iron 2.4 mg; Magnesium 70 mg; Potassium 360 mg,khichdi|moong dal khichdi|kichdi|pongal style khichdi|khichuri
+880,Masala Khichdi,Rice,300 g,300,52,12,5,5.5,Vit A 120 Âµg; Folate 120 Âµg,Iron 2.4 mg; Magnesium 70 mg,masala khichdi|veg khichdi|spiced khichdi
+881,Bajra Khichdi,Rice,300 g,280,48,10,5.5,6.5,Folate 60 Âµg; Niacin 1.5 mg,Iron 3.4 mg; Magnesium 90 mg,bajra khichdi|pearl millet khichdi|bajre ki khichdi
+882,Sabudana Khichdi (plate),Rice,200 g,320,52,6,10,2.5,Niacin 0.5 mg; Folate 12 Âµg,Magnesium 55 mg; Potassium 120 mg,sabudana khichdi|sago khichdi|sabudana|tapioca khichdi
+883,Dalia Khichdi,Rice,300 g,240,40,10,4.5,7,Folate 40 Âµg; Niacin 1.5 mg,Iron 2.4 mg; Magnesium 70 mg,dalia khichdi|broken wheat khichdi|cracked wheat khichdi|godhuma khichdi
+884,Vegetable Khichdi,Rice,300 g,280,48,11,5,6,Vit A 240 Âµg; Folate 110 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 360 mg,vegetable khichdi|veg khichdi|mixed veg khichdi
+885,Lemon Coriander Rice,Rice,250 g,280,50,5,7,2.5,Vit C 14 mg; Vit A 90 Âµg; Folate 20 Âµg,Iron 1.6 mg; Potassium 180 mg,lemon coriander rice|lemon rice|coriander rice
+886,Curd Rice (premium with pomegranate),Rice,320 g,280,44,8,8,1.5,B12 0.3 Âµg; Vit C 8 mg; Vit A 40 Âµg,Calcium 210 mg; Potassium 220 mg,curd rice premium|thayir sadam|pomegranate curd rice
+887,Bisi Bele Bath (plate premium),Rice,320 g,360,56,12,10,7,Vit A 60 Âµg; Vit C 8 mg; Folate 80 Âµg,Iron 2.8 mg; Potassium 380 mg,bisi bele bath|bisibelebath|sambar rice|karnataka rice
+888,Vangibath (plate),Rice,250 g,320,52,6,10,5,Vit C 10 mg; Vit A 30 Âµg,Potassium 280 mg; Iron 1.8 mg,vangibath|vangi bath|brinjal rice|eggplant rice
+889,Pudina Rice,Rice,250 g,290,50,5.5,7,2.5,Vit A 150 Âµg; Vit C 8 mg; Folate 30 Âµg,Iron 1.6 mg; Potassium 200 mg,pudina rice|mint rice|pudhina rice
+890,Tomato Rice (premium),Rice,250 g,300,52,6,7.5,3,Vit C 20 mg; Vit A 90 Âµg,Potassium 240 mg; Iron 1.6 mg,tomato rice|thakkali sadam|tomato bath
+891,Veg Biryani (family per portion),Rice,350 g,420,64,10,13,5,Vit A 220 Âµg; Vit C 10 mg,Iron 2.4 mg; Potassium 380 mg,veg biryani|family biryani|bucket biryani|vegetable biryani
+892,Hyderabadi Mutton Dum Biryani (premium),Rice,420 g,660,64,32,32,4,B12 2.2 Âµg; Niacin 6 mg,Iron 3.8 mg; Zinc 4.6 mg; Phosphorus 280 mg,mutton dum biryani|hyderabadi mutton biryani|gosht dum biryani
+893,Chicken 65 Biryani,Rice,420 g,600,64,30,24,4,B12 0.7 Âµg; Niacin 8 mg,Iron 3 mg; Zinc 2.6 mg,chicken 65 biryani|chicken sixty five biryani|65 biryani
+894,Paneer Tikka Biryani,Rice,380 g,500,62,17,20,5,Vit A 110 Âµg; Folate 30 Âµg,Calcium 320 mg; Iron 2.4 mg,paneer tikka biryani|paneer biryani|paneer dum biryani
+895,Keema Biryani,Rice,400 g,620,62,30,28,4,B12 2.2 Âµg; Niacin 5 mg,Iron 3.8 mg; Zinc 4.4 mg,keema biryani|kheema biryani|minced mutton biryani|qeema biryani
+896,Plain Papad (roasted 2),Accompaniment,20 g,80,12,5,1,2,Folate 40 Âµg; Thiamin 0.1 mg,Iron 1.4 mg; Magnesium 40 mg,papad|appalam|roasted papad|pappadam|papadum
+897,Fried Papad (2),Accompaniment,25 g,130,12,5,7,2,Folate 40 Âµg,Iron 1.4 mg; Magnesium 40 mg,fried papad|appalam|papadum|crispy papad
+898,Masala Papad,Accompaniment,40 g,160,16,6,8,3,Vit C 8 mg; Folate 40 Âµg,Iron 1.6 mg; Potassium 180 mg,masala papad|masala appalam|loaded papad
+899,Mango Pickle (serving),Accompaniment,20 g,60,4,0.5,5,1,Vit A 60 Âµg; Vit C 4 mg,Iron 0.6 mg; Sodium 400 mg,mango pickle|aam ka achar|maavadu|mango achar|maangai oorugai
+900,Lemon Pickle (serving),Accompaniment,20 g,40,5,0.4,2,1,Vit C 10 mg,Iron 0.4 mg; Sodium 380 mg,lemon pickle|nimbu achar|elumichai oorugai|lime pickle
+901,Mixed Veg Pickle,Accompaniment,20 g,55,5,0.6,4,1.5,Vit A 40 Âµg; Vit C 6 mg,Iron 0.6 mg; Sodium 390 mg,mixed veg pickle|mixed achar|veg pickle|achar
+902,Green Salad (plate),Accompaniment,150 g,60,10,2.5,0.5,3.5,Vit C 24 mg; Vit A 200 Âµg; Folate 40 Âµg,Potassium 320 mg; Iron 1 mg,green salad|salad|veg salad|fresh salad
+903,Onion Salad (lachha),Accompaniment,80 g,50,10,1.5,0.2,2,Vit C 8 mg; Folate 20 Âµg,Potassium 140 mg,onion salad|lachha onion|sirka pyaz|onion rings salad
+904,Kachumber Salad,Accompaniment,120 g,60,9,1.5,0.5,2.5,Vit C 18 mg; Vit A 90 Âµg,Potassium 240 mg; Iron 0.6 mg,kachumber|kachumber salad|cucumber onion tomato salad
+905,Boondi Raita,Accompaniment,150 g,120,13,5,6,1,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 160 mg; Potassium 180 mg,boondi raita|bundi raita|raita
+906,Cucumber Raita,Accompaniment,150 g,70,7,4,2.5,0.5,B12 0.3 Âµg; Vit C 4 mg,Calcium 150 mg; Potassium 200 mg,cucumber raita|kheera raita|kakdi raita|raita
+907,Mixed Veg Raita,Accompaniment,150 g,85,9,4.5,2.5,1.5,B12 0.3 Âµg; Vit A 60 Âµg; Vit C 6 mg,Calcium 160 mg; Potassium 220 mg,mixed veg raita|vegetable raita|raita
+908,Pineapple Raita,Accompaniment,150 g,100,14,4,2.5,1,Vit C 20 mg; B12 0.3 Âµg,Calcium 140 mg; Potassium 180 mg,pineapple raita|fruit raita|ananas raita
+909,Burhani Raita (garlic),Accompaniment,150 g,90,7,4,5,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 150 mg; Potassium 180 mg,burhani raita|garlic raita|hyderabadi raita
+910,Roasted Papad with Onion,Accompaniment,40 g,110,14,5,4,2.5,Folate 40 Âµg; Vit C 6 mg,Iron 1.4 mg; Potassium 160 mg,roasted papad onion|masala papad|papad onion
+911,Modak (steamed 2),Dessert,100 g,220,36,3,7,2,Folate 12 Âµg; Niacin 0.4 mg,Magnesium 30 mg; Iron 1 mg,modak|ukadiche modak|kozhukattai|steamed modak
+912,Fried Modak (2),Dessert,100 g,280,38,3,13,2,Folate 12 Âµg,Magnesium 30 mg; Iron 1 mg,fried modak|talniche modak|modak fried
+913,Karanji / Gujiya (2),Dessert,100 g,320,42,5,15,2,Folate 20 Âµg; Vit E 1 mg,Iron 1.2 mg; Magnesium 30 mg,karanji|gujiya|gujhia|karanji sweet
+914,Shankarpali (serving),Dessert,60 g,280,38,4,13,1,Niacin 0.5 mg,Iron 1 mg,shankarpali|shakkarpara|shankarpale|sweet diamond
+915,Chiroti (2),Dessert,80 g,300,42,4,13,1,Folate 15 Âµg,Iron 1 mg,chiroti|chirote|layered sweet|padir peni
+916,Obbattu / Holige (1),Dessert,100 g,280,48,7,7,4,Folate 90 Âµg; Niacin 1 mg,Iron 2 mg; Magnesium 50 mg,obbattu|holige|puran poli|bobbatlu|bakshalu
+917,Kozhukattai (sweet 2),Dessert,100 g,220,38,4,6,2,Folate 12 Âµg; Niacin 0.4 mg,Magnesium 30 mg; Iron 1 mg,kozhukattai|modak|sweet kozhukattai|pidi kozhukattai
+918,Adhirasam (2),Dessert,100 g,280,44,3,11,1,Niacin 0.5 mg; Folate 10 Âµg,Iron 1.4 mg; Magnesium 30 mg,adhirasam|ariselu|athirasam|kajjaya
+919,Sojji / Rava Kesari,Dessert,150 g,320,52,4,11,1,Vit A 50 Âµg; Folate 12 Âµg,Iron 1 mg; Calcium 20 mg,sojji|rava kesari|kesari bath|sheera|sajjige
+920,Coconut Burfi (Thengai 2),Dessert,80 g,280,32,3,16,2.5,Folate 12 Âµg,Magnesium 40 mg; Potassium 140 mg,coconut burfi|thengai burfi|nariyal barfi|coconut barfi
+921,Badusha (2),Dessert,100 g,320,42,4,16,0.5,Folate 15 Âµg,Iron 1 mg,badusha|balushahi|badhusha|khurmi
+922,Jangiri (2),Dessert,100 g,320,52,5,11,1.5,Folate 30 Âµg; Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,jangiri|imarti|jhangri|urad jalebi
+923,Palkova / Therattipal,Dessert,80 g,300,36,9,14,0,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 280 mg; Phosphorus 200 mg,palkova|therattipal|pal kova|milk khoya
+924,Ela Ada (Kerala 2),Dessert,100 g,200,36,3,5,3,Folate 12 Âµg; Niacin 0.4 mg,Magnesium 30 mg; Iron 1 mg,ela ada|ela ada|kerala ada|rice parcel sweet
+925,Unniyappam (4),Dessert,120 g,280,44,4,10,2,Folate 14 Âµg; Niacin 0.5 mg,Iron 1.6 mg; Magnesium 30 mg,unniyappam|sweet paniyaram|nei appam|unni appam
+926,Sheer Khurma,Dessert,200 ml,320,42,8,14,1.5,Vit A 60 Âµg; B12 0.5 Âµg; Vit E 1 mg,Calcium 220 mg; Magnesium 40 mg,sheer khurma|sheer korma|seviyan kheer|eid kheer
+927,Khubani Cream,Dessert,150 g,240,44,3,6,4,Vit A 200 Âµg; Vit C 4 mg,Iron 1.6 mg; Potassium 320 mg,khubani cream|qubani ka meetha|apricot cream
+928,Malai Sandwich (Bengali 2),Dessert,120 g,280,36,9,11,0,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 240 mg; Phosphorus 170 mg,malai sandwich|chom chom|bengali malai sandwich
+929,Nolen Gur Sandesh (2),Dessert,80 g,200,22,9,8,0,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 250 mg; Phosphorus 170 mg,nolen gur sandesh|jaggery sandesh|gur sandesh|date palm sandesh
+930,Chenna Poda (slice),Dessert,120 g,280,32,11,12,0,B12 0.4 Âµg; Vit A 60 Âµg,Calcium 260 mg; Phosphorus 190 mg,chenna poda|chhena poda|baked cottage cheese|odia cheesecake
+931,Rasabali (Odia 2),Dessert,120 g,300,40,8,12,0,B12 0.3 Âµg; Vit A 50 Âµg,Calcium 200 mg; Phosphorus 150 mg,rasabali|rasaballi|odia sweet|chhena patty
+932,Mawa Jalebi (2),Dessert,100 g,360,52,5,15,0.5,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 120 mg; Iron 1.2 mg,mawa jalebi|khoya jalebi|paneer jalebi|mava jalebi
+933,Kesar Peda (2),Dessert,80 g,220,28,6,10,0,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 200 mg; Phosphorus 150 mg,kesar peda|peda|saffron peda|doodh peda
+934,Milk Cake (2 pcs),Dessert,100 g,280,34,8,13,0,Vit A 80 Âµg; B12 0.4 Âµg,Calcium 250 mg; Phosphorus 180 mg,milk cake|kalakand|alwar milk cake|kalakand barfi
+935,Anjeer Barfi (2),Dessert,80 g,240,32,5,11,4,Vit A 30 Âµg; Vit K 8 Âµg,Calcium 140 mg; Iron 1.8 mg; Magnesium 50 mg,anjeer barfi|fig barfi|anjir barfi|dry fruit barfi
+936,Schezwan Dosa (fusion),Indo-Chinese,200 g,350,51,7,13,4,Vit C 12 mg; Vit A 80 Âµg,Potassium 320 mg; Iron 1.8 mg,schezwan dosa|szechuan dosa|chinese dosa|schezwan roast
+937,Paneer Chilli Dosa,Indo-Chinese,220 g,380,50,13,15,4,Vit C 14 mg; Vit A 90 Âµg,Calcium 240 mg; Iron 1.8 mg,paneer chilli dosa|chilli paneer dosa|paneer chinese dosa
+938,Manchurian Dosa,Indo-Chinese,240 g,370,54,9,13,4.5,Vit C 20 mg; Vit A 80 Âµg,Iron 1.8 mg; Potassium 320 mg,manchurian dosa|gobi manchurian dosa|fusion dosa
+939,Noodles Dosa,Indo-Chinese,240 g,360,56,8,12,4,Vit C 8 mg; Vit A 60 Âµg,Iron 1.8 mg; Potassium 280 mg,noodles dosa|chowmein dosa|hakka dosa|fusion dosa
+940,Chinese Bhel,Indo-Chinese,180 g,280,38,7,11,4,Vit C 18 mg; Vit A 90 Âµg,Iron 1.6 mg; Potassium 280 mg,chinese bhel|chinese bhel puri|crispy noodle bhel
+941,Chilli Idli,Indo-Chinese,200 g,300,44,8,10,3,Vit C 16 mg; Folate 30 Âµg,Iron 1.8 mg; Potassium 280 mg,chilli idli|chili idli|idli manchurian|fried idli chilli
+942,Gobi Chilli Dry,Indo-Chinese,180 g,290,34,6,15,4.5,Vit C 40 mg; Folate 50 Âµg,Iron 1.6 mg; Potassium 300 mg,gobi chilli|chilli gobi|cauliflower chilli|gobi chilli dry
+943,Paneer Butter Masala Pizza (slice),Fusion,100 g,280,32,11,12,3,Vit A 120 Âµg; Vit C 8 mg,Calcium 240 mg; Iron 1.6 mg,paneer butter masala pizza|pbm pizza|paneer pizza|makhani pizza
+944,Tandoori Paneer Pizza (2 slices),Fusion,200 g,420,50,18,16,4,Vit A 120 Âµg; Vit C 12 mg,Calcium 320 mg; Iron 2.2 mg,tandoori paneer pizza|paneer tikka pizza|tandoori pizza
+945,Makhani Pasta,Fusion,250 g,440,56,14,18,4,Vit A 150 Âµg; B12 0.3 Âµg,Calcium 220 mg; Iron 2 mg,makhani pasta|butter masala pasta|desi pasta|indian pasta
+946,Tandoori Chicken Pizza (2 slices),Fusion,220 g,460,50,24,18,3.5,Vit A 120 Âµg; B12 0.5 Âµg; Niacin 6 mg,Calcium 280 mg; Iron 2.4 mg,tandoori chicken pizza|chicken tikka pizza|tandoori pizza
+947,Schezwan Paneer Roll,Fusion,220 g,400,44,16,18,4,Vit C 12 mg; Vit A 90 Âµg,Calcium 300 mg; Iron 2 mg,schezwan paneer roll|paneer schezwan roll|paneer wrap
+948,Chilli Garlic Momos (6),Indo-Chinese,200 g,320,42,9,13,4,Vit C 14 mg; Vit A 90 Âµg,Iron 1.8 mg; Potassium 260 mg,chilli garlic momos|chilli momos|fried chilli momos|garlic momos
+949,Korean / Spicy Fried Chicken (Indo),Fusion,220 g,420,28,26,22,2,B12 0.4 Âµg; Vit C 8 mg; Niacin 7 mg,Iron 2 mg; Zinc 1.8 mg,korean fried chicken|spicy fried chicken|kfc style chicken|gochujang chicken
+950,Cheese Burst Sandwich,Fusion,220 g,420,44,16,21,3,Vit A 120 Âµg; B12 0.3 Âµg,Calcium 320 mg; Iron 2 mg,cheese burst sandwich|cheese sandwich|grilled cheese burst
+951,Filter Coffee (large),Beverage,200 ml,120,16,4,4,0,B12 0.4 Âµg; Vit B2 0.1 mg,Calcium 130 mg; Potassium 150 mg,filter coffee large|kaapi|big coffee|madras coffee large
+952,Boost / Horlicks Milk,Beverage,250 ml,200,30,8,5,0.5,Vit A 60 Âµg; B12 0.5 Âµg; Vit D 1 Âµg; Niacin 2 mg,Calcium 240 mg; Iron 3 mg,boost milk|horlicks milk|malt drink|health drink
+953,Turmeric Latte (Haldi Doodh),Beverage,250 ml,140,16,7,5,0.5,Vit A 60 Âµg; B12 0.5 Âµg; curcumin present,Calcium 290 mg; Iron 0.8 mg,turmeric latte|haldi doodh|golden milk|haldi milk
+954,Beetroot Halwa Shake,Beverage Shake,300 ml,320,44,8,12,3,Vit A 60 Âµg; Folate 90 Âµg; B12 0.4 Âµg,Calcium 200 mg; Iron 1.4 mg,beetroot halwa shake|beet shake|halwa shake
+955,Dry Fruit Milkshake,Beverage Shake,300 ml,360,40,10,18,2.5,Vit E 4 mg; Vit A 60 Âµg; B12 0.4 Âµg,Calcium 240 mg; Magnesium 60 mg,dry fruit milkshake|dry fruit shake|nuts shake|kaju badam shake
+956,Kesar Lassi,Beverage,250 ml,240,34,8,8,0,Vit A 60 Âµg; B12 0.4 Âµg,Calcium 260 mg; Phosphorus 180 mg,kesar lassi|saffron lassi|kesari lassi
+957,Makhaniya Lassi (Jodhpur),Beverage,300 ml,300,38,9,13,0,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 300 mg; Phosphorus 200 mg,makhaniya lassi|jodhpur lassi|makhania lassi|saffron malai lassi
+958,Chaas (jeera-mint),Beverage,200 ml,45,4.5,2.5,1.5,0.5,B12 0.3 Âµg; Vit A 30 Âµg,Calcium 100 mg; Potassium 160 mg,chaas|jeera chaas|mint buttermilk|masala chaas|majjiga
+959,Kokum Sharbat,Beverage,250 ml,90,22,0.3,0.1,0.5,Vit C 4 mg; antioxidants present,Potassium 80 mg,kokum sharbat|kokum juice|amsul sharbat|kokum drink
+960,Bel Sharbat,Beverage,250 ml,120,28,1.5,0.3,2.5,Vit C 8 mg; Vit A 30 Âµg,Potassium 200 mg; Calcium 40 mg,bel sharbat|wood apple juice|bael sharbat|vilam pazham juice
+961,Sattu Sharbat (sweet),Beverage,250 ml,160,28,7,2,4,Folate 40 Âµg; Thiamin 0.2 mg,Iron 2.6 mg; Magnesium 60 mg,sattu sharbat|sattu drink|sattu sherbet|roasted gram drink
+962,Tender Coconut + Malai,Beverage,250 ml,90,14,1.5,3,1.5,Vit C 4 mg; Vit B6 0.1 mg,Potassium 300 mg; Magnesium 25 mg,tender coconut malai|elaneer malai|coconut water with cream
+963,Chocolate Mousse,Dessert,120 g,320,34,6,19,2,Vit A 80 Âµg; B12 0.3 Âµg,Calcium 120 mg; Iron 1.6 mg; Magnesium 40 mg,chocolate mousse|choco mousse|mousse|dark chocolate mousse
+964,Tiramisu (Indo-cafÃ©),Dessert,120 g,380,38,7,23,1,Vit A 90 Âµg; B12 0.3 Âµg,Calcium 130 mg; Iron 1.2 mg,tiramisu|coffee tiramisu|cafe tiramisu
+965,Caramel Custard / CrÃ¨me Caramel,Dessert,150 g,240,32,7,9,0,Vit A 90 Âµg; B12 0.4 Âµg; Vit D 1 Âµg,Calcium 160 mg; Phosphorus 130 mg,caramel custard|creme caramel|caramel pudding|flan
+966,Sizzling Chocolate Cake,Dessert,200 g,480,60,7,24,2.5,Vit A 80 Âµg; B12 0.3 Âµg,Calcium 140 mg; Iron 2 mg,sizzling chocolate cake|sizzler brownie|hot chocolate cake|sizzling brownie
+967,Hot Gulab Jamun Cheesecake (fusion),Dessert,180 g,460,52,9,24,1,Vit A 90 Âµg; B12 0.4 Âµg,Calcium 200 mg; Phosphorus 150 mg,gulab jamun cheesecake|jamun cheesecake|fusion cheesecake
+968,Rasmalai Tres Leches (fusion),Dessert,180 g,420,48,10,21,0.5,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 260 mg; Phosphorus 180 mg,rasmalai tres leches|rasmalai cake|tres leches fusion
+969,Gajar Halwa Cheesecake,Dessert,180 g,440,50,8,23,3,Vit A 600 Âµg; B12 0.4 Âµg,Calcium 200 mg; Potassium 280 mg,gajar halwa cheesecake|carrot halwa cheesecake|fusion cheesecake
+970,Paan Shots / Paan Ice Cream,Dessert,80 g,200,26,4,9,0.5,Vit A 60 Âµg; B12 0.3 Âµg,Calcium 120 mg; Potassium 120 mg,paan shots|paan ice cream|paan kulfi|betel ice cream
+971,Veg Frankie / Wrap,Wrap,200 g,340,46,9,13,4,Vit A 120 Âµg; Vit C 12 mg,Iron 2 mg; Potassium 300 mg,veg frankie|veg wrap|frankie|kathi roll veg
+972,Paneer Frankie,Wrap,220 g,400,46,15,17,4,Vit A 100 Âµg; Vit C 8 mg,Calcium 280 mg; Iron 2 mg,paneer frankie|paneer wrap|paneer roll|paneer kathi roll
+973,Egg Frankie,Wrap,200 g,360,44,13,15,3,B12 0.8 Âµg; Vit D 1 Âµg; Vit A 90 Âµg,Iron 2.2 mg; Phosphorus 140 mg,egg frankie|egg wrap|anda frankie|egg roll
+974,Chicken Shawarma (roll),Wrap,250 g,460,44,26,20,3,B12 0.5 Âµg; Vit A 60 Âµg; Niacin 7 mg,Zinc 2.4 mg; Iron 2.4 mg,chicken shawarma|shawarma|shawarma roll|chicken shawarma wrap
+975,Falafel Wrap (Indo),Wrap,250 g,400,50,14,16,8,Folate 150 Âµg; Vit C 12 mg,Iron 3 mg; Magnesium 70 mg,falafel wrap|falafel|falafel roll|chickpea wrap
+976,Hummus with Pita,Snack,200 g,320,38,11,14,7,Folate 120 Âµg; Vit C 4 mg; Vit E 2 mg,Iron 2.6 mg; Magnesium 60 mg,hummus pita|hummus|hummus with pita bread|chickpea dip
+977,Veg Biryani Combo (raita + salan),Rice,500 g,520,70,13,19,7,Vit A 220 Âµg; Vit C 10 mg; B12 0.3 Âµg,Calcium 160 mg; Iron 2.8 mg,veg biryani combo|biryani raita salan|veg biryani meal
+978,Chicken Biryani Combo (raita + salan),Rice,550 g,660,70,32,26,5,B12 0.8 Âµg; Niacin 8 mg,Iron 3.2 mg; Zinc 2.8 mg,chicken biryani combo|biryani raita salan|chicken biryani meal
+979,Egg Half Fry + Parotta (2),South Indian Combo,400 g,600,64,18,30,3,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 90 Âµg,Iron 2.8 mg; Phosphorus 180 mg,egg parotta|half fry parotta|egg barotta|parotta egg combo
+980,Chicken Gravy + Parotta (2),South Indian Combo,450 g,660,66,32,30,4,B12 0.6 Âµg; Niacin 7 mg,Iron 3 mg; Zinc 2.4 mg,chicken parotta|chicken gravy parotta|parotta chicken combo|barotta chicken
+981,Mutton Gravy + Appam (3),South Indian Combo,450 g,620,64,32,26,4,B12 2.2 Âµg; Niacin 5 mg,Iron 3.8 mg; Zinc 4.4 mg,mutton appam|mutton gravy appam|appam mutton combo
+982,Veg Pulao + Raita,North Indian Combo,400 g,420,62,11,13,5,Vit A 220 Âµg; B12 0.3 Âµg; Vit C 8 mg,Calcium 160 mg; Iron 2 mg,veg pulao raita|pulao raita|pulav raita combo
+983,Jeera Rice + Dal Tadka,North Indian Combo,450 g,540,88,18,13,7,Folate 160 Âµg; Niacin 2 mg,Iron 3 mg; Magnesium 80 mg,jeera rice dal|dal rice|dal tadka rice combo|dal chawal
+984,Idli Sambar (3 idli + sambar + chutney),South Indian Combo,400 g,360,60,14,8,7,Folate 90 Âµg; Vit C 12 mg,Iron 3 mg; Potassium 480 mg,idli sambar|idli sambar chutney|idli combo|idly sambar
+985,Dosa + Sambar + 2 Chutneys,South Indian Combo,350 g,320,50,8,10,5,Folate 50 Âµg; Vit C 12 mg,Iron 2.4 mg; Potassium 360 mg,dosa sambar chutney|dosa combo|dose sambar|plain dosa combo
+986,Pongal + Vada + Sambar,South Indian Combo,400 g,480,64,16,18,7,Folate 90 Âµg; Vit C 8 mg,Iron 3.6 mg; Magnesium 70 mg,pongal vada sambar|pongal combo|ghee pongal vada
+987,Poori + Aloo Sabzi + Halwa (combo),North Indian Combo,450 g,680,90,13,30,6,Vit A 90 Âµg; Vit C 12 mg,Potassium 480 mg; Iron 2.8 mg,poori aloo halwa|puri sabzi halwa|poori combo|halwa poori
+988,Chole Kulche (street combo),North Indian Combo,400 g,540,78,17,17,12,Folate 170 Âµg; Vit C 8 mg,Iron 4.2 mg; Potassium 480 mg,chole kulche|chole kulcha|chana kulcha|amritsari kulcha chole
+989,Rajma Rice + Papad + Salad,North Indian Combo,450 g,520,84,18,9,12,Folate 160 Âµg; Vit C 14 mg,Iron 4.2 mg; Magnesium 90 mg,rajma rice combo|rajma chawal papad|rajma meal
+990,Kadhi Chawal + Pakora,North Indian Combo,450 g,480,72,13,15,5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 200 mg; Iron 2.4 mg,kadhi chawal pakora|kadhi rice pakora|kadi chawal combo
+991,Veg Meals Unlimited (premium thali),South Indian Meals,950 g,950,134,24,34,15,Vit A 360 Âµg; Vit C 26 mg; Folate 150 Âµg,Iron 5.2 mg; Calcium 280 mg; Potassium 1100 mg,veg meals unlimited|premium thali|full meals|unlimited saapadu
+992,South Indian Mini Tiffin Combo,South Indian Combo,500 g,520,76,16,16,7,Folate 70 Âµg; Vit C 10 mg,Iron 3.6 mg; Potassium 480 mg,mini tiffin combo|south indian mini tiffin|tiffin sampler|mini meals
+993,Masala Dosa + Vada + Coffee (combo),South Indian Combo,500 g,560,78,14,22,6,B12 0.3 Âµg; Vit C 10 mg,Iron 3.4 mg; Calcium 130 mg,masala dosa vada coffee|dosa vada combo|breakfast combo
+994,Tandoori Roti + Dal Makhani + Sabzi,North Indian Combo,500 g,620,78,24,24,14,Vit A 320 Âµg; Vit C 18 mg; Folate 130 Âµg,Iron 4.8 mg; Calcium 280 mg,roti dal makhani sabzi|dal makhani roti combo|north indian combo
+995,Butter Naan + Paneer Butter Masala + Rice,North Indian Combo,550 g,880,102,28,42,6,Vit A 280 Âµg; Folate 50 Âµg,Calcium 600 mg; Iron 3.8 mg,butter naan pbm rice|paneer butter masala combo|naan paneer rice
+996,Chicken Biryani + Gulab Jamun (combo),North Indian Combo,500 g,760,92,32,28,5,B12 0.8 Âµg; Niacin 8 mg,Iron 3.4 mg; Zinc 2.8 mg,chicken biryani gulab jamun|biryani dessert combo|biryani jamun
+997,Thali Express (rice+roti+dal+sabzi+curd),North Indian Thali,650 g,680,96,22,22,12,Vit A 300 Âµg; Vit C 20 mg; Folate 140 Âµg,Iron 4.4 mg; Calcium 280 mg,thali express|express thali|veg thali combo|mini thali
+998,Egg Biryani + Raita (combo),Rice,450 g,560,66,20,22,5,B12 1 Âµg; Vit D 1 Âµg; Vit A 90 Âµg,Iron 2.8 mg; Phosphorus 200 mg,egg biryani combo|egg biryani raita|anda biryani meal
+999,Paneer Tikka + Butter Naan (combo),North Indian Combo,400 g,640,58,26,33,5,Vit A 200 Âµg; Vit C 8 mg,Calcium 560 mg; Iron 3.2 mg,paneer tikka naan|paneer tikka butter naan|tikka naan combo
+1000,Special Mixed Non-Veg Platter (sharing/portion),North Indian Combo,500 g,780,26,56,50,4,Vit A 220 Âµg; B12 1.4 Âµg; Niacin 14 mg,Iron 5.4 mg; Zinc 5 mg; Phosphorus 500 mg,mixed non veg platter|non veg platter|mixed grill platter|special platter
+1001,Tea (Normal - milk & sugar),Beverage Tea,150 ml,70,11,2.2,1.8,0,Vit B2 0.1 mg,Calcium 80 mg; Potassium 90 mg,tea|chai|milk tea|normal tea|sweet tea|cutting chai|sugar tea
+1002,"Tea (milk, no sugar)",Beverage Tea,150 ml,38,3,2.2,1.8,0,Vit B2 0.1 mg,Calcium 80 mg; Potassium 90 mg,tea no sugar|unsweetened tea|sugar free tea|milk tea no sugar|chai no sugar
+1003,Tea (milk & jaggery),Beverage Tea,150 ml,74,12,2.2,1.8,0,Vit B2 0.1 mg,Iron 0.8 mg; Calcium 80 mg; Potassium 100 mg,jaggery tea|gud chai|bellam tea|vellam tea|jaggery milk tea
+1004,Black Tea (with sugar),Beverage Tea,150 ml,34,8,0.2,0,0,antioxidants present,Potassium 50 mg,black tea with sugar|kali chai|sweet black tea|red tea|black chai sugar
+1005,Black Tea (no sugar),Beverage Tea,150 ml,3,0.5,0.2,0,0,antioxidants present,Potassium 50 mg,black tea|black tea no sugar|kali chai|plain black tea|sugarless black tea
+1006,Black Tea with Lemon (no sugar),Beverage Tea,150 ml,7,1.5,0.2,0,0,Vit C 4 mg; antioxidants present,Potassium 50 mg,lemon black tea|black tea lemon|nimbu chai|lemon tea no sugar
+1007,Black Tea with Honey,Beverage Tea,150 ml,38,9,0.3,0,0,antioxidants present; Vit C 1 mg,Potassium 60 mg,honey black tea|honey tea|black tea honey|honey chai
+1008,Lemon Tea (with sugar),Beverage Tea,150 ml,37,9,0.2,0,0,Vit C 6 mg; antioxidants present,Potassium 50 mg,lemon tea|nimbu chai|lemon tea sugar|sweet lemon tea
+1009,Green Tea with Honey,Beverage Tea,150 ml,30,7,0.3,0,0,antioxidants present; Vit C 1 mg,Manganese 0.2 mg,green tea honey|honey green tea|green tea with honey
+1010,Green Tea with Lemon,Beverage Tea,150 ml,7,1.5,0.3,0,0,Vit C 4 mg; antioxidants present,Manganese 0.2 mg,green tea lemon|lemon green tea|green tea with lemon
+1011,Ginger Tea (with sugar),Beverage Tea,150 ml,67,11,2,1.6,0,Vit B2 0.1 mg; Vit C 1 mg,Calcium 80 mg; Potassium 90 mg,ginger tea|adrak chai|inji tea|sonti tea|ginger tea sugar
+1012,Ginger Tea (with jaggery),Beverage Tea,150 ml,71,12,2,1.6,0,Vit B2 0.1 mg; Vit C 1 mg,Iron 0.8 mg; Calcium 80 mg,ginger jaggery tea|adrak gud chai|inji vellam tea|ginger jaggery chai
+1013,Tulsi Tea,Beverage Tea,150 ml,10,2,0.3,0,0,antioxidants present; Vit C 2 mg,Potassium 60 mg,tulsi tea|holy basil tea|tulsi chai|herbal tulsi tea
+1014,Lemongrass Tea,Beverage Tea,150 ml,10,2,0.3,0,0,Vit C 2 mg; antioxidants present,Potassium 50 mg,lemongrass tea|lemon grass tea|herbal tea|citronella tea
+1015,Chamomile / Herbal Tea,Beverage Tea,150 ml,5,1,0.2,0,0,antioxidants present,Potassium 40 mg,chamomile tea|herbal tea|babune tea|relaxing tea
+1016,Black Coffee (no sugar),Beverage Coffee,150 ml,3,0.5,0.3,0,0,Niacin 0.5 mg; antioxidants present,Potassium 90 mg; Magnesium 8 mg,black coffee|black coffee no sugar|kaapi black|sugarless coffee|plain coffee
+1017,Black Coffee (with sugar),Beverage Coffee,150 ml,34,8,0.3,0,0,Niacin 0.5 mg,Potassium 90 mg,black coffee sugar|sweet black coffee|black coffee with sugar
+1018,Black Coffee (with jaggery),Beverage Coffee,150 ml,38,9,0.3,0,0,Niacin 0.5 mg,Iron 0.6 mg; Potassium 100 mg,black coffee jaggery|jaggery coffee|gud coffee black|bellam black coffee
+1019,"Coffee (milk, no sugar)",Beverage Coffee,150 ml,45,4,2.5,2,0,Niacin 0.5 mg; B12 0.3 Âµg,Calcium 90 mg; Potassium 120 mg,coffee no sugar|milk coffee no sugar|unsweetened coffee|coffee without sugar
+1020,Coffee (milk & jaggery),Beverage Coffee,150 ml,80,13,2.5,2,0,Niacin 0.5 mg; B12 0.3 Âµg,Iron 0.8 mg; Calcium 90 mg,jaggery coffee|gud coffee|bellam coffee|coffee with jaggery
+1021,Instant Coffee (milk & sugar),Beverage Coffee,150 ml,77,12,2.5,2,0,Niacin 0.5 mg; B12 0.3 Âµg,Calcium 90 mg; Potassium 120 mg,instant coffee|nescafe|bru coffee|instant coffee milk sugar
+1022,Espresso (single shot),Beverage Coffee,30 ml,4,0.5,0.2,0.1,0,Niacin 0.3 mg; antioxidants present,Potassium 40 mg; Magnesium 24 mg,espresso|espresso shot|black espresso|single shot
+1023,Cappuccino,Beverage Coffee,180 ml,105,9,6,5,0,B12 0.4 Âµg; Vit A 40 Âµg,Calcium 180 mg; Phosphorus 140 mg,cappuccino|capuccino|cappucino|coffee foam|frothy coffee
+1024,Caffe Latte,Beverage Coffee,240 ml,134,12,8,6,0,B12 0.5 Âµg; Vit A 60 Âµg,Calcium 240 mg; Phosphorus 180 mg,latte|caffe latte|cafe latte|milk coffee|cafe au lait
+1025,Americano,Beverage Coffee,180 ml,6,1,0.3,0.1,0,Niacin 0.4 mg; antioxidants present,Potassium 100 mg,americano|black americano|long black|americano coffee
+1026,Plain Milk (with sugar),Beverage Milk,200 ml,152,18,6.5,6,0,Vit A 60 Âµg; B12 0.5 Âµg; Vit D 1 Âµg,Calcium 240 mg; Phosphorus 180 mg,milk with sugar|sweet milk|doodh|hot milk sugar|sugar milk
+1027,Plain Milk (no sugar),Beverage Milk,200 ml,120,9.6,6.5,6,0,Vit A 60 Âµg; B12 0.5 Âµg; Vit D 1 Âµg,Calcium 240 mg; Phosphorus 180 mg,milk|plain milk|doodh|hot milk no sugar|unsweetened milk|paal
+1028,Hot Milk with Jaggery,Beverage Milk,200 ml,156,19,6.5,6,0,Vit A 60 Âµg; B12 0.5 Âµg,Iron 1 mg; Calcium 240 mg,jaggery milk|gud doodh|bellam paalu|milk with jaggery|vellam paal
+1029,Plain Buttermilk (no salt),Beverage Milk,200 ml,45,5,2.6,1.6,0,B12 0.3 Âµg; Vit B2 0.1 mg,Calcium 100 mg; Potassium 150 mg,plain buttermilk|chaas|moru|majjiga|buttermilk no salt|sweet buttermilk
+1030,"Lassi (plain, no sugar)",Beverage Milk,250 ml,125,8,7,7,0,B12 0.4 Âµg; Vit B2 0.2 mg,Calcium 250 mg; Phosphorus 180 mg,plain lassi|lassi no sugar|unsweetened lassi|dahi lassi|curd lassi
+1031,Lassi (with jaggery),Beverage Milk,250 ml,211,30,7,7,0,B12 0.4 Âµg; Vit B2 0.2 mg,Iron 1 mg; Calcium 250 mg,jaggery lassi|gud lassi|bellam lassi|lassi with jaggery
+1032,Lime Water (no sugar),Beverage Juice,250 ml,9,2,0.2,0,0,Vit C 18 mg,Potassium 60 mg,lime water|nimbu pani no sugar|sugarless lime water|plain lime water|sugar free nimbu pani
+1033,Lime Water (with jaggery),Beverage Juice,250 ml,66,16,0.3,0,0,Vit C 18 mg,Iron 0.6 mg; Potassium 80 mg,jaggery lime water|gud nimbu pani|jaggery lemonade|lime jaggery
+1034,Barley Water (lemon),Beverage Juice,250 ml,78,18,1,0.2,0.5,Vit C 8 mg; Niacin 0.5 mg,Potassium 120 mg; Magnesium 20 mg,barley water|jau water|lemon barley water|barley drink
+1035,Jeera Water / Detox Water,Beverage,250 ml,12,2,0.5,0.2,0.5,Vit C 2 mg; Niacin 0.3 mg,Iron 0.6 mg; Potassium 80 mg,jeera water|cumin water|detox water|infused water| jeera pani
+1036,Marie Biscuit (4 pcs),Cookie,24 g,100,18,1.6,2.5,0.5,Niacin 0.8 mg; Folate 8 Âµg,Iron 0.8 mg; Calcium 20 mg,marie biscuit|marie|tea biscuit|light biscuit|marie gold
+1037,Glucose Biscuit (4 pcs),Cookie,25 g,110,18,1.8,3,0.5,Niacin 0.8 mg; Folate 8 Âµg,Iron 1 mg; Calcium 20 mg,glucose biscuit|parle g|glucose cookie|parle biscuit|glucose
+1038,Cream Biscuit (2 pcs),Cookie,26 g,120,18,1.5,5,0.3,Folate 6 Âµg,Iron 0.6 mg; Calcium 15 mg,cream biscuit|cream cookie|sandwich biscuit|vanilla cream biscuit
+1039,Bourbon Biscuit (2 pcs),Cookie,30 g,145,20,2,6,0.8,Folate 8 Âµg,Iron 1 mg; Magnesium 20 mg,bourbon biscuit|bourbon|chocolate cream biscuit|bourbon cream
+1040,Digestive Biscuit (2 pcs),Cookie,30 g,145,20,2.5,6,2,Niacin 1 mg; Folate 10 Âµg,Iron 1.2 mg; Magnesium 25 mg,digestive biscuit|digestive|whole wheat biscuit|hi fibre biscuit
+1041,Chocolate Chip Cookie (1 large),Cookie,30 g,150,19,1.8,7,0.8,Folate 8 Âµg,Iron 1 mg; Magnesium 20 mg,chocolate chip cookie|choco chip cookie|cookie|chocolate cookie|choco cookie
+1042,Butter Cookie (2 pcs),Cookie,24 g,120,15,1.5,6,0.3,Vit A 40 Âµg; Folate 6 Âµg,Calcium 15 mg; Iron 0.6 mg,butter cookie|butter biscuit|danish cookie|butter cookies
+1043,Nankhatai (2 pcs),Cookie,40 g,185,24,2.5,9,0.5,Folate 10 Âµg; Vit A 30 Âµg,Iron 1 mg; Magnesium 20 mg,nankhatai|nan khatai|eggless cookie|indian shortbread|nankatai
+1044,Jeera Biscuit (3 pcs),Cookie,30 g,130,19,2,5,0.5,Niacin 0.8 mg; Folate 8 Âµg,Iron 0.8 mg; Calcium 15 mg,jeera biscuit|cumin biscuit|jeera cookie|salt jeera biscuit
+1045,Salt Biscuit / Cream Cracker (3 pcs),Cookie,24 g,100,16,2,3,0.5,Niacin 0.8 mg; Folate 8 Âµg,Iron 0.8 mg; Sodium 180 mg,salt biscuit|cream cracker|monaco|salted biscuit|namkeen biscuit
+1046,Coconut Cookie (2 pcs),Cookie,30 g,145,18,2,7,1,Folate 8 Âµg,Magnesium 25 mg; Iron 0.8 mg,coconut cookie|coconut biscuit|nariyal cookie|coconut crunchies
+1047,Ajwain Biscuit (3 pcs),Cookie,30 g,128,18,2.2,5,0.6,Niacin 0.8 mg; Folate 8 Âµg,Iron 1 mg; Calcium 25 mg,ajwain biscuit|ajwain cookie|carom biscuit|ajwain cracker
+1048,Atta / Whole Wheat Cookie (2 pcs),Cookie,28 g,122,17,2.2,5,2,Niacin 1 mg; Folate 10 Âµg,Iron 1.2 mg; Magnesium 30 mg,atta cookie|whole wheat biscuit|atta biscuit|atta digestive
+1049,Ragi Cookie (2 pcs),Cookie,28 g,120,16,2.5,5,1.5,Folate 8 Âµg; Niacin 0.8 mg,Calcium 60 mg; Iron 1.4 mg; Magnesium 40 mg,ragi cookie|ragi biscuit|finger millet cookie|millet cookie|nachni cookie
+1050,Multigrain Cookie (2 pcs),Cookie,30 g,130,17,2.8,5.5,2.5,Niacin 1 mg; Folate 12 Âµg,Iron 1.4 mg; Magnesium 40 mg,multigrain cookie|multigrain biscuit|mixed grain cookie|grain cookie
+1051,Kaju (Cashew) Cookie (2 pcs),Cookie,30 g,150,16,3,8,0.8,Folate 10 Âµg; Vit E 0.5 mg,Magnesium 40 mg; Iron 1 mg,kaju cookie|cashew cookie|kaju biscuit|cashew biscuit
+1052,Almond / Pista Cookie (2 pcs),Cookie,30 g,155,15,3.5,9,1,Vit E 2 mg; Folate 10 Âµg,Magnesium 45 mg; Iron 1 mg,almond cookie|badam cookie|pista cookie|nut cookie|badam biscuit
+1053,Khari Biscuit / Puff Biscuit (2 pcs),Cookie,26 g,135,16,2.5,7,0.5,Folate 8 Âµg,Iron 0.8 mg; Sodium 160 mg,khari biscuit|khari|puff biscuit|salty puff|kharee
+1054,Osmania Biscuit (2 pcs),Cookie,30 g,145,18,2.5,7,0.5,Vit A 40 Âµg; Folate 8 Âµg,Calcium 20 mg; Iron 0.8 mg,osmania biscuit|hyderabadi biscuit|osmania cookie|salt sweet biscuit
+1055,Fruit / Tutti Frutti Biscuit (3 pcs),Cookie,30 g,135,20,2,5,0.5,Folate 8 Âµg; Vit C 1 mg,Iron 0.8 mg; Calcium 15 mg,fruit biscuit|tutti frutti biscuit|fruit cookie|fruit and nut biscuit
+1056,Milk Biscuit (4 pcs),Cookie,28 g,122,19,2.5,4,0.5,Vit A 30 Âµg; B12 0.1 Âµg,Calcium 40 mg; Iron 0.8 mg,milk biscuit|milk bikis|milk cookie|doodh biscuit
+1057,Custard Cream Biscuit (2 pcs),Cookie,28 g,135,19,1.8,5.5,0.3,Vit A 40 Âµg; Folate 6 Âµg,Calcium 15 mg; Iron 0.6 mg,custard cream biscuit|custard cream|vanilla cream biscuit
+1058,Choco Cream Biscuit (2 pcs),Cookie,28 g,135,19,1.8,5.5,0.5,Folate 6 Âµg,Iron 0.8 mg; Magnesium 18 mg,choco cream biscuit|chocolate cream biscuit|hide and seek|dark fantasy
+1059,Oatmeal Raisin Cookie (1),Cookie,35 g,150,22,2.5,6,2,Niacin 1 mg; Folate 10 Âµg,Iron 1.2 mg; Magnesium 30 mg,oatmeal cookie|oats cookie|oatmeal raisin cookie|raisin cookie
+1060,Wheat Rusk / Cake Rusk (3 pcs),Cookie,30 g,125,22,3,3,0.8,Niacin 1 mg; Folate 10 Âµg,Iron 1 mg; Calcium 20 mg,rusk|toast rusk|cake rusk|suji toast|tea rusk|cardamom rusk
+1061,Kala Jamun (2 pcs),Dessert,110 g,320,46,4,13,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 90 mg; Phosphorus 100 mg,kala jamun|black jamun|kaala jamun|dark gulab jamun|kala jam
+1062,Dry Gulab Jamun (2 pcs),Dessert,80 g,270,38,5,11,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 100 mg; Phosphorus 110 mg,dry gulab jamun|dry jamun|gulab jamun dry|pantua dry
+1063,Stuffed Gulab Jamun (dry fruit 2),Dessert,110 g,320,42,6,14,1,B12 0.3 Âµg; Vit E 1 mg,Calcium 110 mg; Magnesium 30 mg,stuffed gulab jamun|dry fruit jamun|khoya stuffed jamun|stuffed jamun
+1064,Gulab Jamun with Rabri (2),Dessert,180 g,395,50,8,18,0.5,Vit A 90 Âµg; B12 0.5 Âµg,Calcium 200 mg; Phosphorus 160 mg,gulab jamun rabri|jamun with rabdi|rabri jamun|gulab jamun rabdi
+1065,Angoori Gulab Jamun (mini 6),Dessert,100 g,265,40,4,10,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 90 mg; Phosphorus 100 mg,angoori gulab jamun|mini gulab jamun|small jamun|chota jamun|angoori jamun
+1066,Kesar Gulab Jamun (2),Dessert,100 g,300,44,4,12,0.5,Vit A 50 Âµg; B12 0.3 Âµg,Calcium 90 mg; Phosphorus 100 mg,kesar gulab jamun|saffron jamun|kesari jamun|kesar jam
+1067,Chocolate Gulab Jamun (2),Dessert,110 g,330,46,5,14,1,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 90 mg; Magnesium 25 mg,chocolate gulab jamun|choco jamun|chocolate jamun|choco gulab jamun
+1068,Bread Gulab Jamun (2),Dessert,100 g,285,42,5,11,0.5,B12 0.2 Âµg; Folate 10 Âµg,Calcium 80 mg; Iron 1 mg,bread gulab jamun|bread jamun|instant gulab jamun|bread ke jamun
+1069,Gulab Jamun (single 1 pc),Dessert,50 g,150,22,2,6,0.3,B12 0.2 Âµg; Vit A 20 Âµg,Calcium 40 mg; Phosphorus 45 mg,gulab jamun single|1 gulab jamun|gulab jamun piece|one jamun
+1070,Pantua (Bengali 2),Dessert,110 g,320,46,5,13,0.5,B12 0.3 Âµg; Vit A 40 Âµg,Calcium 100 mg; Phosphorus 110 mg,pantua|langcha|bengali gulab jamun|bengali jamun
+1071,Boiled Egg (1),Egg,50 g,75,0.6,6.3,5,0,B12 0.6 Âµg; Vit D 1 Âµg; Vit A 80 Âµg,Iron 0.9 mg; Phosphorus 95 mg; Selenium 15 Âµg,boiled egg|egg|hard boiled egg|anda|muttai|kodi guddu
+1072,Plain Omelette (2 egg),Egg,120 g,180,1,13,14,0,B12 1.1 Âµg; Vit D 2 Âµg; Vit A 160 Âµg,Iron 1.8 mg; Phosphorus 190 mg; Selenium 30 Âµg,omelette|omelet|plain omelette|anda omelette|egg omelette|muttai omelette
+1073,Bread Omelette,Egg,180 g,320,28,16,16,2,B12 1.1 Âµg; Vit D 2 Âµg; Folate 30 Âµg,Iron 2.6 mg; Phosphorus 200 mg,bread omelette|egg bread|omelette sandwich|anda bread|egg toast
+1074,Plain Toast with Butter (2),Snack,70 g,185,26,4,7,2,Vit A 50 Âµg; Folate 25 Âµg,Iron 1.6 mg; Calcium 40 mg,bread butter|toast butter|butter toast|maska bread|bread maska
+1075,Jam Toast (2),Snack,80 g,210,38,4,5,1.5,Vit A 40 Âµg; Vit C 2 mg,Iron 1.6 mg; Calcium 40 mg,jam toast|bread jam|toast jam|jam bread|bread butter jam
+1076,Cornflakes with Milk,Breakfast Cereal,250 g,240,40,9,5,1.5,Vit A 60 Âµg; B12 0.5 Âµg; Vit D 1 Âµg; Niacin 4 mg,Calcium 200 mg; Iron 4 mg,cornflakes|corn flakes milk|breakfast cereal|kelloggs|cereal milk
+1077,Muesli with Milk,Breakfast Cereal,250 g,285,44,11,7,5,Vit A 60 Âµg; B12 0.5 Âµg; Folate 30 Âµg,Calcium 220 mg; Iron 3 mg; Magnesium 70 mg,muesli|muesli milk|granola milk|breakfast muesli|fruit muesli
+1078,Oats Porridge (with milk),Breakfast Cereal,250 g,230,36,10,5,4,B12 0.4 Âµg; Vit B1 0.3 mg; Folate 20 Âµg,Calcium 180 mg; Iron 2.4 mg; Magnesium 60 mg,oats porridge|oatmeal|oats milk|porridge|oats kanji
+1079,Dalia / Broken Wheat Porridge,Breakfast Cereal,250 g,210,38,8,3,6,Niacin 2 mg; Folate 30 Âµg,Iron 2.4 mg; Magnesium 70 mg; Phosphorus 140 mg,dalia|broken wheat porridge|godhuma rava|cracked wheat porridge|samba rava upma
+1080,Fruit Bowl (mixed),Fruit,200 g,130,30,2,0.5,5,Vit C 40 mg; Vit A 120 Âµg; Folate 30 Âµg,Potassium 420 mg; Magnesium 30 mg,fruit bowl|mixed fruit|fruit plate|cut fruits|fruit salad
+1081,Banana (1 medium),Fruit,120 g,110,27,1.3,0.4,3,Vit B6 0.4 mg; Vit C 10 mg; Folate 24 Âµg,Potassium 400 mg; Magnesium 32 mg,banana|kela|vazhai pazham|arati pandu|baale hannu
+1082,Apple (1 medium),Fruit,180 g,100,25,0.5,0.3,4,Vit C 8 mg; Vit K 4 Âµg,Potassium 200 mg,apple|seb|apple fruit|saeb
+1083,Sprouts Salad (moong),Salad,150 g,125,18,9,2,6,Folate 130 Âµg; Vit C 12 mg; Vit K 20 Âµg,Iron 2.4 mg; Magnesium 60 mg; Potassium 320 mg,sprouts salad|moong sprouts|sprouts|green gram salad|molakaitha payaru|kattu payaru
+1084,Boiled Chana (chickpea snack),Snack,150 g,200,30,11,4,9,Folate 140 Âµg; Vit C 4 mg,Iron 3.6 mg; Magnesium 70 mg; Potassium 420 mg,boiled chana|chana|chickpea|kabuli chana boiled|chana snack
+1085,Sundal (S. Indian),Snack,150 g,195,26,9,6,8,Folate 130 Âµg; Vit C 4 mg,Iron 3.2 mg; Magnesium 60 mg; Potassium 380 mg,sundal|chana sundal|kadalai sundal|legume snack|verkadalai sundal
+1086,Roasted Peanuts,Snack,50 g,300,9,13,24,4,Niacin 6 mg; Vit E 4 mg; Folate 90 Âµg,Magnesium 80 mg; Iron 2 mg; Potassium 320 mg,roasted peanuts|groundnut|peanuts|moongphali|verkadalai|palli
+1087,Roasted Chana (dalia),Snack,50 g,185,29,11,3,8,Folate 90 Âµg; Niacin 1 mg,Iron 2.4 mg; Magnesium 60 mg; Potassium 300 mg,roasted chana|dalia|putana|roasted gram|fried gram|pottukadalai
+1088,Murukku (2 pcs),Snack,50 g,265,28,5,15,2,Niacin 1 mg; Folate 20 Âµg,Iron 1.4 mg; Magnesium 30 mg,murukku|chakli|muruku|jantikalu|chakri|muruku
+1089,Mixture / Namkeen,Snack,50 g,285,28,7,16,3,Niacin 1 mg; Folate 30 Âµg,Iron 1.8 mg; Magnesium 40 mg,mixture|namkeen|chivda|kara boondi|farsan|kara
+1090,Sev / Bhujia,Snack,40 g,230,20,6,14,2.5,Niacin 0.8 mg; Folate 30 Âµg,Iron 1.6 mg; Magnesium 35 mg,sev|bhujia|aloo bhujia|omapodi|sev namkeen|aloo sev
+1091,Khakhra (2 pcs),Snack,40 g,170,26,5,5,4,Niacin 1.2 mg; Folate 16 Âµg,Iron 1.6 mg; Magnesium 40 mg,khakhra|khakra|crispy roti|gujarati khakhra|methi khakhra
+1092,Mathri (2 pcs),Snack,50 g,230,26,4,12,2,Niacin 0.8 mg; Folate 16 Âµg,Iron 1.2 mg; Magnesium 25 mg,mathri|mathari|namak pare|savoury cracker|matthi
+1093,Plain Cake Slice (sponge),Dessert,70 g,260,38,4,10,0.8,Vit A 50 Âµg; Folate 12 Âµg; B12 0.2 Âµg,Calcium 40 mg; Iron 1 mg,cake slice|sponge cake|plain cake|vanilla cake|tea cake
+1094,Chocolate Muffin (1),Dessert,90 g,340,44,5,16,1.5,Vit A 60 Âµg; Folate 14 Âµg,Calcium 60 mg; Iron 1.6 mg,muffin|chocolate muffin|choco muffin|cupcake|chocolate cupcake
+1095,Donut (glazed 1),Dessert,70 g,270,32,4,14,1,Vit A 40 Âµg; Folate 12 Âµg,Calcium 30 mg; Iron 1.2 mg,donut|doughnut|glazed donut|sugar donut
+1096,Pastry (cream 1),Dessert,90 g,330,38,4,18,0.8,Vit A 80 Âµg; B12 0.2 Âµg,Calcium 60 mg; Iron 1 mg,pastry|cream pastry|cake pastry|black forest pastry|chocolate pastry
+1097,Plain Brownie (1),Dessert,60 g,250,32,4,12,1.5,Vit A 60 Âµg; Folate 10 Âµg,Calcium 30 mg; Iron 1.6 mg; Magnesium 40 mg,brownie|chocolate brownie|plain brownie|fudge brownie
+1098,Banana Smoothie (no sugar),Beverage Shake,300 ml,190,32,7,4,2.5,Vit B6 0.4 mg; B12 0.4 Âµg; Vit C 8 mg,Potassium 500 mg; Calcium 200 mg,banana smoothie|smoothie|fruit smoothie|banana shake no sugar|sugar free smoothie
+1099,Whey Protein Shake (water),Beverage Shake,300 ml,135,4,25,2,0.5,B12 0.8 Âµg; Vit B6 0.3 mg,Calcium 120 mg; Magnesium 40 mg,protein shake|whey protein|whey shake|protein drink|gym shake
+1100,Energy / Protein Bar (1),Snack,50 g,215,28,10,7,4,Niacin 2 mg; Folate 30 Âµg; Vit E 1 mg,Iron 2 mg; Magnesium 50 mg; Calcium 80 mg,energy bar|protein bar|granola bar|snack bar|oats bar

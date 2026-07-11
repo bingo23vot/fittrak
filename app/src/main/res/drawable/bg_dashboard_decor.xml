@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="360dp"
+    android:height="240dp"
+    android:viewportWidth="360"
+    android:viewportHeight="240">
+
+    <!-- Translucent blob, top-right -->
+    <path
+        android:pathData="M 320 -20 m -85 0 a 85 85 0 1 0 170 0 a 85 85 0 1 0 -170 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.12" />
+
+    <!-- Translucent blob, bottom-left -->
+    <path
+        android:pathData="M -10 200 m -70 0 a 70 70 0 1 0 140 0 a 70 70 0 1 0 -140 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.08" />
+
+    <!-- Concentric ring, mid-right -->
+    <path
+        android:pathData="M 300 120 m -38 0 a 38 38 0 1 0 76 0 a 38 38 0 1 0 -76 0 M 300 120 m -26 0 a 26 26 0 1 1 52 0 a 26 26 0 1 1 -52 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.10"
+        android:fillType="evenOdd" />
+
+    <!-- Accent dots -->
+    <path
+        android:pathData="M 60 50 m -3 0 a 3 3 0 1 0 6 0 a 3 3 0 1 0 -6 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5" />
+    <path
+        android:pathData="M 120 30 m -2 0 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.7" />
+    <path
+        android:pathData="M 240 200 m -2.5 0 a 2.5 2.5 0 1 0 5 0 a 2.5 2.5 0 1 0 -5 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.6" />
+    <path
+        android:pathData="M 200 70 m -2 0 a 2 2 0 1 0 4 0 a 2 2 0 1 0 -4 0 Z"
+        android:fillColor="#FFFFFF"
+        android:fillAlpha="0.5" />
+</vector>
