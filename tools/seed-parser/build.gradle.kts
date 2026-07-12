@@ -13,14 +13,14 @@ dependencies {
 }
 
 application {
-    mainClass.set("com.healthcon.seed.SeedParserKt")
+    mainClass.set("com.fittrak.seed.SeedParserKt")
 }
 
 tasks.register<JavaExec>("buildSeed") {
-    group = "healthcon"
+    group = "fittrak"
     description = "Parse dish_master_list.md + recipes_batch_*.md → app/src/main/assets/seed/seed_bundle.json"
     classpath = sourceSets["main"].runtimeClasspath
-    mainClass.set("com.healthcon.seed.SeedParserKt")
+    mainClass.set("com.fittrak.seed.SeedParserKt")
     val repoRoot = rootProject.projectDir
     args(
         repoRoot.absolutePath,

@@ -28,7 +28,7 @@ The original markdown content (`requirements.md`, `dish_master_list.md`, `recipe
 .\gradlew.bat lint
 .\gradlew.bat :app:lintDebug
 .\gradlew.bat test                       # unit tests (JVM)
-.\gradlew.bat :app:testDebugUnitTest --tests "com.healthcon.domain.TargetCalculatorTest"
+.\gradlew.bat :app:testDebugUnitTest --tests "com.fittrak.domain.TargetCalculatorTest"
 .\gradlew.bat connectedDebugAndroidTest  # instrumented tests (needs emulator/device)
 
 # Regenerate the bundled food/recipe seed from the markdown source
@@ -51,12 +51,12 @@ The app is a **single Gradle module** (`:app`) plus a **JVM tooling module** (`:
  │   ├── entity      Room @Entity classes (FoodItem, Recipe + ingredients/steps, User, FoodLog,
  │   │              ActivityDaily, ExerciseLog, WeightLog) + FoodItemFts (FTS4 shadow)
  │   ├── dao         DAOs returning Flow where reactive
- │   ├── db          HealthconDatabase + TypeConverters (LocalDate ↔ epochDay, Instant ↔ millis)
+ │   ├── db          FittrakDatabase + TypeConverters (LocalDate ↔ epochDay, Instant ↔ millis)
  │   └── seed        SeedLoader (reads assets/seed JSON on first launch) + SeedDto
  ├── domain          Pure-Kotlin business logic — TargetCalculator (BMR → TDEE → ICMR-NIN targets)
  ├── di              Hilt @Module bindings (DatabaseModule, AppModule)
  └── ui              Compose UI. Top-level destinations live under ui/<feature>/ with a single
-                     entry-point Composable per feature. HealthconApp.kt hosts the Scaffold +
+                     entry-point Composable per feature. FittrakApp.kt hosts the Scaffold +
                      NavigationBar + NavHost.
 
 :tools:seed-parser   Standalone JVM Kotlin app. Parses dish_master_list.md + recipes_batch_*.md
@@ -65,7 +65,7 @@ The app is a **single Gradle module** (`:app`) plus a **JVM tooling module** (`:
 
 ### Data flow
 
-1. **First launch** → `HealthconApplication.onCreate()` kicks off `SeedLoader.loadIfNeeded()` on a background scope.
+1. **First launch** → `FittrakApplication.onCreate()` kicks off `SeedLoader.loadIfNeeded()` on a background scope.
 2. SeedLoader reads `assets/seed/seed_bundle.json` and upserts into Room. Idempotent: short-circuits when the bundled `version` ≤ the installed version stored in DataStore. The FTS shadow updates automatically via Room-generated triggers (since `FoodItemFts.contentEntity = FoodItem`).
 3. At runtime, **Room is the single source of truth**. The JSON is only the install/upgrade payload.
 
@@ -108,7 +108,7 @@ The parser is **best-effort**: it cleanly extracts id, name, category, cuisine, 
 ## Implemented so far
 
 - Data layer (Room + FTS), seed pipeline, `TargetCalculator`, theme, bottom-nav scaffold.
-- **Onboarding (FR-1.x):** single-scroll form → TargetCalculator → `User` row. `HealthconAppViewModel` gates: no user → `OnboardingScreen`, otherwise main scaffold.
+- **Onboarding (FR-1.x):** single-scroll form → TargetCalculator → `User` row. `FittrakAppViewModel` gates: no user → `OnboardingScreen`, otherwise main scaffold.
 - **Profile editing (FR-1.4):** `ProfileScreen` + `ProfileViewModel` lets the user edit demographics, activity level, and goal; targets are recomputed via `TargetCalculator` on save.
 - **Food logging (FR-4.x):** `TodayFoodScreen` (per-meal grouping, daily totals, delete) → FAB → `FoodSearchScreen` (debounced FTS) → `LogFoodScreen` (quantity + meal chip + nutrition preview) → snapshot into `FoodLog`. Default meal is time-of-day inferred. The Today list uses a joined query (`FoodLogDao.byDateWithName`) so it shows dish names, not IDs.
 - **Favourites + custom food (FR-4.5, FR-4.6):** `Favourite` entity + `FavouriteDao`/`FavouriteRepository`; star/unstar from search; `CustomFoodScreen` lets the user create user-scoped `FoodItem` rows.

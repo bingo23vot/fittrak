@@ -2,11 +2,11 @@
 -keepattributes *Annotation*, InnerClasses
 -dontnote kotlinx.serialization.AnnotationsKt
 
--keep,includedescriptorclasses class com.healthcon.**$$serializer { *; }
--keepclassmembers class com.healthcon.** {
+-keep,includedescriptorclasses class com.fittrak.**$$serializer { *; }
+-keepclassmembers class com.fittrak.** {
     *** Companion;
 }
--keepclasseswithmembers class com.healthcon.** {
+-keepclasseswithmembers class com.fittrak.** {
     kotlinx.serialization.KSerializer serializer(...);
 }
 

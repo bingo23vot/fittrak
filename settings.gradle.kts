@@ -25,7 +25,7 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "healthcon"
+rootProject.name = "fittrak"
 
 include(":app")
 include(":tools:seed-parser")

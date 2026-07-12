@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Healthcon</string>
+    <string name="app_name">Fittrak</string>
 
     <!-- Bottom nav -->
     <string name="nav_dashboard">Dashboard</string>
@@ -9,6 +9,6 @@
     <string name="nav_profile">Profile</string>
 
     <!-- Onboarding (placeholders) -->
-    <string name="onboarding_welcome">Welcome to Healthcon</string>
+    <string name="onboarding_welcome">Welcome to Fittrak</string>
     <string name="onboarding_tagline">Your offline health and Indian-nutrition companion</string>
 </resources>
